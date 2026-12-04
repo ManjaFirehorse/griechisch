@@ -1,0 +1,41 @@
+{
+  "id": "simera",
+  "greek": "σήμερα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "heute",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "apopse"
+    },
+    {
+      "id": "avrio"
+    },
+    {
+      "id": "chthes"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σήμερα** είναι Δευτέρα.",
+      "de": "**Heute** ist Montag."
+    },
+    {
+      "el": "Τι κάνεις **σήμερα**;",
+      "de": "Was machst du **heute**?"
+    },
+    {
+      "el": "**Σήμερα** κάνει ζέστη.",
+      "de": "**Heute** ist es heiß."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Im Wort steckt μέρα (Tag): σή-**μερα** heißt ursprünglich „dieser Tag“."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📅"
+}

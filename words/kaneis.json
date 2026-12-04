@@ -1,0 +1,38 @@
+{
+  "id": "kaneis",
+  "greek": "κανείς",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "jemand; mit δεν: niemand",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kapoios"
+    },
+    {
+      "id": "tipota"
+    },
+    {
+      "id": "oloi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν είναι **κανείς** εδώ.",
+      "de": "Es ist **niemand** hier."
+    },
+    {
+      "el": "Ήρθε **κανείς**;",
+      "de": "Ist **jemand** gekommen?"
+    },
+    {
+      "el": "**Κανείς** δεν ξέρει.",
+      "de": "**Niemand** weiß es."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙅"
+}

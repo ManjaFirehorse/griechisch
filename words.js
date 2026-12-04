@@ -15,6 +15,13 @@ window.WORDS = [
   "full": false
  },
  {
+  "id": "antikeimeno",
+  "greek": "αντικείμενο",
+  "article": "το",
+  "german": "der Gegenstand",
+  "full": false
+ },
+ {
   "id": "antio",
   "greek": "αντίο",
   "article": "",
@@ -22,11 +29,151 @@ window.WORDS = [
   "full": false
  },
  {
+  "id": "apantao",
+  "greek": "απαντάω",
+  "article": "",
+  "german": "antworten",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "leo"
+   },
+   {
+    "id": "apantisi"
+   },
+   {
+    "id": "rotao",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Δεν **απαντάει** στο τηλέφωνο.",
+    "de": "Er **antwortet** nicht am Telefon."
+   },
+   {
+    "el": "**Απαντάω** αύριο.",
+    "de": "Ich **antworte** morgen."
+   },
+   {
+    "el": "Γιατί δεν **απαντάς**;",
+    "de": "Warum **antwortest** du nicht?"
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "↩️"
+ },
+ {
+  "id": "apantisi",
+  "greek": "απάντηση",
+  "article": "η",
+  "german": "die Antwort",
+  "full": false
+ },
+ {
+  "id": "apopse",
+  "greek": "απόψε",
+  "article": "",
+  "german": "heute Abend, heute Nacht",
+  "full": true,
+  "pos": "Adverb",
+  "synonyms": [
+   {
+    "id": "vrady"
+   },
+   {
+    "id": "nychta"
+   },
+   {
+    "id": "simera"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Τι κάνεις **απόψε**;",
+    "de": "Was machst du **heute Abend**?"
+   },
+   {
+    "el": "**Απόψε** πάμε σινεμά.",
+    "de": "**Heute Abend** gehen wir ins Kino."
+   },
+   {
+    "el": "Είμαι κουρασμένη **απόψε**.",
+    "de": "Ich bin **heute Abend** müde."
+   }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🌙"
+ },
+ {
+  "id": "archi",
+  "greek": "αρχή",
+  "article": "η",
+  "german": "der Anfang",
+  "full": false
+ },
+ {
+  "id": "archika",
+  "greek": "αρχικά",
+  "article": "",
+  "german": "anfangs",
+  "full": false
+ },
+ {
+  "id": "archikos",
+  "greek": "αρχικός",
+  "article": "",
+  "german": "anfänglich",
+  "full": false
+ },
+ {
+  "id": "avrio",
+  "greek": "αύριο",
+  "article": "",
+  "german": "morgen",
+  "full": false
+ },
+ {
   "id": "vrady",
   "greek": "βράδυ",
   "article": "το",
   "german": "der Abend",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "gender_note": "Achtung: im Deutschen „der Abend“.",
+  "synonyms": [
+   {
+    "id": "apopse"
+   },
+   {
+    "id": "nychta"
+   },
+   {
+    "id": "proi",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Καλό **βράδυ**!",
+    "de": "Schönen **Abend**!"
+   },
+   {
+    "el": "Το **βράδυ** τρώμε στις εννιά.",
+    "de": "Am **Abend** essen wir um neun."
+   },
+   {
+    "el": "Κάθε **βράδυ** διαβάζω.",
+    "de": "Jeden **Abend** lese ich."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌆",
+  "picture": "pictures/vrady.jpg"
  },
  {
   "id": "geia",
@@ -92,6 +239,70 @@ window.WORDS = [
   "emoji": "👋"
  },
  {
+  "id": "devteros",
+  "greek": "δεύτερος",
+  "article": "",
+  "german": "zweiter (δεύτερος, δεύτερη, δεύτερο)",
+  "full": true,
+  "pos": "Adjektiv",
+  "synonyms": [
+   {
+    "id": "protos"
+   },
+   {
+    "id": "tritos"
+   },
+   {
+    "id": "dyo"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Μένω στον **δεύτερο** όροφο.",
+    "de": "Ich wohne im **zweiten** Stock."
+   },
+   {
+    "el": "Είναι η **δεύτερη** μέρα μου εδώ.",
+    "de": "Es ist mein **zweiter** Tag hier."
+   },
+   {
+    "el": "Θέλεις **δεύτερο** καφέ;",
+    "de": "Möchtest du einen **zweiten** Kaffee?"
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🥈"
+ },
+ {
+  "id": "dyo",
+  "greek": "δύο",
+  "article": "",
+  "german": "zwei",
+  "full": false
+ },
+ {
+  "id": "edo",
+  "greek": "εδώ",
+  "article": "",
+  "german": "hier",
+  "full": false
+ },
+ {
+  "id": "ergo",
+  "greek": "έργο",
+  "article": "το",
+  "german": "das Stück, das Werk",
+  "full": false
+ },
+ {
+  "id": "erotisi",
+  "greek": "ερώτηση",
+  "article": "η",
+  "german": "die Frage",
+  "full": false
+ },
+ {
   "id": "espera",
   "greek": "εσπέρα",
   "article": "η",
@@ -146,6 +357,20 @@ window.WORDS = [
   "added": "2026-11-25",
   "emoji": "🌊",
   "picture": "pictures/thalassa.jpg"
+ },
+ {
+  "id": "theatro",
+  "greek": "θέατρο",
+  "article": "το",
+  "german": "das Theater",
+  "full": false
+ },
+ {
+  "id": "thema",
+  "greek": "θέμα",
+  "article": "το",
+  "german": "das Thema, die Angelegenheit",
+  "full": false
  },
  {
   "id": "kakos",
@@ -305,6 +530,229 @@ window.WORDS = [
   "emoji": "👍"
  },
  {
+  "id": "kaneis",
+  "greek": "κανείς",
+  "article": "",
+  "german": "jemand; mit δεν: niemand",
+  "full": true,
+  "pos": "Pronomen",
+  "synonyms": [
+   {
+    "id": "kapoios"
+   },
+   {
+    "id": "tipota"
+   },
+   {
+    "id": "oloi",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Δεν είναι **κανείς** εδώ.",
+    "de": "Es ist **niemand** hier."
+   },
+   {
+    "el": "Ήρθε **κανείς**;",
+    "de": "Ist **jemand** gekommen?"
+   },
+   {
+    "el": "**Κανείς** δεν ξέρει.",
+    "de": "**Niemand** weiß es."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙅"
+ },
+ {
+  "id": "kapoios",
+  "greek": "κάποιος",
+  "article": "",
+  "german": "jemand; irgendein (κάποιος, κάποια, κάποιο)",
+  "full": true,
+  "pos": "Pronomen",
+  "synonyms": [
+   {
+    "id": "kati"
+   },
+   {
+    "id": "kaneis"
+   },
+   {
+    "id": "kapou"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Κάποιος** χτυπάει την πόρτα.",
+    "de": "**Jemand** klopft an die Tür."
+   },
+   {
+    "el": "Είναι **κάποιος** εδώ;",
+    "de": "Ist **jemand** hier?"
+   },
+   {
+    "el": "**Κάποια** μέρα θα πάω στην Κρήτη.",
+    "de": "**Eines** Tages fahre ich nach Kreta."
+   }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "👤"
+ },
+ {
+  "id": "kapou",
+  "greek": "κάπου",
+  "article": "",
+  "german": "irgendwo, irgendwohin",
+  "full": true,
+  "pos": "Adverb",
+  "synonyms": [
+   {
+    "id": "kapoios"
+   },
+   {
+    "id": "edo"
+   },
+   {
+    "id": "pouthena",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Τα κλειδιά είναι **κάπου** εδώ.",
+    "de": "Die Schlüssel sind **irgendwo** hier."
+   },
+   {
+    "el": "Πάμε **κάπου** απόψε;",
+    "de": "Gehen wir heute Abend **irgendwohin**?"
+   },
+   {
+    "el": "Το έχω δει **κάπου**.",
+    "de": "Ich habe es **irgendwo** gesehen."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📍"
+ },
+ {
+  "id": "kati",
+  "greek": "κάτι",
+  "article": "",
+  "german": "etwas",
+  "full": true,
+  "pos": "Pronomen",
+  "synonyms": [
+   {
+    "id": "kapoios"
+   },
+   {
+    "id": "tipota",
+    "note": "Gegenteil"
+   },
+   {
+    "id": "pragma"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Θέλεις **κάτι**;",
+    "de": "Möchtest du **etwas**?"
+   },
+   {
+    "el": "Έχω **κάτι** για σένα.",
+    "de": "Ich habe **etwas** für dich."
+   },
+   {
+    "el": "Θέλω να φάω **κάτι**.",
+    "de": "Ich will **etwas** essen."
+   }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎁"
+ },
+ {
+  "id": "kouventiazo",
+  "greek": "κουβεντιάζω",
+  "article": "",
+  "german": "plaudern, sich unterhalten",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "milao"
+   },
+   {
+    "id": "syzitao"
+   },
+   {
+    "id": "leo"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Κουβεντιάζουμε** στο καφενείο.",
+    "de": "Wir **plaudern** im Kafenio."
+   },
+   {
+    "el": "Μου αρέσει να **κουβεντιάζω** μαζί σου.",
+    "de": "Ich **plaudere** gern mit dir."
+   },
+   {
+    "el": "Οι γυναίκες **κουβεντιάζουν** στην αυλή.",
+    "de": "Die Frauen **plaudern** im Hof."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "☕"
+ },
+ {
+  "id": "leo",
+  "greek": "λέω",
+  "article": "",
+  "german": "sagen",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "milao"
+   },
+   {
+    "id": "rotao"
+   },
+   {
+    "id": "apantao"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Τι **λες**;",
+    "de": "Was **sagst** du?"
+   },
+   {
+    "el": "**Λέω** την αλήθεια.",
+    "de": "Ich **sage** die Wahrheit."
+   },
+   {
+    "el": "Πώς το **λέμε** στα ελληνικά;",
+    "de": "Wie **sagt** man das auf Griechisch?"
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "Von λέω kommt λέξη (Wort) – daher unser **Lex**ikon. Auch im **Dia**log steckt dieselbe Wurzel."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "💬"
+ },
+ {
   "id": "limni",
   "greek": "λίμνη",
   "article": "η",
@@ -355,10 +803,131 @@ window.WORDS = [
   "picture": "pictures/mera.jpg"
  },
  {
+  "id": "meta",
+  "greek": "μετά",
+  "article": "",
+  "german": "danach",
+  "full": false
+ },
+ {
+  "id": "milao",
+  "greek": "μιλάω",
+  "article": "",
+  "german": "sprechen, reden",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "leo"
+   },
+   {
+    "id": "syzitao"
+   },
+   {
+    "id": "kouventiazo"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Μιλάω** λίγα ελληνικά.",
+    "de": "Ich **spreche** ein bisschen Griechisch."
+   },
+   {
+    "el": "**Μιλάς** γερμανικά;",
+    "de": "**Sprichst** du Deutsch?"
+   },
+   {
+    "el": "**Μιλάμε** αύριο.",
+    "de": "Wir **sprechen** morgen."
+   }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🗣️"
+ },
+ {
+  "id": "mousiki",
+  "greek": "μουσική",
+  "article": "η",
+  "german": "die Musik",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "tragoudi"
+   },
+   {
+    "id": "synavlia"
+   },
+   {
+    "id": "choros"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Μου αρέσει η ελληνική **μουσική**.",
+    "de": "Ich mag griechische **Musik**."
+   },
+   {
+    "el": "Ακούω **μουσική** στο αυτοκίνητο.",
+    "de": "Ich höre **Musik** im Auto."
+   },
+   {
+    "el": "Η **μουσική** είναι δυνατή.",
+    "de": "Die **Musik** ist laut."
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "μουσική kommt von den **Musen** (μούσα) – daher unser **Musik** und auch **Museum**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎵"
+ },
+ {
   "id": "nychta",
   "greek": "νύχτα",
   "article": "η",
   "german": "die Nacht",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "vrady"
+   },
+   {
+    "id": "apopse"
+   },
+   {
+    "id": "mera",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Η **νύχτα** είναι ζεστή.",
+    "de": "Die **Nacht** ist warm."
+   },
+   {
+    "el": "Δουλεύω τη **νύχτα**.",
+    "de": "Ich arbeite in der **Nacht**."
+   },
+   {
+    "el": "Όλη τη **νύχτα** βρέχει.",
+    "de": "Die ganze **Nacht** regnet es."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌃",
+  "picture": "pictures/nychta.jpg"
+ },
+ {
+  "id": "oloi",
+  "greek": "όλοι",
+  "article": "",
+  "german": "alle",
   "full": false
  },
  {
@@ -407,6 +976,43 @@ window.WORDS = [
   "picture": "pictures/paralia.jpg"
  },
  {
+  "id": "parastasi",
+  "greek": "παράσταση",
+  "article": "η",
+  "german": "die Vorstellung, die Aufführung",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "synavlia"
+   },
+   {
+    "id": "theatro"
+   },
+   {
+    "id": "ergo"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Η **παράσταση** αρχίζει στις οκτώ.",
+    "de": "Die **Vorstellung** beginnt um acht."
+   },
+   {
+    "el": "Η **παράσταση** ήταν πολύ καλή.",
+    "de": "Die **Aufführung** war sehr gut."
+   },
+   {
+    "el": "Έχετε εισιτήρια για την **παράσταση**;",
+    "de": "Haben Sie Karten für die **Vorstellung**?"
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎭",
+  "picture": "pictures/parastasi.jpg"
+ },
+ {
   "id": "pelagos",
   "greek": "πέλαγος",
   "article": "το",
@@ -449,11 +1055,220 @@ window.WORDS = [
   "picture": "pictures/pelagos.png"
  },
  {
+  "id": "pote",
+  "greek": "ποτέ",
+  "article": "",
+  "german": "nie",
+  "full": false
+ },
+ {
+  "id": "pouthena",
+  "greek": "πουθενά",
+  "article": "",
+  "german": "nirgends",
+  "full": false
+ },
+ {
+  "id": "pragma",
+  "greek": "πράγμα",
+  "article": "το",
+  "german": "das Ding, die Sache",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "kati"
+   },
+   {
+    "id": "antikeimeno"
+   },
+   {
+    "id": "thema"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Τι είναι αυτό το **πράγμα**;",
+    "de": "Was ist dieses **Ding**?"
+   },
+   {
+    "el": "Έχω πολλά **πράγματα** στη βαλίτσα.",
+    "de": "Ich habe viele **Sachen** im Koffer."
+   },
+   {
+    "el": "Ένα **πράγμα** ακόμα.",
+    "de": "Noch eine **Sache**."
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "Von πράγμα kommt **pragmatisch** – an den Dingen orientiert, praktisch."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📦"
+ },
+ {
   "id": "proi",
   "greek": "πρωί",
   "article": "το",
   "german": "der Morgen",
   "full": false
+ },
+ {
+  "id": "prota",
+  "greek": "πρώτα",
+  "article": "",
+  "german": "zuerst",
+  "full": true,
+  "pos": "Adverb",
+  "synonyms": [
+   {
+    "id": "protos"
+   },
+   {
+    "id": "archika"
+   },
+   {
+    "id": "meta",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Πρώτα** καφές, μετά δουλειά.",
+    "de": "**Zuerst** Kaffee, dann Arbeit."
+   },
+   {
+    "el": "Πες μου **πρώτα** το όνομά σου.",
+    "de": "Sag mir **zuerst** deinen Namen."
+   },
+   {
+    "el": "Ποιος μπαίνει **πρώτα**;",
+    "de": "Wer geht **zuerst** hinein?"
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "1️⃣"
+ },
+ {
+  "id": "protos",
+  "greek": "πρώτος",
+  "article": "",
+  "german": "erster (πρώτος, πρώτη, πρώτο)",
+  "full": true,
+  "pos": "Adjektiv",
+  "synonyms": [
+   {
+    "id": "prota"
+   },
+   {
+    "id": "devteros"
+   },
+   {
+    "id": "televtaios",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Είναι η **πρώτη** μου φορά στην Ελλάδα.",
+    "de": "Es ist mein **erstes** Mal in Griechenland."
+   },
+   {
+    "el": "Μένω στον **πρώτο** όροφο.",
+    "de": "Ich wohne im **ersten** Stock."
+   },
+   {
+    "el": "Ποιος είναι **πρώτος**;",
+    "de": "Wer ist **Erster**?"
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "Ein **Proto**typ ist das *erste* Modell. Dieselbe Wurzel steckt in **Proto**koll und **Prot**on."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🥇"
+ },
+ {
+  "id": "rotao",
+  "greek": "ρωτάω",
+  "article": "",
+  "german": "fragen",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "leo"
+   },
+   {
+    "id": "erotisi"
+   },
+   {
+    "id": "apantao",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Μπορώ να **ρωτήσω** κάτι;",
+    "de": "Darf ich etwas **fragen**?"
+   },
+   {
+    "el": "**Ρωτάω** τον δάσκαλο.",
+    "de": "Ich **frage** den Lehrer."
+   },
+   {
+    "el": "Γιατί **ρωτάς**;",
+    "de": "Warum **fragst** du?"
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "❓"
+ },
+ {
+  "id": "simera",
+  "greek": "σήμερα",
+  "article": "",
+  "german": "heute",
+  "full": true,
+  "pos": "Adverb",
+  "synonyms": [
+   {
+    "id": "apopse"
+   },
+   {
+    "id": "avrio"
+   },
+   {
+    "id": "chthes"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Σήμερα** είναι Δευτέρα.",
+    "de": "**Heute** ist Montag."
+   },
+   {
+    "el": "Τι κάνεις **σήμερα**;",
+    "de": "Was machst du **heute**?"
+   },
+   {
+    "el": "**Σήμερα** κάνει ζέστη.",
+    "de": "**Heute** ist es heiß."
+   }
+  ],
+  "memory_tip": {
+   "kind": "Eselsbrücke",
+   "text": "Im Wort steckt μέρα (Tag): σή-**μερα** heißt ursprünglich „dieser Tag“."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📅"
  },
  {
   "id": "sou",
@@ -467,6 +1282,286 @@ window.WORDS = [
   "greek": "στεριά",
   "article": "η",
   "german": "das Festland",
+  "full": false
+ },
+ {
+  "id": "syzitao",
+  "greek": "συζητάω",
+  "article": "",
+  "german": "diskutieren, besprechen, sich unterhalten",
+  "full": true,
+  "pos": "Verb",
+  "synonyms": [
+   {
+    "id": "milao"
+   },
+   {
+    "id": "kouventiazo"
+   },
+   {
+    "id": "leo"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "**Συζητάμε** για τη δουλειά.",
+    "de": "Wir **unterhalten uns** über die Arbeit."
+   },
+   {
+    "el": "Πρέπει να **συζητήσουμε**.",
+    "de": "Wir müssen **reden**."
+   },
+   {
+    "el": "**Συζητάνε** πολύ.",
+    "de": "Sie **diskutieren** viel."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🗨️"
+ },
+ {
+  "id": "synavlia",
+  "greek": "συναυλία",
+  "article": "η",
+  "german": "das Konzert",
+  "full": true,
+  "pos": "Nomen",
+  "gender_note": "Achtung: im Deutschen „das Konzert“.",
+  "synonyms": [
+   {
+    "id": "mousiki"
+   },
+   {
+    "id": "tragoudi"
+   },
+   {
+    "id": "parastasi"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Πάμε στη **συναυλία** απόψε;",
+    "de": "Gehen wir heute Abend zum **Konzert**?"
+   },
+   {
+    "el": "Η **συναυλία** ήταν υπέροχη.",
+    "de": "Das **Konzert** war wunderbar."
+   },
+   {
+    "el": "Η **συναυλία** αρχίζει στις εννιά.",
+    "de": "Das **Konzert** beginnt um neun."
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "συν- heißt „zusammen“ wie in **Sym**phonie und **Syn**ergie, und αυλός war eine antike Flöte: eine συναυλία ist also „zusammen flöten“."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎤",
+  "picture": "pictures/synavlia.jpg"
+ },
+ {
+  "id": "televtaios",
+  "greek": "τελευταίος",
+  "article": "",
+  "german": "letzter (τελευταίος, τελευταία, τελευταίο)",
+  "full": true,
+  "pos": "Adjektiv",
+  "synonyms": [
+   {
+    "id": "telikos"
+   },
+   {
+    "id": "telos"
+   },
+   {
+    "id": "protos",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Είναι το **τελευταίο** λεωφορείο.",
+    "de": "Das ist der **letzte** Bus."
+   },
+   {
+    "el": "Ποιος είναι **τελευταίος**;",
+    "de": "Wer ist der **Letzte**? (in der Schlange)"
+   },
+   {
+    "el": "Η **τελευταία** μέρα είναι η Παρασκευή.",
+    "de": "Der **letzte** Tag ist der Freitag."
+   }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🏁"
+ },
+ {
+  "id": "telikos",
+  "greek": "τελικός",
+  "article": "",
+  "german": "End-, endgültig (τελικός, τελική, τελικό)",
+  "full": true,
+  "pos": "Adjektiv",
+  "synonyms": [
+   {
+    "id": "televtaios"
+   },
+   {
+    "id": "telos"
+   },
+   {
+    "id": "archikos",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Ο **τελικός** είναι την Κυριακή.",
+    "de": "Das **Finale** ist am Sonntag."
+   },
+   {
+    "el": "Η **τελική** τιμή είναι δέκα ευρώ.",
+    "de": "Der **Endpreis** ist zehn Euro."
+   },
+   {
+    "el": "Αυτή είναι η **τελική** απάντηση.",
+    "de": "Das ist die **endgültige** Antwort."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🏆"
+ },
+ {
+  "id": "telos",
+  "greek": "τέλος",
+  "article": "το",
+  "german": "das Ende, der Schluss",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "televtaios"
+   },
+   {
+    "id": "telikos"
+   },
+   {
+    "id": "archi",
+    "note": "Gegenteil"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Το **τέλος** της ταινίας είναι ωραίο.",
+    "de": "Das **Ende** des Films ist schön."
+   },
+   {
+    "el": "Στο **τέλος** του δρόμου.",
+    "de": "Am **Ende** der Straße."
+   },
+   {
+    "el": "**Τέλος**! Πάμε σπίτι.",
+    "de": "**Schluss**! Wir gehen nach Hause."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔚"
+ },
+ {
+  "id": "tipota",
+  "greek": "τίποτα",
+  "article": "",
+  "german": "nichts; auch: keine Ursache",
+  "full": true,
+  "pos": "Pronomen",
+  "synonyms": [
+   {
+    "id": "kati",
+    "note": "Gegenteil"
+   },
+   {
+    "id": "kaneis"
+   },
+   {
+    "id": "pote"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Δεν θέλω **τίποτα**.",
+    "de": "Ich will **nichts**."
+   },
+   {
+    "el": "— Ευχαριστώ! — **Τίποτα**!",
+    "de": "— Danke! — **Keine Ursache**!"
+   },
+   {
+    "el": "Δεν βλέπω **τίποτα**.",
+    "de": "Ich sehe **nichts**."
+   }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🤷"
+ },
+ {
+  "id": "tragoudao",
+  "greek": "τραγουδάω",
+  "article": "",
+  "german": "singen",
+  "full": false
+ },
+ {
+  "id": "tragoudi",
+  "greek": "τραγούδι",
+  "article": "το",
+  "german": "das Lied",
+  "full": true,
+  "pos": "Nomen",
+  "synonyms": [
+   {
+    "id": "mousiki"
+   },
+   {
+    "id": "tragoudao"
+   },
+   {
+    "id": "synavlia"
+   }
+  ],
+  "sentences": [
+   {
+    "el": "Αυτό το **τραγούδι** είναι ωραίο.",
+    "de": "Dieses **Lied** ist schön."
+   },
+   {
+    "el": "Ξέρεις αυτό το **τραγούδι**;",
+    "de": "Kennst du dieses **Lied**?"
+   },
+   {
+    "el": "Τραγουδάμε ένα **τραγούδι**.",
+    "de": "Wir singen ein **Lied**."
+   }
+  ],
+  "memory_tip": {
+   "kind": "gleiche Wurzel",
+   "text": "τραγούδι hat dieselbe Wurzel wie **Tragödie** – aber keine Sorge, ein τραγούδι ist einfach ein Lied."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎶"
+ },
+ {
+  "id": "tritos",
+  "greek": "τρίτος",
+  "article": "",
+  "german": "dritter",
   "full": false
  },
  {
@@ -504,6 +1599,20 @@ window.WORDS = [
   "source": "verwandt",
   "added": "2026-10-26",
   "emoji": "🤝"
+ },
+ {
+  "id": "chthes",
+  "greek": "χθες",
+  "article": "",
+  "german": "gestern",
+  "full": false
+ },
+ {
+  "id": "choros",
+  "greek": "χορός",
+  "article": "ο",
+  "german": "der Tanz",
+  "full": false
  },
  {
   "id": "okeanos",

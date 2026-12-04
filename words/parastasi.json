@@ -1,0 +1,37 @@
+{
+  "id": "parastasi",
+  "greek": "παράσταση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Vorstellung, die Aufführung",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "synavlia"
+    },
+    {
+      "id": "theatro"
+    },
+    {
+      "id": "ergo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **παράσταση** αρχίζει στις οκτώ.",
+      "de": "Die **Vorstellung** beginnt um acht."
+    },
+    {
+      "el": "Η **παράσταση** ήταν πολύ καλή.",
+      "de": "Die **Aufführung** war sehr gut."
+    },
+    {
+      "el": "Έχετε εισιτήρια για την **παράσταση**;",
+      "de": "Haben Sie Karten für die **Vorstellung**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎭"
+}

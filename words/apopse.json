@@ -1,0 +1,37 @@
+{
+  "id": "apopse",
+  "greek": "απόψε",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "heute Abend, heute Nacht",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vrady"
+    },
+    {
+      "id": "nychta"
+    },
+    {
+      "id": "simera"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι κάνεις **απόψε**;",
+      "de": "Was machst du **heute Abend**?"
+    },
+    {
+      "el": "**Απόψε** πάμε σινεμά.",
+      "de": "**Heute Abend** gehen wir ins Kino."
+    },
+    {
+      "el": "Είμαι κουρασμένη **απόψε**.",
+      "de": "Ich bin **heute Abend** müde."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🌙"
+}

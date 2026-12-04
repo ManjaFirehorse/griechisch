@@ -1,0 +1,41 @@
+{
+  "id": "tragoudi",
+  "greek": "τραγούδι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Lied",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mousiki"
+    },
+    {
+      "id": "tragoudao"
+    },
+    {
+      "id": "synavlia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτό το **τραγούδι** είναι ωραίο.",
+      "de": "Dieses **Lied** ist schön."
+    },
+    {
+      "el": "Ξέρεις αυτό το **τραγούδι**;",
+      "de": "Kennst du dieses **Lied**?"
+    },
+    {
+      "el": "Τραγουδάμε ένα **τραγούδι**.",
+      "de": "Wir singen ein **Lied**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "τραγούδι hat dieselbe Wurzel wie **Tragödie** – aber keine Sorge, ein τραγούδι ist einfach ein Lied."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎶"
+}

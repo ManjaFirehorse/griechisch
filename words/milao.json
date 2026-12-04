@@ -1,0 +1,37 @@
+{
+  "id": "milao",
+  "greek": "μιλάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sprechen, reden",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "leo"
+    },
+    {
+      "id": "syzitao"
+    },
+    {
+      "id": "kouventiazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μιλάω** λίγα ελληνικά.",
+      "de": "Ich **spreche** ein bisschen Griechisch."
+    },
+    {
+      "el": "**Μιλάς** γερμανικά;",
+      "de": "**Sprichst** du Deutsch?"
+    },
+    {
+      "el": "**Μιλάμε** αύριο.",
+      "de": "Wir **sprechen** morgen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🗣️"
+}

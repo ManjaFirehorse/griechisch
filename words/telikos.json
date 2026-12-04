@@ -1,0 +1,38 @@
+{
+  "id": "telikos",
+  "greek": "τελικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "End-, endgültig (τελικός, τελική, τελικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "televtaios"
+    },
+    {
+      "id": "telos"
+    },
+    {
+      "id": "archikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **τελικός** είναι την Κυριακή.",
+      "de": "Das **Finale** ist am Sonntag."
+    },
+    {
+      "el": "Η **τελική** τιμή είναι δέκα ευρώ.",
+      "de": "Der **Endpreis** ist zehn Euro."
+    },
+    {
+      "el": "Αυτή είναι η **τελική** απάντηση.",
+      "de": "Das ist die **endgültige** Antwort."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🏆"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "syzitao",
+  "greek": "συζητάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "diskutieren, besprechen, sich unterhalten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "milao"
+    },
+    {
+      "id": "kouventiazo"
+    },
+    {
+      "id": "leo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συζητάμε** για τη δουλειά.",
+      "de": "Wir **unterhalten uns** über die Arbeit."
+    },
+    {
+      "el": "Πρέπει να **συζητήσουμε**.",
+      "de": "Wir müssen **reden**."
+    },
+    {
+      "el": "**Συζητάνε** πολύ.",
+      "de": "Sie **diskutieren** viel."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🗨️"
+}

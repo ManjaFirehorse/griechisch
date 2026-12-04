@@ -1,0 +1,41 @@
+{
+  "id": "leo",
+  "greek": "λέω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sagen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "milao"
+    },
+    {
+      "id": "rotao"
+    },
+    {
+      "id": "apantao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **λες**;",
+      "de": "Was **sagst** du?"
+    },
+    {
+      "el": "**Λέω** την αλήθεια.",
+      "de": "Ich **sage** die Wahrheit."
+    },
+    {
+      "el": "Πώς το **λέμε** στα ελληνικά;",
+      "de": "Wie **sagt** man das auf Griechisch?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Von λέω kommt λέξη (Wort) – daher unser **Lex**ikon. Auch im **Dia**log steckt dieselbe Wurzel."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "💬"
+}

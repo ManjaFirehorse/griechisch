@@ -1,0 +1,37 @@
+{
+  "id": "kapoios",
+  "greek": "κάποιος",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "jemand; irgendein (κάποιος, κάποια, κάποιο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kati"
+    },
+    {
+      "id": "kaneis"
+    },
+    {
+      "id": "kapou"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κάποιος** χτυπάει την πόρτα.",
+      "de": "**Jemand** klopft an die Tür."
+    },
+    {
+      "el": "Είναι **κάποιος** εδώ;",
+      "de": "Ist **jemand** hier?"
+    },
+    {
+      "el": "**Κάποια** μέρα θα πάω στην Κρήτη.",
+      "de": "**Eines** Tages fahre ich nach Kreta."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "👤"
+}

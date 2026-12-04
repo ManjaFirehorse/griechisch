@@ -1,0 +1,38 @@
+{
+  "id": "kapou",
+  "greek": "κάπου",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "irgendwo, irgendwohin",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kapoios"
+    },
+    {
+      "id": "edo"
+    },
+    {
+      "id": "pouthena",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα κλειδιά είναι **κάπου** εδώ.",
+      "de": "Die Schlüssel sind **irgendwo** hier."
+    },
+    {
+      "el": "Πάμε **κάπου** απόψε;",
+      "de": "Gehen wir heute Abend **irgendwohin**?"
+    },
+    {
+      "el": "Το έχω δει **κάπου**.",
+      "de": "Ich habe es **irgendwo** gesehen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📍"
+}

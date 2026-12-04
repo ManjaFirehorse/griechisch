@@ -1,0 +1,42 @@
+{
+  "id": "protos",
+  "greek": "πρώτος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "erster (πρώτος, πρώτη, πρώτο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "prota"
+    },
+    {
+      "id": "devteros"
+    },
+    {
+      "id": "televtaios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι η **πρώτη** μου φορά στην Ελλάδα.",
+      "de": "Es ist mein **erstes** Mal in Griechenland."
+    },
+    {
+      "el": "Μένω στον **πρώτο** όροφο.",
+      "de": "Ich wohne im **ersten** Stock."
+    },
+    {
+      "el": "Ποιος είναι **πρώτος**;",
+      "de": "Wer ist **Erster**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Ein **Proto**typ ist das *erste* Modell. Dieselbe Wurzel steckt in **Proto**koll und **Prot**on."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🥇"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "televtaios",
+  "greek": "τελευταίος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "letzter (τελευταίος, τελευταία, τελευταίο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "telikos"
+    },
+    {
+      "id": "telos"
+    },
+    {
+      "id": "protos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι το **τελευταίο** λεωφορείο.",
+      "de": "Das ist der **letzte** Bus."
+    },
+    {
+      "el": "Ποιος είναι **τελευταίος**;",
+      "de": "Wer ist der **Letzte**? (in der Schlange)"
+    },
+    {
+      "el": "Η **τελευταία** μέρα είναι η Παρασκευή.",
+      "de": "Der **letzte** Tag ist der Freitag."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🏁"
+}

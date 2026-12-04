@@ -2,6 +2,38 @@
   "id": "vrady",
   "greek": "βράδυ",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Abend",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Abend“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "apopse"
+    },
+    {
+      "id": "nychta"
+    },
+    {
+      "id": "proi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Καλό **βράδυ**!",
+      "de": "Schönen **Abend**!"
+    },
+    {
+      "el": "Το **βράδυ** τρώμε στις εννιά.",
+      "de": "Am **Abend** essen wir um neun."
+    },
+    {
+      "el": "Κάθε **βράδυ** διαβάζω.",
+      "de": "Jeden **Abend** lese ich."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌆"
 }

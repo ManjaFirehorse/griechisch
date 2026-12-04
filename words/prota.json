@@ -1,0 +1,38 @@
+{
+  "id": "prota",
+  "greek": "πρώτα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "zuerst",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "protos"
+    },
+    {
+      "id": "archika"
+    },
+    {
+      "id": "meta",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πρώτα** καφές, μετά δουλειά.",
+      "de": "**Zuerst** Kaffee, dann Arbeit."
+    },
+    {
+      "el": "Πες μου **πρώτα** το όνομά σου.",
+      "de": "Sag mir **zuerst** deinen Namen."
+    },
+    {
+      "el": "Ποιος μπαίνει **πρώτα**;",
+      "de": "Wer geht **zuerst** hinein?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "1️⃣"
+}

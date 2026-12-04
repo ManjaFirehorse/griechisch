@@ -1,0 +1,38 @@
+{
+  "id": "kati",
+  "greek": "κάτι",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "etwas",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kapoios"
+    },
+    {
+      "id": "tipota",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "pragma"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλεις **κάτι**;",
+      "de": "Möchtest du **etwas**?"
+    },
+    {
+      "el": "Έχω **κάτι** για σένα.",
+      "de": "Ich habe **etwas** für dich."
+    },
+    {
+      "el": "Θέλω να φάω **κάτι**.",
+      "de": "Ich will **etwas** essen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎁"
+}

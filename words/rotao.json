@@ -1,0 +1,38 @@
+{
+  "id": "rotao",
+  "greek": "ρωτάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "fragen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "leo"
+    },
+    {
+      "id": "erotisi"
+    },
+    {
+      "id": "apantao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μπορώ να **ρωτήσω** κάτι;",
+      "de": "Darf ich etwas **fragen**?"
+    },
+    {
+      "el": "**Ρωτάω** τον δάσκαλο.",
+      "de": "Ich **frage** den Lehrer."
+    },
+    {
+      "el": "Γιατί **ρωτάς**;",
+      "de": "Warum **fragst** du?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "❓"
+}

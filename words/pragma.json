@@ -1,0 +1,41 @@
+{
+  "id": "pragma",
+  "greek": "πράγμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Ding, die Sache",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kati"
+    },
+    {
+      "id": "antikeimeno"
+    },
+    {
+      "id": "thema"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι είναι αυτό το **πράγμα**;",
+      "de": "Was ist dieses **Ding**?"
+    },
+    {
+      "el": "Έχω πολλά **πράγματα** στη βαλίτσα.",
+      "de": "Ich habe viele **Sachen** im Koffer."
+    },
+    {
+      "el": "Ένα **πράγμα** ακόμα.",
+      "de": "Noch eine **Sache**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Von πράγμα kommt **pragmatisch** – an den Dingen orientiert, praktisch."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📦"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "apantao",
+  "greek": "απαντάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "antworten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "leo"
+    },
+    {
+      "id": "apantisi"
+    },
+    {
+      "id": "rotao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **απαντάει** στο τηλέφωνο.",
+      "de": "Er **antwortet** nicht am Telefon."
+    },
+    {
+      "el": "**Απαντάω** αύριο.",
+      "de": "Ich **antworte** morgen."
+    },
+    {
+      "el": "Γιατί δεν **απαντάς**;",
+      "de": "Warum **antwortest** du nicht?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "↩️"
+}

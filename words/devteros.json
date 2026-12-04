@@ -1,0 +1,37 @@
+{
+  "id": "devteros",
+  "greek": "δεύτερος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "zweiter (δεύτερος, δεύτερη, δεύτερο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "protos"
+    },
+    {
+      "id": "tritos"
+    },
+    {
+      "id": "dyo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω στον **δεύτερο** όροφο.",
+      "de": "Ich wohne im **zweiten** Stock."
+    },
+    {
+      "el": "Είναι η **δεύτερη** μέρα μου εδώ.",
+      "de": "Es ist mein **zweiter** Tag hier."
+    },
+    {
+      "el": "Θέλεις **δεύτερο** καφέ;",
+      "de": "Möchtest du einen **zweiten** Kaffee?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🥈"
+}

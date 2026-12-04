@@ -1,0 +1,41 @@
+{
+  "id": "mousiki",
+  "greek": "μουσική",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Musik",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tragoudi"
+    },
+    {
+      "id": "synavlia"
+    },
+    {
+      "id": "choros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου αρέσει η ελληνική **μουσική**.",
+      "de": "Ich mag griechische **Musik**."
+    },
+    {
+      "el": "Ακούω **μουσική** στο αυτοκίνητο.",
+      "de": "Ich höre **Musik** im Auto."
+    },
+    {
+      "el": "Η **μουσική** είναι δυνατή.",
+      "de": "Die **Musik** ist laut."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "μουσική kommt von den **Musen** (μούσα) – daher unser **Musik** und auch **Museum**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎵"
+}

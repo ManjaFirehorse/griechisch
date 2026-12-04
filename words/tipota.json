@@ -1,0 +1,38 @@
+{
+  "id": "tipota",
+  "greek": "τίποτα",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "nichts; auch: keine Ursache",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kati",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "kaneis"
+    },
+    {
+      "id": "pote"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν θέλω **τίποτα**.",
+      "de": "Ich will **nichts**."
+    },
+    {
+      "el": "— Ευχαριστώ! — **Τίποτα**!",
+      "de": "— Danke! — **Keine Ursache**!"
+    },
+    {
+      "el": "Δεν βλέπω **τίποτα**.",
+      "de": "Ich sehe **nichts**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🤷"
+}

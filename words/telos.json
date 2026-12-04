@@ -1,0 +1,38 @@
+{
+  "id": "telos",
+  "greek": "τέλος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Ende, der Schluss",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "televtaios"
+    },
+    {
+      "id": "telikos"
+    },
+    {
+      "id": "archi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **τέλος** της ταινίας είναι ωραίο.",
+      "de": "Das **Ende** des Films ist schön."
+    },
+    {
+      "el": "Στο **τέλος** του δρόμου.",
+      "de": "Am **Ende** der Straße."
+    },
+    {
+      "el": "**Τέλος**! Πάμε σπίτι.",
+      "de": "**Schluss**! Wir gehen nach Hause."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔚"
+}

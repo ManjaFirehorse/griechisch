@@ -1,0 +1,42 @@
+{
+  "id": "synavlia",
+  "greek": "συναυλία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Konzert",
+  "gender_note": "Achtung: im Deutschen „das Konzert“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mousiki"
+    },
+    {
+      "id": "tragoudi"
+    },
+    {
+      "id": "parastasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάμε στη **συναυλία** απόψε;",
+      "de": "Gehen wir heute Abend zum **Konzert**?"
+    },
+    {
+      "el": "Η **συναυλία** ήταν υπέροχη.",
+      "de": "Das **Konzert** war wunderbar."
+    },
+    {
+      "el": "Η **συναυλία** αρχίζει στις εννιά.",
+      "de": "Das **Konzert** beginnt um neun."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "συν- heißt „zusammen“ wie in **Sym**phonie und **Syn**ergie, und αυλός war eine antike Flöte: eine συναυλία ist also „zusammen flöten“."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎤"
+}

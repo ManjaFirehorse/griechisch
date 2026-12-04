@@ -1,0 +1,37 @@
+{
+  "id": "kouventiazo",
+  "greek": "κουβεντιάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "plaudern, sich unterhalten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "milao"
+    },
+    {
+      "id": "syzitao"
+    },
+    {
+      "id": "leo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κουβεντιάζουμε** στο καφενείο.",
+      "de": "Wir **plaudern** im Kafenio."
+    },
+    {
+      "el": "Μου αρέσει να **κουβεντιάζω** μαζί σου.",
+      "de": "Ich **plaudere** gern mit dir."
+    },
+    {
+      "el": "Οι γυναίκες **κουβεντιάζουν** στην αυλή.",
+      "de": "Die Frauen **plaudern** im Hof."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "☕"
+}

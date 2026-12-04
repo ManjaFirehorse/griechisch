@@ -2,6 +2,37 @@
   "id": "nychta",
   "greek": "νύχτα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Nacht",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vrady"
+    },
+    {
+      "id": "apopse"
+    },
+    {
+      "id": "mera",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **νύχτα** είναι ζεστή.",
+      "de": "Die **Nacht** ist warm."
+    },
+    {
+      "el": "Δουλεύω τη **νύχτα**.",
+      "de": "Ich arbeite in der **Nacht**."
+    },
+    {
+      "el": "Όλη τη **νύχτα** βρέχει.",
+      "de": "Die ganze **Nacht** regnet es."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌃"
 }
