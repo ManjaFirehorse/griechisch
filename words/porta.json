@@ -1,0 +1,37 @@
+{
+  "id": "porta",
+  "greek": "πόρτα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Tür",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parathyro"
+    },
+    {
+      "id": "kleidi"
+    },
+    {
+      "id": "eisodos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κλείσε την **πόρτα**!",
+      "de": "Mach die **Tür** zu!"
+    },
+    {
+      "el": "Κάποιος χτυπάει την **πόρτα**.",
+      "de": "Jemand klopft an die **Tür**."
+    },
+    {
+      "el": "Η **πόρτα** είναι ανοιχτή.",
+      "de": "Die **Tür** ist offen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🚪"
+}

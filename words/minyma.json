@@ -1,0 +1,38 @@
+{
+  "id": "minyma",
+  "greek": "μήνυμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Nachricht",
+  "gender_note": "Achtung: im Deutschen „die Nachricht“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gramma"
+    },
+    {
+      "id": "eidisi"
+    },
+    {
+      "id": "tilefonima"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου στέλνω **μήνυμα**.",
+      "de": "Ich schicke dir eine **Nachricht**."
+    },
+    {
+      "el": "Διάβασα το **μήνυμά** σου.",
+      "de": "Ich habe deine **Nachricht** gelesen."
+    },
+    {
+      "el": "Έχεις νέο **μήνυμα**.",
+      "de": "Du hast eine neue **Nachricht**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "✉️"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "chtypao",
+  "greek": "χτυπάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schlagen, klopfen; klingeln (Telefon, Glocke)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "varao"
+    },
+    {
+      "id": "koudounizo"
+    },
+    {
+      "id": "chaidevo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το τηλέφωνο **χτυπάει**.",
+      "de": "Das Telefon **klingelt**."
+    },
+    {
+      "el": "Κάποιος **χτυπάει** την πόρτα.",
+      "de": "Jemand **klopft** an die Tür."
+    },
+    {
+      "el": "**Χτύπησα** το κεφάλι μου.",
+      "de": "Ich **habe** mir den Kopf **gestoßen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "χτυπα-",
+      "einmal": "χτυπησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-**: χτυπάω → χτύπησα. Im Aorist springt der Akzent nach vorne.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χτυπάω",
+          "χτυπάς",
+          "χτυπάει",
+          "χτυπάμε",
+          "χτυπάτε",
+          "χτυπάνε"
+        ],
+        "ich": "ich schlage / klopfe",
+        "el": "**Χτυπάω** την πόρτα.",
+        "de": "Ich **klopfe** an die Tür."
+      },
+      "imperfekt": {
+        "forms": [
+          "χτυπούσα",
+          "χτυπούσες",
+          "χτυπούσε",
+          "χτυπούσαμε",
+          "χτυπούσατε",
+          "χτυπούσαν"
+        ],
+        "ich": "ich schlug / klopfte (gerade / oft)",
+        "el": "Το τηλέφωνο **χτυπούσε** όλη μέρα.",
+        "de": "Das Telefon **klingelte** den ganzen Tag."
+      },
+      "aorist": {
+        "forms": [
+          "χτύπησα",
+          "χτύπησες",
+          "χτύπησε",
+          "χτυπήσαμε",
+          "χτυπήσατε",
+          "χτύπησαν"
+        ],
+        "ich": "ich schlug / klopfte (einmal)",
+        "el": "Το κουδούνι **χτύπησε**.",
+        "de": "Die Klingel **läutete**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χτυπάω",
+          "θα χτυπάς",
+          "θα χτυπάει",
+          "θα χτυπάμε",
+          "θα χτυπάτε",
+          "θα χτυπάνε"
+        ],
+        "ich": "ich werde (oft) schlagen / klopfen",
+        "el": "**Θα χτυπάω** πάντα δύο φορές.",
+        "de": "Ich **werde** immer zweimal **klopfen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χτυπήσω",
+          "θα χτυπήσεις",
+          "θα χτυπήσει",
+          "θα χτυπήσουμε",
+          "θα χτυπήσετε",
+          "θα χτυπήσουν"
+        ],
+        "ich": "ich werde schlagen / klopfen",
+        "el": "**Θα χτυπήσω** το κουδούνι.",
+        "de": "Ich **werde klingeln**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "👊"
+}

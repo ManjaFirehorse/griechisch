@@ -1,0 +1,37 @@
+{
+  "id": "stichos",
+  "greek": "στίχος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Liedzeile, der Vers; οι στίχοι = der Liedtext",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "logia"
+    },
+    {
+      "id": "poiima"
+    },
+    {
+      "id": "tragoudi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου αρέσουν οι **στίχοι**.",
+      "de": "Mir gefällt der **Liedtext**."
+    },
+    {
+      "el": "Ποιος έγραψε τους **στίχους**;",
+      "de": "Wer hat den **Text** geschrieben?"
+    },
+    {
+      "el": "Ξέρω μόνο έναν **στίχο**.",
+      "de": "Ich kenne nur eine **Zeile**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📜"
+}

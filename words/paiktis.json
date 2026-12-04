@@ -1,0 +1,37 @@
+{
+  "id": "paiktis",
+  "greek": "παίκτης",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Spieler (η παίκτρια = die Spielerin)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "athlitis"
+    },
+    {
+      "id": "omada"
+    },
+    {
+      "id": "proponitis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **παίκτης** σκόραρε.",
+      "de": "Der **Spieler** hat ein Tor geschossen."
+    },
+    {
+      "el": "Είναι ο καλύτερος **παίκτης**.",
+      "de": "Er ist der beste **Spieler**."
+    },
+    {
+      "el": "Πόσοι **παίκτες** παίζουν;",
+      "de": "Wie viele **Spieler** spielen?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "⚽"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kathe-fora",
+  "greek": "κάθε φορά",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "jedes Mal",
+  "parts": [
+    {
+      "id": "kathe"
+    },
+    {
+      "id": "fora"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "panta"
+    },
+    {
+      "id": "kathe-mera"
+    },
+    {
+      "id": "fora"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κάθε φορά** που έρχεσαι, βρέχει.",
+      "de": "**Jedes Mal**, wenn du kommst, regnet es."
+    },
+    {
+      "el": "**Κάθε φορά** το ίδιο!",
+      "de": "**Jedes Mal** das Gleiche!"
+    },
+    {
+      "el": "Γελάω **κάθε φορά**.",
+      "de": "Ich lache **jedes Mal**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔂"
+}

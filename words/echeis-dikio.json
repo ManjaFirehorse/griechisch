@@ -1,0 +1,44 @@
+{
+  "id": "echeis-dikio",
+  "greek": "έχεις δίκιο",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "du hast recht",
+  "parts": [
+    {
+      "id": "echo"
+    },
+    {
+      "id": "dikio"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "symfono"
+    },
+    {
+      "id": "sosta"
+    },
+    {
+      "id": "akrivos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Έχεις δίκιο**, πάμε!",
+      "de": "**Du hast recht**, gehen wir!"
+    },
+    {
+      "el": "Ναι, **έχεις δίκιο**.",
+      "de": "Ja, **du hast recht**."
+    },
+    {
+      "el": "Ίσως **έχεις δίκιο**.",
+      "de": "Vielleicht **hast du recht**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "👍"
+}

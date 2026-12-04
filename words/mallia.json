@@ -1,0 +1,37 @@
+{
+  "id": "mallia",
+  "greek": "μαλλιά",
+  "article": "τα",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Haare (fast immer Mehrzahl! το μαλλί = die Wolle)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kefali"
+    },
+    {
+      "id": "chtena"
+    },
+    {
+      "id": "kommotis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει μακριά **μαλλιά**.",
+      "de": "Sie hat lange **Haare**."
+    },
+    {
+      "el": "Πλένω τα **μαλλιά** μου.",
+      "de": "Ich wasche meine **Haare**."
+    },
+    {
+      "el": "Τα **μαλλιά** σου είναι ωραία.",
+      "de": "Deine **Haare** sind schön."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "💇‍♀️"
+}

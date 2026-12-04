@@ -1,0 +1,37 @@
+{
+  "id": "kathimerina",
+  "greek": "καθημερινά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "täglich",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kathe-mera"
+    },
+    {
+      "id": "synithos"
+    },
+    {
+      "id": "panta"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Περπατάω **καθημερινά**.",
+      "de": "Ich gehe **täglich** spazieren."
+    },
+    {
+      "el": "Μιλάμε **καθημερινά**.",
+      "de": "Wir sprechen **täglich**."
+    },
+    {
+      "el": "Το μαγαζί είναι ανοιχτό **καθημερινά**.",
+      "de": "Der Laden ist **täglich** geöffnet."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📆"
+}

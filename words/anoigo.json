@@ -1,0 +1,112 @@
+{
+  "id": "anoigo",
+  "greek": "ανοίγω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "öffnen, aufmachen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xekleidono"
+    },
+    {
+      "id": "archizo"
+    },
+    {
+      "id": "kleino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ανοίγω** το παράθυρο.",
+      "de": "Ich **öffne** das Fenster."
+    },
+    {
+      "el": "Τι ώρα **ανοίγει** το μαγαζί;",
+      "de": "Wann **öffnet** der Laden?"
+    },
+    {
+      "el": "**Άνοιξε** την πόρτα, παρακαλώ!",
+      "de": "**Öffne** bitte die Tür!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ανοιγ-",
+      "einmal": "ανοιξ-"
+    },
+    "tip": "**-γ-** wird **-ξ-**: ανοίγω → άνοιξα. Im Aorist springt der Akzent nach vorne: **ά**νοιξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ανοίγω",
+          "ανοίγεις",
+          "ανοίγει",
+          "ανοίγουμε",
+          "ανοίγετε",
+          "ανοίγουν"
+        ],
+        "ich": "ich öffne",
+        "el": "**Ανοίγω** το παράθυρο.",
+        "de": "Ich **öffne** das Fenster."
+      },
+      "imperfekt": {
+        "forms": [
+          "άνοιγα",
+          "άνοιγες",
+          "άνοιγε",
+          "ανοίγαμε",
+          "ανοίγατε",
+          "άνοιγαν"
+        ],
+        "ich": "ich öffnete (gerade / oft)",
+        "el": "Κάθε πρωί **άνοιγα** το παράθυρο.",
+        "de": "Jeden Morgen **öffnete** ich das Fenster."
+      },
+      "aorist": {
+        "forms": [
+          "άνοιξα",
+          "άνοιξες",
+          "άνοιξε",
+          "ανοίξαμε",
+          "ανοίξατε",
+          "άνοιξαν"
+        ],
+        "ich": "ich öffnete (einmal)",
+        "el": "Χθες **άνοιξα** ένα κρασί.",
+        "de": "Gestern **öffnete** ich einen Wein."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ανοίγω",
+          "θα ανοίγεις",
+          "θα ανοίγει",
+          "θα ανοίγουμε",
+          "θα ανοίγετε",
+          "θα ανοίγουν"
+        ],
+        "ich": "ich werde (oft) öffnen",
+        "el": "Από αύριο **θα ανοίγω** στις οχτώ.",
+        "de": "Ab morgen **werde** ich um acht **öffnen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ανοίξω",
+          "θα ανοίξεις",
+          "θα ανοίξει",
+          "θα ανοίξουμε",
+          "θα ανοίξετε",
+          "θα ανοίξουν"
+        ],
+        "ich": "ich werde öffnen",
+        "el": "**Θα ανοίξω** την πόρτα.",
+        "de": "Ich **werde** die Tür **öffnen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "👐"
+}

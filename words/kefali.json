@@ -1,0 +1,38 @@
+{
+  "id": "kefali",
+  "greek": "κεφάλι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Kopf",
+  "gender_note": "Achtung: im Deutschen „der Kopf“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mallia"
+    },
+    {
+      "id": "prosopo"
+    },
+    {
+      "id": "laimos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πονάει το **κεφάλι** μου.",
+      "de": "Mir tut der **Kopf** weh."
+    },
+    {
+      "el": "Κούνησε το **κεφάλι**.",
+      "de": "Er schüttelte den **Kopf**."
+    },
+    {
+      "el": "Βάλε καπέλο στο **κεφάλι**.",
+      "de": "Setz dir einen Hut auf den **Kopf**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙆"
+}

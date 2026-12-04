@@ -1,0 +1,38 @@
+{
+  "id": "kathe",
+  "greek": "κάθε",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "jeder, jede, jedes (bleibt immer gleich)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "oloi"
+    },
+    {
+      "id": "kathe-mera"
+    },
+    {
+      "id": "kanenas",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κάθε** μέρα πίνω καφέ.",
+      "de": "**Jeden** Tag trinke ich Kaffee."
+    },
+    {
+      "el": "**Κάθε** Σάββατο πάω στη θάλασσα.",
+      "de": "**Jeden** Samstag fahre ich ans Meer."
+    },
+    {
+      "el": "**Κάθε** παιδί παίρνει ένα δώρο.",
+      "de": "**Jedes** Kind bekommt ein Geschenk."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔢"
+}

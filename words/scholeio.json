@@ -1,0 +1,38 @@
+{
+  "id": "scholeio",
+  "greek": "σχολείο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Schule",
+  "gender_note": "Achtung: im Deutschen „die Schule“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "frontistirio"
+    },
+    {
+      "id": "mathima"
+    },
+    {
+      "id": "panepistimio"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στο **σχολείο**.",
+      "de": "Ich gehe zur **Schule**."
+    },
+    {
+      "el": "Το **σχολείο** αρχίζει στις οχτώ.",
+      "de": "Die **Schule** beginnt um acht."
+    },
+    {
+      "el": "Το **σχολείο** είναι κοντά.",
+      "de": "Die **Schule** ist in der Nähe."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🏫"
+}

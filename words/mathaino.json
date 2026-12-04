@@ -1,0 +1,116 @@
+{
+  "id": "mathaino",
+  "greek": "μαθαίνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "lernen; erfahren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "diavazo"
+    },
+    {
+      "id": "spoudazo"
+    },
+    {
+      "id": "didasko",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μαθαίνω** ελληνικά.",
+      "de": "Ich **lerne** Griechisch."
+    },
+    {
+      "el": "Πού **μαθαίνεις** ελληνικά;",
+      "de": "Wo **lernst** du Griechisch?"
+    },
+    {
+      "el": "**Έμαθα** τα νέα.",
+      "de": "Ich **habe** die Neuigkeiten **erfahren**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Mathematik** kommt von μαθαίνω: ursprünglich „das Gelernte“."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "μαθαιν-",
+      "einmal": "μαθ-"
+    },
+    "tip": "Unregelmäßig! Der Einmal-Stamm ist kurz: **μαθ-** (έμαθα, θα μάθω). Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μαθαίνω",
+          "μαθαίνεις",
+          "μαθαίνει",
+          "μαθαίνουμε",
+          "μαθαίνετε",
+          "μαθαίνουν"
+        ],
+        "ich": "ich lerne",
+        "el": "**Μαθαίνω** ελληνικά.",
+        "de": "Ich **lerne** Griechisch."
+      },
+      "imperfekt": {
+        "forms": [
+          "μάθαινα",
+          "μάθαινες",
+          "μάθαινε",
+          "μαθαίναμε",
+          "μαθαίνατε",
+          "μάθαιναν"
+        ],
+        "ich": "ich lernte (gerade / oft)",
+        "el": "Στο σχολείο **μάθαινα** αγγλικά.",
+        "de": "In der Schule **lernte** ich Englisch."
+      },
+      "aorist": {
+        "forms": [
+          "έμαθα",
+          "έμαθες",
+          "έμαθε",
+          "μάθαμε",
+          "μάθατε",
+          "έμαθαν"
+        ],
+        "ich": "ich lernte (einmal)",
+        "el": "Πότε **έμαθες** ελληνικά;",
+        "de": "Wann **hast** du Griechisch **gelernt**?"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μαθαίνω",
+          "θα μαθαίνεις",
+          "θα μαθαίνει",
+          "θα μαθαίνουμε",
+          "θα μαθαίνετε",
+          "θα μαθαίνουν"
+        ],
+        "ich": "ich werde (oft) lernen",
+        "el": "Κάθε μέρα **θα μαθαίνω** μια λέξη.",
+        "de": "Jeden Tag **werde** ich ein Wort **lernen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μάθω",
+          "θα μάθεις",
+          "θα μάθει",
+          "θα μάθουμε",
+          "θα μάθετε",
+          "θα μάθουν"
+        ],
+        "ich": "ich werde lernen",
+        "el": "**Θα μάθω** να κολυμπάω.",
+        "de": "Ich **werde** schwimmen **lernen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "📚"
+}

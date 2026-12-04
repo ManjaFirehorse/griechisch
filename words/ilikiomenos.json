@@ -1,0 +1,38 @@
+{
+  "id": "ilikiomenos",
+  "greek": "ηλικιωμένος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "alt, betagt (ηλικιωμένος, ηλικιωμένη, ηλικιωμένο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "geros"
+    },
+    {
+      "id": "megalos"
+    },
+    {
+      "id": "nearos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ένας **ηλικιωμένος** κύριος.",
+      "de": "Ein **älterer** Herr."
+    },
+    {
+      "el": "Η γιαγιά είναι **ηλικιωμένη**.",
+      "de": "Oma ist **betagt**."
+    },
+    {
+      "el": "Βοηθάω τους **ηλικιωμένους**.",
+      "de": "Ich helfe den **Älteren**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "👴"
+}

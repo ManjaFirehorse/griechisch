@@ -1,0 +1,39 @@
+{
+  "id": "lathos",
+  "greek": "λάθος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Fehler; auch: falsch (κάνω λάθος = ich irre mich)",
+  "gender_note": "Achtung: im Deutschen „der Fehler“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sfalma"
+    },
+    {
+      "id": "gkafa"
+    },
+    {
+      "id": "sostos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έκανα ένα **λάθος**.",
+      "de": "Ich habe einen **Fehler** gemacht."
+    },
+    {
+      "el": "Συγγνώμη, **λάθος** αριθμός.",
+      "de": "Entschuldigung, **falsche** Nummer."
+    },
+    {
+      "el": "Κάνεις **λάθος**.",
+      "de": "Du **irrst dich**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "❌"
+}

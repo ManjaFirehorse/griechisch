@@ -1,0 +1,112 @@
+{
+  "id": "spoudazo",
+  "greek": "σπουδάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "studieren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mathaino"
+    },
+    {
+      "id": "diavazo"
+    },
+    {
+      "id": "didasko",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σπουδάζω** ιατρική.",
+      "de": "Ich **studiere** Medizin."
+    },
+    {
+      "el": "Τι **σπουδάζεις**;",
+      "de": "Was **studierst** du?"
+    },
+    {
+      "el": "**Σπούδασα** στην Αθήνα.",
+      "de": "Ich **habe** in Athen **studiert**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "σπουδαζ-",
+      "einmal": "σπουδασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: σπουδάζω → σπούδασα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σπουδάζω",
+          "σπουδάζεις",
+          "σπουδάζει",
+          "σπουδάζουμε",
+          "σπουδάζετε",
+          "σπουδάζουν"
+        ],
+        "ich": "ich studiere",
+        "el": "**Σπουδάζω** ιατρική.",
+        "de": "Ich **studiere** Medizin."
+      },
+      "imperfekt": {
+        "forms": [
+          "σπούδαζα",
+          "σπούδαζες",
+          "σπούδαζε",
+          "σπουδάζαμε",
+          "σπουδάζατε",
+          "σπούδαζαν"
+        ],
+        "ich": "ich studierte (gerade / oft)",
+        "el": "Τότε **σπούδαζα** ακόμα.",
+        "de": "Damals **studierte** ich noch."
+      },
+      "aorist": {
+        "forms": [
+          "σπούδασα",
+          "σπούδασες",
+          "σπούδασε",
+          "σπουδάσαμε",
+          "σπουδάσατε",
+          "σπούδασαν"
+        ],
+        "ich": "ich studierte (einmal)",
+        "el": "Πού **σπούδασες**;",
+        "de": "Wo **hast** du **studiert**?"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σπουδάζω",
+          "θα σπουδάζεις",
+          "θα σπουδάζει",
+          "θα σπουδάζουμε",
+          "θα σπουδάζετε",
+          "θα σπουδάζουν"
+        ],
+        "ich": "ich werde (oft) studieren",
+        "el": "Του χρόνου **θα σπουδάζω** στη Γερμανία.",
+        "de": "Nächstes Jahr **werde** ich in Deutschland **studieren**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σπουδάσω",
+          "θα σπουδάσεις",
+          "θα σπουδάσει",
+          "θα σπουδάσουμε",
+          "θα σπουδάσετε",
+          "θα σπουδάσουν"
+        ],
+        "ich": "ich werde studieren",
+        "el": "**Θα σπουδάσω** μουσική.",
+        "de": "Ich **werde** Musik **studieren**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎓"
+}

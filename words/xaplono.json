@@ -1,0 +1,112 @@
+{
+  "id": "xaplono",
+  "greek": "ξαπλώνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich hinlegen; liegen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "koimamai"
+    },
+    {
+      "id": "xekourazomai"
+    },
+    {
+      "id": "sikonomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ξαπλώνω** στον καναπέ.",
+      "de": "Ich **lege mich** aufs Sofa."
+    },
+    {
+      "el": "**Ξάπλωσε** λίγο!",
+      "de": "**Leg dich** ein bisschen **hin**!"
+    },
+    {
+      "el": "Ο σκύλος **ξαπλώνει** στον ήλιο.",
+      "de": "Der Hund **liegt** in der Sonne."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξαπλων-",
+      "einmal": "ξαπλωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: ξαπλώνω → ξάπλωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξαπλώνω",
+          "ξαπλώνεις",
+          "ξαπλώνει",
+          "ξαπλώνουμε",
+          "ξαπλώνετε",
+          "ξαπλώνουν"
+        ],
+        "ich": "ich lege mich hin",
+        "el": "**Ξαπλώνω** στον καναπέ.",
+        "de": "Ich **lege mich** aufs Sofa."
+      },
+      "imperfekt": {
+        "forms": [
+          "ξάπλωνα",
+          "ξάπλωνες",
+          "ξάπλωνε",
+          "ξαπλώναμε",
+          "ξαπλώνατε",
+          "ξάπλωναν"
+        ],
+        "ich": "ich legte mich hin (gerade / oft)",
+        "el": "Το μεσημέρι **ξάπλωνα** λίγο.",
+        "de": "Mittags **legte** ich **mich** kurz **hin**."
+      },
+      "aorist": {
+        "forms": [
+          "ξάπλωσα",
+          "ξάπλωσες",
+          "ξάπλωσε",
+          "ξαπλώσαμε",
+          "ξαπλώσατε",
+          "ξάπλωσαν"
+        ],
+        "ich": "ich legte mich hin (einmal)",
+        "el": "**Ξάπλωσα** στην παραλία.",
+        "de": "Ich **legte mich** an den Strand."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξαπλώνω",
+          "θα ξαπλώνεις",
+          "θα ξαπλώνει",
+          "θα ξαπλώνουμε",
+          "θα ξαπλώνετε",
+          "θα ξαπλώνουν"
+        ],
+        "ich": "ich werde (oft) mich hinlegen",
+        "el": "Μετά το φαγητό **θα ξαπλώνω**.",
+        "de": "Nach dem Essen **werde** ich **mich hinlegen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξαπλώσω",
+          "θα ξαπλώσεις",
+          "θα ξαπλώσει",
+          "θα ξαπλώσουμε",
+          "θα ξαπλώσετε",
+          "θα ξαπλώσουν"
+        ],
+        "ich": "ich werde mich hinlegen",
+        "el": "**Θα ξαπλώσω** νωρίς.",
+        "de": "Ich **werde mich** früh **hinlegen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🛌"
+}

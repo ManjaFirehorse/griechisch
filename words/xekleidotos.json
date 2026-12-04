@@ -1,0 +1,38 @@
+{
+  "id": "xekleidotos",
+  "greek": "ξεκλείδωτος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "unverschlossen (ξεκλείδωτος, ξεκλείδωτη, ξεκλείδωτο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "anoichtos"
+    },
+    {
+      "id": "elevtheros"
+    },
+    {
+      "id": "kleidomenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η πόρτα είναι **ξεκλείδωτη**.",
+      "de": "Die Tür ist **unverschlossen**."
+    },
+    {
+      "el": "Το αυτοκίνητο ήταν **ξεκλείδωτο**.",
+      "de": "Das Auto war **unverschlossen**."
+    },
+    {
+      "el": "Άφησες το σπίτι **ξεκλείδωτο**;",
+      "de": "Hast du das Haus **unverschlossen** gelassen?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🗝️"
+}

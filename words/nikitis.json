@@ -1,0 +1,42 @@
+{
+  "id": "nikitis",
+  "greek": "νικητής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sieger, der Gewinner",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "protathlitis"
+    },
+    {
+      "id": "niki"
+    },
+    {
+      "id": "ittimenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ποιος είναι ο **νικητής**;",
+      "de": "Wer ist der **Sieger**?"
+    },
+    {
+      "el": "Ο **νικητής** παίρνει ένα δώρο.",
+      "de": "Der **Gewinner** bekommt ein Geschenk."
+    },
+    {
+      "el": "Είσαι ο **νικητής**!",
+      "de": "Du bist der **Gewinner**!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Nike**, die Siegesgöttin (und die Sportmarke), heißt auf Griechisch νίκη = der Sieg."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🥇"
+}

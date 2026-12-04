@@ -1,0 +1,45 @@
+{
+  "id": "kathe-mera",
+  "greek": "κάθε μέρα",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "jeden Tag",
+  "parts": [
+    {
+      "id": "kathe"
+    },
+    {
+      "id": "mera"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kathimerina"
+    },
+    {
+      "id": "sychna"
+    },
+    {
+      "id": "pote",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πίνω καφέ **κάθε μέρα**.",
+      "de": "Ich trinke **jeden Tag** Kaffee."
+    },
+    {
+      "el": "**Κάθε μέρα** μαθαίνω μια λέξη.",
+      "de": "**Jeden Tag** lerne ich ein Wort."
+    },
+    {
+      "el": "Δουλεύω **κάθε μέρα**.",
+      "de": "Ich arbeite **jeden Tag**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "📅"
+}

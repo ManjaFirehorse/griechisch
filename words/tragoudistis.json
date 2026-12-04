@@ -1,0 +1,37 @@
+{
+  "id": "tragoudistis",
+  "greek": "τραγουδιστής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sänger (η τραγουδίστρια = die Sängerin)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tragoudistria"
+    },
+    {
+      "id": "mousikos"
+    },
+    {
+      "id": "tragoudi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **τραγουδιστής** είναι πολύ γνωστός.",
+      "de": "Der **Sänger** ist sehr bekannt."
+    },
+    {
+      "el": "Ποιος είναι ο **τραγουδιστής**;",
+      "de": "Wer ist der **Sänger**?"
+    },
+    {
+      "el": "Ο αγαπημένος μου **τραγουδιστής**.",
+      "de": "Mein **Lieblingssänger**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎤"
+}

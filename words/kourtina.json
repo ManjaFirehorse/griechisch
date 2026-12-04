@@ -1,0 +1,38 @@
+{
+  "id": "kourtina",
+  "greek": "κουρτίνα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Vorhang, die Gardine",
+  "gender_note": "Achtung: im Deutschen „der Vorhang“ (aber „die Gardine“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parathyro"
+    },
+    {
+      "id": "stori"
+    },
+    {
+      "id": "tzami"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κλείσε την **κουρτίνα**.",
+      "de": "Zieh den **Vorhang** zu."
+    },
+    {
+      "el": "Οι **κουρτίνες** είναι άσπρες.",
+      "de": "Die **Vorhänge** sind weiß."
+    },
+    {
+      "el": "Άνοιξε τις **κουρτίνες**!",
+      "de": "Mach die **Vorhänge** auf!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🪟"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "prospatho",
+  "greek": "προσπαθώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "versuchen, sich bemühen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kataferno"
+    },
+    {
+      "id": "dokimazo"
+    },
+    {
+      "id": "paratao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Προσπαθώ** να μιλάω ελληνικά.",
+      "de": "Ich **versuche**, Griechisch zu sprechen."
+    },
+    {
+      "el": "**Προσπάθησε** ξανά!",
+      "de": "**Versuch** es nochmal!"
+    },
+    {
+      "el": "**Προσπαθούμε** πολύ.",
+      "de": "Wir **geben uns** viel **Mühe**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "προσπαθ-",
+      "einmal": "προσπαθησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: προσπαθώ → προσπάθησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "προσπαθώ",
+          "προσπαθείς",
+          "προσπαθεί",
+          "προσπαθούμε",
+          "προσπαθείτε",
+          "προσπαθούν"
+        ],
+        "ich": "ich versuche",
+        "el": "**Προσπαθώ** να μιλάω ελληνικά.",
+        "de": "Ich **versuche**, Griechisch zu sprechen."
+      },
+      "imperfekt": {
+        "forms": [
+          "προσπαθούσα",
+          "προσπαθούσες",
+          "προσπαθούσε",
+          "προσπαθούσαμε",
+          "προσπαθούσατε",
+          "προσπαθούσαν"
+        ],
+        "ich": "ich versuchte (gerade / oft)",
+        "el": "**Προσπαθούσα** να κοιμηθώ.",
+        "de": "Ich **versuchte** zu schlafen."
+      },
+      "aorist": {
+        "forms": [
+          "προσπάθησα",
+          "προσπάθησες",
+          "προσπάθησε",
+          "προσπαθήσαμε",
+          "προσπαθήσατε",
+          "προσπάθησαν"
+        ],
+        "ich": "ich versuchte (einmal)",
+        "el": "**Προσπάθησα**, αλλά δεν μπόρεσα.",
+        "de": "Ich **habe** es **versucht**, aber es ging nicht."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα προσπαθώ",
+          "θα προσπαθείς",
+          "θα προσπαθεί",
+          "θα προσπαθούμε",
+          "θα προσπαθείτε",
+          "θα προσπαθούν"
+        ],
+        "ich": "ich werde (oft) versuchen",
+        "el": "**Θα προσπαθώ** κάθε μέρα.",
+        "de": "Ich **werde** es jeden Tag **versuchen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα προσπαθήσω",
+          "θα προσπαθήσεις",
+          "θα προσπαθήσει",
+          "θα προσπαθήσουμε",
+          "θα προσπαθήσετε",
+          "θα προσπαθήσουν"
+        ],
+        "ich": "ich werde versuchen",
+        "el": "**Θα προσπαθήσω**.",
+        "de": "Ich **werde** es **versuchen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎯"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "fevgo",
+  "greek": "φεύγω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "weggehen, abfahren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pigaino"
+    },
+    {
+      "id": "erchomai",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "ftano",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Φεύγω** τώρα.",
+      "de": "Ich **gehe** jetzt."
+    },
+    {
+      "el": "Το τρένο **φεύγει** στις δέκα.",
+      "de": "Der Zug **fährt** um zehn **ab**."
+    },
+    {
+      "el": "Πότε **έφυγες**;",
+      "de": "Wann **bist** du **gegangen**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φευγ-",
+      "einmal": "φυγ-"
+    },
+    "tip": "Unregelmäßig: **-ευ-** wird **-υ-**: φεύγω → έφυγα, θα φύγω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φεύγω",
+          "φεύγεις",
+          "φεύγει",
+          "φεύγουμε",
+          "φεύγετε",
+          "φεύγουν"
+        ],
+        "ich": "ich gehe weg",
+        "el": "**Φεύγω** τώρα.",
+        "de": "Ich **gehe** jetzt."
+      },
+      "imperfekt": {
+        "forms": [
+          "έφευγα",
+          "έφευγες",
+          "έφευγε",
+          "φεύγαμε",
+          "φεύγατε",
+          "έφευγαν"
+        ],
+        "ich": "ich ging weg (gerade / oft)",
+        "el": "**Έφευγα** πάντα στις πέντε.",
+        "de": "Ich **ging** immer um fünf."
+      },
+      "aorist": {
+        "forms": [
+          "έφυγα",
+          "έφυγες",
+          "έφυγε",
+          "φύγαμε",
+          "φύγατε",
+          "έφυγαν"
+        ],
+        "ich": "ich ging weg (einmal)",
+        "el": "Ο Νίκος **έφυγε** νωρίς.",
+        "de": "Nikos **ist** früh **gegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φεύγω",
+          "θα φεύγεις",
+          "θα φεύγει",
+          "θα φεύγουμε",
+          "θα φεύγετε",
+          "θα φεύγουν"
+        ],
+        "ich": "ich werde (oft) weggehen",
+        "el": "Από αύριο **θα φεύγω** νωρίτερα.",
+        "de": "Ab morgen **werde** ich früher **gehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φύγω",
+          "θα φύγεις",
+          "θα φύγει",
+          "θα φύγουμε",
+          "θα φύγετε",
+          "θα φύγουν"
+        ],
+        "ich": "ich werde weggehen",
+        "el": "**Θα φύγω** σε λίγο.",
+        "de": "Ich **werde** gleich **gehen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "👋"
+}

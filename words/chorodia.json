@@ -1,0 +1,42 @@
+{
+  "id": "chorodia",
+  "greek": "χορωδία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Chor",
+  "gender_note": "Achtung: im Deutschen „der Chor“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tragoudistis"
+    },
+    {
+      "id": "mpanta"
+    },
+    {
+      "id": "orchistra"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τραγουδάω σε μια **χορωδία**.",
+      "de": "Ich singe in einem **Chor**."
+    },
+    {
+      "el": "Η **χορωδία** τραγουδάει στην εκκλησία.",
+      "de": "Der **Chor** singt in der Kirche."
+    },
+    {
+      "el": "Η **χορωδία** έχει είκοσι άτομα.",
+      "de": "Der **Chor** hat zwanzig Leute."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Chor** kommt von griechisch χορός (Tanz, Reigen)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎶"
+}

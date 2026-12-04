@@ -1,0 +1,112 @@
+{
+  "id": "pairno",
+  "greek": "παίρνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "nehmen; bekommen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dechomai"
+    },
+    {
+      "id": "agorazo"
+    },
+    {
+      "id": "dino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Παίρνω** έναν καφέ.",
+      "de": "Ich **nehme** einen Kaffee."
+    },
+    {
+      "el": "**Παίρνεις** το λεωφορείο;",
+      "de": "**Nimmst** du den Bus?"
+    },
+    {
+      "el": "**Πήρα** ένα δώρο.",
+      "de": "Ich **habe** ein Geschenk **bekommen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "παιρν-",
+      "einmal": "πάρ- / πήρ-"
+    },
+    "tip": "Unregelmäßig! παίρνω → **πήρα** (Aorist), θα **πάρω** (Futur). Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "παίρνω",
+          "παίρνεις",
+          "παίρνει",
+          "παίρνουμε",
+          "παίρνετε",
+          "παίρνουν"
+        ],
+        "ich": "ich nehme",
+        "el": "**Παίρνω** έναν καφέ.",
+        "de": "Ich **nehme** einen Kaffee."
+      },
+      "imperfekt": {
+        "forms": [
+          "έπαιρνα",
+          "έπαιρνες",
+          "έπαιρνε",
+          "παίρναμε",
+          "παίρνατε",
+          "έπαιρναν"
+        ],
+        "ich": "ich nahm (gerade / oft)",
+        "el": "Κάθε μέρα **έπαιρνα** το μετρό.",
+        "de": "Jeden Tag **nahm** ich die U-Bahn."
+      },
+      "aorist": {
+        "forms": [
+          "πήρα",
+          "πήρες",
+          "πήρε",
+          "πήραμε",
+          "πήρατε",
+          "πήραν"
+        ],
+        "ich": "ich nahm (einmal)",
+        "el": "**Πήρα** το τρένο.",
+        "de": "Ich **nahm** den Zug."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα παίρνω",
+          "θα παίρνεις",
+          "θα παίρνει",
+          "θα παίρνουμε",
+          "θα παίρνετε",
+          "θα παίρνουν"
+        ],
+        "ich": "ich werde (oft) nehmen",
+        "el": "Από τώρα **θα παίρνω** το ποδήλατο.",
+        "de": "Ab jetzt **werde** ich das Fahrrad **nehmen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πάρω",
+          "θα πάρεις",
+          "θα πάρει",
+          "θα πάρουμε",
+          "θα πάρετε",
+          "θα πάρουν"
+        ],
+        "ich": "ich werde nehmen",
+        "el": "**Θα πάρω** ένα νερό.",
+        "de": "Ich **werde** ein Wasser **nehmen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🤲"
+}

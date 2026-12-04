@@ -1,0 +1,38 @@
+{
+  "id": "piato",
+  "greek": "πιάτο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Teller; das Gericht",
+  "gender_note": "Achtung: im Deutschen „der Teller“ (aber „das Gericht“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "potiri"
+    },
+    {
+      "id": "machairopirouna"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πλένω τα **πιάτα**.",
+      "de": "Ich spüle die **Teller**."
+    },
+    {
+      "el": "Ένα **πιάτο** μακαρόνια, παρακαλώ.",
+      "de": "Einen **Teller** Nudeln, bitte."
+    },
+    {
+      "el": "Ποιο είναι το αγαπημένο σου **πιάτο**;",
+      "de": "Was ist dein **Lieblingsgericht**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🍽️"
+}

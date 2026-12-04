@@ -1,0 +1,42 @@
+{
+  "id": "neos",
+  "greek": "νέος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "jung; neu (νέος, νέα, νέο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "nearos"
+    },
+    {
+      "id": "kainourgios"
+    },
+    {
+      "id": "palios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **νέος**.",
+      "de": "Er ist sehr **jung**."
+    },
+    {
+      "el": "Έχω **νέο** κινητό.",
+      "de": "Ich habe ein **neues** Handy."
+    },
+    {
+      "el": "Ο **νέος** δάσκαλος είναι καλός.",
+      "de": "Der **neue** Lehrer ist gut."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Neo**n, **neo**klassisch: neo = neu."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌱"
+}

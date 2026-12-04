@@ -1,0 +1,112 @@
+{
+  "id": "kleino",
+  "greek": "κλείνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schließen, zumachen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kleidono"
+    },
+    {
+      "id": "teleiono"
+    },
+    {
+      "id": "anoigo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κλείνω** την πόρτα.",
+      "de": "Ich **schließe** die Tür."
+    },
+    {
+      "el": "Το μαγαζί **κλείνει** στις εννιά.",
+      "de": "Der Laden **schließt** um neun."
+    },
+    {
+      "el": "**Κλείσε** το παράθυρο!",
+      "de": "**Mach** das Fenster **zu**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κλειν-",
+      "einmal": "κλεισ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: κλείνω → έκλεισα. Vorne kommt ein **ε-** dazu (έκλεισα), aber nicht bei κλείσαμε.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κλείνω",
+          "κλείνεις",
+          "κλείνει",
+          "κλείνουμε",
+          "κλείνετε",
+          "κλείνουν"
+        ],
+        "ich": "ich schließe",
+        "el": "**Κλείνω** την πόρτα.",
+        "de": "Ich **schließe** die Tür."
+      },
+      "imperfekt": {
+        "forms": [
+          "έκλεινα",
+          "έκλεινες",
+          "έκλεινε",
+          "κλείναμε",
+          "κλείνατε",
+          "έκλειναν"
+        ],
+        "ich": "ich schloss (gerade / oft)",
+        "el": "Πάντα **έκλεινα** το φως.",
+        "de": "Ich **machte** immer das Licht **aus**."
+      },
+      "aorist": {
+        "forms": [
+          "έκλεισα",
+          "έκλεισες",
+          "έκλεισε",
+          "κλείσαμε",
+          "κλείσατε",
+          "έκλεισαν"
+        ],
+        "ich": "ich schloss (einmal)",
+        "el": "**Έκλεισα** το τηλέφωνο.",
+        "de": "Ich **legte** auf."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κλείνω",
+          "θα κλείνεις",
+          "θα κλείνει",
+          "θα κλείνουμε",
+          "θα κλείνετε",
+          "θα κλείνουν"
+        ],
+        "ich": "ich werde (oft) schließen",
+        "el": "Το βράδυ **θα κλείνω** το παράθυρο.",
+        "de": "Abends **werde** ich das Fenster **schließen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κλείσω",
+          "θα κλείσεις",
+          "θα κλείσει",
+          "θα κλείσουμε",
+          "θα κλείσετε",
+          "θα κλείσουν"
+        ],
+        "ich": "ich werde schließen",
+        "el": "**Θα κλείσω** την πόρτα.",
+        "de": "Ich **werde** die Tür **schließen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔒"
+}

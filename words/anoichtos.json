@@ -1,0 +1,38 @@
+{
+  "id": "anoichtos",
+  "greek": "ανοιχτός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "offen, geöffnet (ανοιχτός, ανοιχτή, ανοιχτό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "elevtheros"
+    },
+    {
+      "id": "xekleidotos"
+    },
+    {
+      "id": "kleistos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το μαγαζί είναι **ανοιχτό**.",
+      "de": "Der Laden ist **offen**."
+    },
+    {
+      "el": "Η πόρτα είναι **ανοιχτή**.",
+      "de": "Die Tür ist **offen**."
+    },
+    {
+      "el": "Είναι **ανοιχτό** την Κυριακή;",
+      "de": "Ist sonntags **geöffnet**?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🔓"
+}

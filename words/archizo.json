@@ -1,0 +1,112 @@
+{
+  "id": "archizo",
+  "greek": "αρχίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "anfangen, beginnen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xekinao"
+    },
+    {
+      "id": "anoigo"
+    },
+    {
+      "id": "teleiono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το μάθημα **αρχίζει** στις έξι.",
+      "de": "Der Unterricht **beginnt** um sechs."
+    },
+    {
+      "el": "**Αρχίζω** δουλειά αύριο.",
+      "de": "Ich **fange** morgen mit der Arbeit **an**."
+    },
+    {
+      "el": "**Άρχισε** να βρέχει.",
+      "de": "Es **fing an** zu regnen."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αρχιζ-",
+      "einmal": "αρχισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: αρχίζω → άρχισα. Im Aorist springt der Akzent nach vorne.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αρχίζω",
+          "αρχίζεις",
+          "αρχίζει",
+          "αρχίζουμε",
+          "αρχίζετε",
+          "αρχίζουν"
+        ],
+        "ich": "ich fange an",
+        "el": "**Αρχίζω** δουλειά αύριο.",
+        "de": "Ich **fange** morgen mit der Arbeit **an**."
+      },
+      "imperfekt": {
+        "forms": [
+          "άρχιζα",
+          "άρχιζες",
+          "άρχιζε",
+          "αρχίζαμε",
+          "αρχίζατε",
+          "άρχιζαν"
+        ],
+        "ich": "ich fing an (gerade / oft)",
+        "el": "Πάντα **άρχιζα** με καφέ.",
+        "de": "Ich **fing** immer mit Kaffee **an**."
+      },
+      "aorist": {
+        "forms": [
+          "άρχισα",
+          "άρχισες",
+          "άρχισε",
+          "αρχίσαμε",
+          "αρχίσατε",
+          "άρχισαν"
+        ],
+        "ich": "ich fing an (einmal)",
+        "el": "Η ταινία **άρχισε**.",
+        "de": "Der Film **hat angefangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αρχίζω",
+          "θα αρχίζεις",
+          "θα αρχίζει",
+          "θα αρχίζουμε",
+          "θα αρχίζετε",
+          "θα αρχίζουν"
+        ],
+        "ich": "ich werde (oft) anfangen",
+        "el": "Από Δευτέρα **θα αρχίζω** στις οχτώ.",
+        "de": "Ab Montag **werde** ich um acht **anfangen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αρχίσω",
+          "θα αρχίσεις",
+          "θα αρχίσει",
+          "θα αρχίσουμε",
+          "θα αρχίσετε",
+          "θα αρχίσουν"
+        ],
+        "ich": "ich werde anfangen",
+        "el": "Πότε **θα αρχίσεις**;",
+        "de": "Wann **wirst** du **anfangen**?"
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "▶️"
+}

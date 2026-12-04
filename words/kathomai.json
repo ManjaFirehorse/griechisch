@@ -1,0 +1,112 @@
+{
+  "id": "kathomai",
+  "greek": "κάθομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sitzen; sich setzen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "stekomai"
+    },
+    {
+      "id": "xaplono"
+    },
+    {
+      "id": "sikonomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κάθομαι** στον καναπέ.",
+      "de": "Ich **sitze** auf dem Sofa."
+    },
+    {
+      "el": "**Κάτσε** εδώ!",
+      "de": "**Setz dich** hierher!"
+    },
+    {
+      "el": "Πού **κάθεσαι**;",
+      "de": "Wo **wohnst** du? (wörtlich: wo sitzt du?)"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καθ-",
+      "einmal": "καθισ-"
+    },
+    "tip": "Endet auf **-ομαι**, bedeutet aber einfach „sitzen“. Aorist mit **-ισ-** und normalen Endungen: **κά**θισα, θα καθίσω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κάθομαι",
+          "κάθεσαι",
+          "κάθεται",
+          "καθόμαστε",
+          "κάθεστε",
+          "κάθονται"
+        ],
+        "ich": "ich sitze",
+        "el": "**Κάθομαι** στον καναπέ.",
+        "de": "Ich **sitze** auf dem Sofa."
+      },
+      "imperfekt": {
+        "forms": [
+          "καθόμουν",
+          "καθόσουν",
+          "καθόταν",
+          "καθόμασταν",
+          "καθόσασταν",
+          "κάθονταν"
+        ],
+        "ich": "ich saß (gerade / oft)",
+        "el": "**Καθόμουν** στο μπαλκόνι.",
+        "de": "Ich **saß** auf dem Balkon."
+      },
+      "aorist": {
+        "forms": [
+          "κάθισα",
+          "κάθισες",
+          "κάθισε",
+          "καθίσαμε",
+          "καθίσατε",
+          "κάθισαν"
+        ],
+        "ich": "ich setzte mich (einmal)",
+        "el": "**Κάθισα** δίπλα στο παράθυρο.",
+        "de": "Ich **setzte mich** ans Fenster."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κάθομαι",
+          "θα κάθεσαι",
+          "θα κάθεται",
+          "θα καθόμαστε",
+          "θα κάθεστε",
+          "θα κάθονται"
+        ],
+        "ich": "ich werde (oft) sitzen",
+        "el": "**Θα κάθομαι** εδώ κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag hier **sitzen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα καθίσω",
+          "θα καθίσεις",
+          "θα καθίσει",
+          "θα καθίσουμε",
+          "θα καθίσετε",
+          "θα καθίσουν"
+        ],
+        "ich": "ich werde mich setzen",
+        "el": "Πού **θα καθίσεις**;",
+        "de": "Wo **wirst** du **dich setzen**?"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🪑"
+}

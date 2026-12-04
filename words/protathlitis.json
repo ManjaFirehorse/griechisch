@@ -1,0 +1,45 @@
+{
+  "id": "protathlitis",
+  "greek": "πρωταθλητής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Meister, der Champion (η πρωταθλήτρια = die Meisterin)",
+  "parts": [
+    {
+      "id": "protos"
+    },
+    {
+      "id": "athlitis"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "nikitis"
+    },
+    {
+      "id": "protathlitria"
+    },
+    {
+      "id": "ittimenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **πρωταθλητής** στο κολύμπι.",
+      "de": "Er ist **Meister** im Schwimmen."
+    },
+    {
+      "el": "Ο Νίκος είναι **πρωταθλητής** Ελλάδας.",
+      "de": "Nikos ist griechischer **Meister**."
+    },
+    {
+      "el": "Θέλω να γίνω **πρωταθλητής**.",
+      "de": "Ich will **Champion** werden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🏆"
+}

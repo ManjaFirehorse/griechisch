@@ -1,0 +1,38 @@
+{
+  "id": "kathisma",
+  "greek": "κάθισμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sitz",
+  "gender_note": "Achtung: im Deutschen „der Sitz“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thesi"
+    },
+    {
+      "id": "karekla"
+    },
+    {
+      "id": "kanapes"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **κάθισμα** είναι άνετο.",
+      "de": "Der **Sitz** ist bequem."
+    },
+    {
+      "el": "Το παιδί κάθεται στο πίσω **κάθισμα**.",
+      "de": "Das Kind sitzt auf dem hinteren **Sitz**."
+    },
+    {
+      "el": "Υπάρχει ελεύθερο **κάθισμα**;",
+      "de": "Gibt es einen freien **Sitz**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "💺"
+}

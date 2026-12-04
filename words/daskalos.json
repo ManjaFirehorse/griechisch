@@ -1,0 +1,38 @@
+{
+  "id": "daskalos",
+  "greek": "δάσκαλος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Lehrer (η δασκάλα = die Lehrerin)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "didasko"
+    },
+    {
+      "id": "kathigitis"
+    },
+    {
+      "id": "mathitis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **δάσκαλος** είναι αυστηρός.",
+      "de": "Der **Lehrer** ist streng."
+    },
+    {
+      "el": "Η **δασκάλα** μου είναι από την Κρήτη.",
+      "de": "Meine **Lehrerin** ist aus Kreta."
+    },
+    {
+      "el": "Θέλω να γίνω **δάσκαλος**.",
+      "de": "Ich will **Lehrer** werden."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🧑‍🏫"
+}

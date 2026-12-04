@@ -1,0 +1,38 @@
+{
+  "id": "kleistos",
+  "greek": "κλειστός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "geschlossen, zu (κλειστός, κλειστή, κλειστό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kleidomenos"
+    },
+    {
+      "id": "kleino"
+    },
+    {
+      "id": "anoichtos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το μαγαζί είναι **κλειστό**.",
+      "de": "Der Laden ist **geschlossen**."
+    },
+    {
+      "el": "Η πόρτα είναι **κλειστή**.",
+      "de": "Die Tür ist **zu**."
+    },
+    {
+      "el": "Την Κυριακή είναι **κλειστά**.",
+      "de": "Sonntags ist **geschlossen**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "⛔"
+}

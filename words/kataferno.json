@@ -1,0 +1,111 @@
+{
+  "id": "kataferno",
+  "greek": "καταφέρνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schaffen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mporo"
+    },
+    {
+      "id": "petychaino"
+    },
+    {
+      "id": "prospatho"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **καταφέρνω**!",
+      "de": "Ich **schaffe** es!"
+    },
+    {
+      "el": "**Τα κατάφερες**!",
+      "de": "Du **hast** es **geschafft**!"
+    },
+    {
+      "el": "Δεν το **καταφέρνω** μόνη μου.",
+      "de": "Ich **schaffe** es nicht allein."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καταφερν-",
+      "einmal": "καταφερ-"
+    },
+    "tip": "Im Aorist fällt das **-ν-** weg: καταφέρνω → κατάφερα, θα καταφέρω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "καταφέρνω",
+          "καταφέρνεις",
+          "καταφέρνει",
+          "καταφέρνουμε",
+          "καταφέρνετε",
+          "καταφέρνουν"
+        ],
+        "ich": "ich schaffe",
+        "el": "Το **καταφέρνω**!",
+        "de": "Ich **schaffe** es!"
+      },
+      "imperfekt": {
+        "forms": [
+          "κατάφερνα",
+          "κατάφερνες",
+          "κατάφερνε",
+          "καταφέρναμε",
+          "καταφέρνατε",
+          "κατάφερναν"
+        ],
+        "ich": "ich schaffte (gerade / oft)",
+        "el": "Πάντα το **κατάφερνε**.",
+        "de": "Er **schaffte** es immer."
+      },
+      "aorist": {
+        "forms": [
+          "κατάφερα",
+          "κατάφερες",
+          "κατάφερε",
+          "καταφέραμε",
+          "καταφέρατε",
+          "κατάφεραν"
+        ],
+        "ich": "ich schaffte (einmal)",
+        "el": "**Τα καταφέραμε**!",
+        "de": "Wir **haben** es **geschafft**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα καταφέρνω",
+          "θα καταφέρνεις",
+          "θα καταφέρνει",
+          "θα καταφέρνουμε",
+          "θα καταφέρνετε",
+          "θα καταφέρνουν"
+        ],
+        "ich": "ich werde (oft) schaffen",
+        "el": "**Θα τα καταφέρνω** καλύτερα.",
+        "de": "Ich **werde** es besser **schaffen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα καταφέρω",
+          "θα καταφέρεις",
+          "θα καταφέρει",
+          "θα καταφέρουμε",
+          "θα καταφέρετε",
+          "θα καταφέρουν"
+        ],
+        "ich": "ich werde schaffen",
+        "el": "**Θα τα καταφέρεις**!",
+        "de": "Du **wirst** es **schaffen**!"
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙌"
+}

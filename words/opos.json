@@ -1,0 +1,37 @@
+{
+  "id": "opos",
+  "greek": "όπως",
+  "article": "",
+  "full": true,
+  "pos": "Konjunktion",
+  "german": "wie",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "san"
+    },
+    {
+      "id": "os"
+    },
+    {
+      "id": "pos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Όπως** θέλεις.",
+      "de": "**Wie** du willst."
+    },
+    {
+      "el": "Κάνε **όπως** εγώ.",
+      "de": "Mach es **wie** ich."
+    },
+    {
+      "el": "**Όπως** είπα...",
+      "de": "**Wie** ich sagte ..."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🟰"
+}

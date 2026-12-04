@@ -1,0 +1,38 @@
+{
+  "id": "frontistirio",
+  "greek": "φροντιστήριο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Nachhilfeschule, die Sprachschule (private Kurse am Nachmittag)",
+  "gender_note": "Achtung: im Deutschen „die Schule“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "scholeio"
+    },
+    {
+      "id": "mathima"
+    },
+    {
+      "id": "daskalos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στο **φροντιστήριο** τρεις φορές την εβδομάδα.",
+      "de": "Ich gehe dreimal pro Woche in die **Sprachschule**."
+    },
+    {
+      "el": "Το **φροντιστήριο** είναι κοντά στο σπίτι.",
+      "de": "Die **Nachhilfeschule** ist nah beim Haus."
+    },
+    {
+      "el": "Μαθαίνω ελληνικά σε **φροντιστήριο**.",
+      "de": "Ich lerne Griechisch in einer **Sprachschule**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "✏️"
+}

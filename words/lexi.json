@@ -1,0 +1,42 @@
+{
+  "id": "lexi",
+  "greek": "λέξη",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Wort",
+  "gender_note": "Achtung: im Deutschen „das Wort“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "logia"
+    },
+    {
+      "id": "frasi"
+    },
+    {
+      "id": "glossa"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι σημαίνει αυτή η **λέξη**;",
+      "de": "Was bedeutet dieses **Wort**?"
+    },
+    {
+      "el": "Μαθαίνω νέες **λέξεις**.",
+      "de": "Ich lerne neue **Wörter**."
+    },
+    {
+      "el": "Δεν ξέρω τη **λέξη**.",
+      "de": "Ich kenne das **Wort** nicht."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Lexikon** kommt von λέξη: ein Buch voller Wörter."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔤"
+}

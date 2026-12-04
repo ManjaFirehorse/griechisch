@@ -1,0 +1,38 @@
+{
+  "id": "nearos",
+  "greek": "νεαρός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "jung (νεαρός, νεαρή, νεαρό); ο νεαρός = der junge Mann",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "neos"
+    },
+    {
+      "id": "mikros"
+    },
+    {
+      "id": "ilikiomenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ένας **νεαρός** με ρώτησε τον δρόμο.",
+      "de": "Ein **junger Mann** hat mich nach dem Weg gefragt."
+    },
+    {
+      "el": "Είναι ακόμα πολύ **νεαρή**.",
+      "de": "Sie ist noch sehr **jung**."
+    },
+    {
+      "el": "Ο **νεαρός** σερβιτόρος είναι ευγενικός.",
+      "de": "Der **junge** Kellner ist höflich."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🧑"
+}

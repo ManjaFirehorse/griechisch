@@ -1,0 +1,38 @@
+{
+  "id": "gkafa",
+  "greek": "γκάφα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Patzer, der Fauxpas",
+  "gender_note": "Achtung: im Deutschen „der Patzer“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lathos"
+    },
+    {
+      "id": "sfalma"
+    },
+    {
+      "id": "ntropi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έκανα μια **γκάφα**!",
+      "de": "Ich habe einen **Patzer** gemacht!"
+    },
+    {
+      "el": "Τι **γκάφα**!",
+      "de": "Was für ein **Fauxpas**!"
+    },
+    {
+      "el": "Ήταν μεγάλη **γκάφα**.",
+      "de": "Das war ein großer **Patzer**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙈"
+}

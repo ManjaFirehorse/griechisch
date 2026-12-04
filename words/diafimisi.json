@@ -1,0 +1,37 @@
+{
+  "id": "diafimisi",
+  "greek": "διαφήμιση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Werbung, die Reklame",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "afisa"
+    },
+    {
+      "id": "anakoinosi"
+    },
+    {
+      "id": "diafimistiko"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η τηλεόραση έχει πολλές **διαφημίσεις**.",
+      "de": "Im Fernsehen gibt es viel **Werbung**."
+    },
+    {
+      "el": "Είδα τη **διαφήμιση** στο ίντερνετ.",
+      "de": "Ich habe die **Werbung** im Internet gesehen."
+    },
+    {
+      "el": "Δουλεύω στη **διαφήμιση**.",
+      "de": "Ich arbeite in der **Werbung**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "📣"
+}

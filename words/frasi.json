@@ -1,0 +1,42 @@
+{
+  "id": "frasi",
+  "greek": "φράση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Satz, die Redewendung",
+  "gender_note": "Achtung: im Deutschen „der Satz“ (aber „die Phrase“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lexi"
+    },
+    {
+      "id": "logia"
+    },
+    {
+      "id": "protasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μάθε αυτή τη **φράση**.",
+      "de": "Lern diesen **Satz**."
+    },
+    {
+      "el": "Μια χρήσιμη **φράση**.",
+      "de": "Eine nützliche **Redewendung**."
+    },
+    {
+      "el": "Τι σημαίνει αυτή η **φράση**;",
+      "de": "Was bedeutet dieser **Satz**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das deutsche **Phrase** kommt von φράση."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "💭"
+}

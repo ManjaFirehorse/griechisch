@@ -1,0 +1,41 @@
+{
+  "id": "athlitis",
+  "greek": "αθλητής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sportler, der Athlet (η αθλήτρια = die Sportlerin)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "athlitria"
+    },
+    {
+      "id": "paiktis"
+    },
+    {
+      "id": "protathlitis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο αδερφός μου είναι **αθλητής**.",
+      "de": "Mein Bruder ist **Sportler**."
+    },
+    {
+      "el": "Οι **αθλητές** τρέχουν στο στάδιο.",
+      "de": "Die **Sportler** laufen im Stadion."
+    },
+    {
+      "el": "Είναι πολύ καλός **αθλητής**.",
+      "de": "Er ist ein sehr guter **Athlet**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das deutsche **Athlet** kommt direkt von αθλητής."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🏃"
+}

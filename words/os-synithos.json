@@ -1,0 +1,37 @@
+{
+  "id": "os-synithos",
+  "greek": "ως συνήθως",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "wie üblich",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "opos-panta"
+    },
+    {
+      "id": "synithos"
+    },
+    {
+      "id": "panta"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Άργησε, **ως συνήθως**.",
+      "de": "Er kam zu spät, **wie üblich**."
+    },
+    {
+      "el": "**Ως συνήθως**, καφές;",
+      "de": "**Wie üblich**, Kaffee?"
+    },
+    {
+      "el": "Όλα καλά, **ως συνήθως**.",
+      "de": "Alles gut, **wie üblich**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "😌"
+}

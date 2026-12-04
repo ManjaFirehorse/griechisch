@@ -1,0 +1,41 @@
+{
+  "id": "dimosiografos",
+  "greek": "δημοσιογράφος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Journalist, die Journalistin (ο / η δημοσιογράφος)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "efimerida"
+    },
+    {
+      "id": "eidisi"
+    },
+    {
+      "id": "synentevxi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι **δημοσιογράφος**.",
+      "de": "Ich bin **Journalistin**."
+    },
+    {
+      "el": "Ο **δημοσιογράφος** κάνει ερωτήσεις.",
+      "de": "Der **Journalist** stellt Fragen."
+    },
+    {
+      "el": "Μίλησα με έναν **δημοσιογράφο**.",
+      "de": "Ich habe mit einem **Journalisten** gesprochen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "-γράφος kommt von γράφω (schreiben), wie in **Grafik** und **Fotografie**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📰"
+}

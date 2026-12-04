@@ -1,0 +1,112 @@
+{
+  "id": "erchomai",
+  "greek": "έρχομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "kommen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ftano"
+    },
+    {
+      "id": "gyrizo"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Έρχομαι** αμέσως!",
+      "de": "Ich **komme** sofort!"
+    },
+    {
+      "el": "**Έρχεσαι** στο πάρτι;",
+      "de": "**Kommst** du zur Party?"
+    },
+    {
+      "el": "Η Μαρία **ήρθε** χθες.",
+      "de": "Maria **ist** gestern **gekommen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ερχ-",
+      "einmal": "ήρθ- / έρθ-"
+    },
+    "tip": "Unregelmäßig! έρχομαι → **ήρθα**, θα **έρθω**. Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "έρχομαι",
+          "έρχεσαι",
+          "έρχεται",
+          "ερχόμαστε",
+          "έρχεστε",
+          "έρχονται"
+        ],
+        "ich": "ich komme",
+        "el": "**Έρχομαι** αμέσως!",
+        "de": "Ich **komme** sofort!"
+      },
+      "imperfekt": {
+        "forms": [
+          "ερχόμουν",
+          "ερχόσουν",
+          "ερχόταν",
+          "ερχόμασταν",
+          "ερχόσασταν",
+          "έρχονταν"
+        ],
+        "ich": "ich kam (gerade / oft)",
+        "el": "Κάθε καλοκαίρι **ερχόμασταν** εδώ.",
+        "de": "Jeden Sommer **kamen** wir hierher."
+      },
+      "aorist": {
+        "forms": [
+          "ήρθα",
+          "ήρθες",
+          "ήρθε",
+          "ήρθαμε",
+          "ήρθατε",
+          "ήρθαν"
+        ],
+        "ich": "ich kam (einmal)",
+        "el": "Πότε **ήρθες**;",
+        "de": "Wann **bist** du **gekommen**?"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα έρχομαι",
+          "θα έρχεσαι",
+          "θα έρχεται",
+          "θα ερχόμαστε",
+          "θα έρχεστε",
+          "θα έρχονται"
+        ],
+        "ich": "ich werde (oft) kommen",
+        "el": "**Θα έρχομαι** κάθε Τρίτη.",
+        "de": "Ich **werde** jeden Dienstag **kommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα έρθω",
+          "θα έρθεις",
+          "θα έρθει",
+          "θα έρθουμε",
+          "θα έρθετε",
+          "θα έρθουν"
+        ],
+        "ich": "ich werde kommen",
+        "el": "**Θα έρθω** αύριο.",
+        "de": "Ich **werde** morgen **kommen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🚶"
+}

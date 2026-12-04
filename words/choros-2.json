@@ -1,0 +1,37 @@
+{
+  "id": "choros-2",
+  "greek": "χώρος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Raum, der Platz",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thesi"
+    },
+    {
+      "id": "domatio"
+    },
+    {
+      "id": "topos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν έχουμε **χώρο**.",
+      "de": "Wir haben keinen **Platz**."
+    },
+    {
+      "el": "Ο **χώρος** είναι μεγάλος.",
+      "de": "Der **Raum** ist groß."
+    },
+    {
+      "el": "Υπάρχει **χώρος** για ένα ακόμα;",
+      "de": "Gibt es **Platz** für noch einen?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📦"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "gyrizo",
+  "greek": "γυρίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "zurückkommen; (sich) drehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "epistrefo"
+    },
+    {
+      "id": "erchomai"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Γυρίζω** σπίτι στις έξι.",
+      "de": "Ich **komme** um sechs nach Hause **zurück**."
+    },
+    {
+      "el": "Πότε **γυρίζεις**;",
+      "de": "Wann **kommst** du **zurück**?"
+    },
+    {
+      "el": "**Γύρισα** από τις διακοπές.",
+      "de": "Ich **bin** aus dem Urlaub **zurückgekommen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "γυριζ-",
+      "einmal": "γυρισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: γυρίζω → γύρισα. Im Aorist springt der Akzent nach vorne.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "γυρίζω",
+          "γυρίζεις",
+          "γυρίζει",
+          "γυρίζουμε",
+          "γυρίζετε",
+          "γυρίζουν"
+        ],
+        "ich": "ich komme zurück",
+        "el": "Πότε **γυρίζεις**;",
+        "de": "Wann **kommst** du **zurück**?"
+      },
+      "imperfekt": {
+        "forms": [
+          "γύριζα",
+          "γύριζες",
+          "γύριζε",
+          "γυρίζαμε",
+          "γυρίζατε",
+          "γύριζαν"
+        ],
+        "ich": "ich kam zurück (gerade / oft)",
+        "el": "**Γύριζα** πάντα αργά.",
+        "de": "Ich **kam** immer spät **zurück**."
+      },
+      "aorist": {
+        "forms": [
+          "γύρισα",
+          "γύρισες",
+          "γύρισε",
+          "γυρίσαμε",
+          "γυρίσατε",
+          "γύρισαν"
+        ],
+        "ich": "ich kam zurück (einmal)",
+        "el": "Ο Νίκος **γύρισε**.",
+        "de": "Nikos **ist zurückgekommen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα γυρίζω",
+          "θα γυρίζεις",
+          "θα γυρίζει",
+          "θα γυρίζουμε",
+          "θα γυρίζετε",
+          "θα γυρίζουν"
+        ],
+        "ich": "ich werde (oft) zurückkommen",
+        "el": "Από αύριο **θα γυρίζω** νωρίς.",
+        "de": "Ab morgen **werde** ich früh **zurückkommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα γυρίσω",
+          "θα γυρίσεις",
+          "θα γυρίσει",
+          "θα γυρίσουμε",
+          "θα γυρίσετε",
+          "θα γυρίσουν"
+        ],
+        "ich": "ich werde zurückkommen",
+        "el": "**Θα γυρίσω** την Κυριακή.",
+        "de": "Ich **werde** am Sonntag **zurückkommen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔙"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "stekomai",
+  "greek": "στέκομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "stehen; stehen bleiben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sikonomai"
+    },
+    {
+      "id": "stamatao"
+    },
+    {
+      "id": "kathomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Στέκομαι** στην ουρά.",
+      "de": "Ich **stehe** in der Schlange."
+    },
+    {
+      "el": "Γιατί **στέκεσαι** εκεί;",
+      "de": "Warum **stehst** du da?"
+    },
+    {
+      "el": "**Στάσου** λίγο!",
+      "de": "**Bleib** kurz **stehen**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "στεκ-",
+      "einmal": "σταθ-"
+    },
+    "tip": "Unregelmäßig! στέκομαι → **στάθηκα**, θα **σταθώ**. Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "στέκομαι",
+          "στέκεσαι",
+          "στέκεται",
+          "στεκόμαστε",
+          "στέκεστε",
+          "στέκονται"
+        ],
+        "ich": "ich stehe",
+        "el": "**Στέκομαι** στην ουρά.",
+        "de": "Ich **stehe** in der Schlange."
+      },
+      "imperfekt": {
+        "forms": [
+          "στεκόμουν",
+          "στεκόσουν",
+          "στεκόταν",
+          "στεκόμασταν",
+          "στεκόσασταν",
+          "στέκονταν"
+        ],
+        "ich": "ich stand (gerade / oft)",
+        "el": "**Στεκόταν** δίπλα στην πόρτα.",
+        "de": "Er **stand** neben der Tür."
+      },
+      "aorist": {
+        "forms": [
+          "στάθηκα",
+          "στάθηκες",
+          "στάθηκε",
+          "σταθήκαμε",
+          "σταθήκατε",
+          "στάθηκαν"
+        ],
+        "ich": "ich blieb stehen (einmal)",
+        "el": "**Στάθηκα** μπροστά στο σπίτι.",
+        "de": "Ich **blieb** vor dem Haus **stehen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα στέκομαι",
+          "θα στέκεσαι",
+          "θα στέκεται",
+          "θα στεκόμαστε",
+          "θα στέκεστε",
+          "θα στέκονται"
+        ],
+        "ich": "ich werde (oft) stehen",
+        "el": "**Θα στέκομαι** εδώ.",
+        "de": "Ich **werde** hier **stehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σταθώ",
+          "θα σταθείς",
+          "θα σταθεί",
+          "θα σταθούμε",
+          "θα σταθείτε",
+          "θα σταθούν"
+        ],
+        "ich": "ich werde stehen bleiben",
+        "el": "**Θα σταθώ** δίπλα σου.",
+        "de": "Ich **werde** neben dir **stehen bleiben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🧍"
+}

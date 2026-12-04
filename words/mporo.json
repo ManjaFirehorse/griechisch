@@ -1,0 +1,111 @@
+{
+  "id": "mporo",
+  "greek": "μπορώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "können",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kataferno"
+    },
+    {
+      "id": "prospatho"
+    },
+    {
+      "id": "thelo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μπορώ** να έρθω;",
+      "de": "**Kann** ich kommen?"
+    },
+    {
+      "el": "Δεν **μπορώ** σήμερα.",
+      "de": "Heute **kann** ich nicht."
+    },
+    {
+      "el": "**Μπορείς** να με βοηθήσεις;",
+      "de": "**Kannst** du mir helfen?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μπορ-",
+      "einmal": "μπορεσ-"
+    },
+    "tip": "**-ώ** wird **-εσ-** (nicht -ησ-!): μπορώ → μπόρεσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μπορώ",
+          "μπορείς",
+          "μπορεί",
+          "μπορούμε",
+          "μπορείτε",
+          "μπορούν"
+        ],
+        "ich": "ich kann",
+        "el": "**Μπορώ** να έρθω;",
+        "de": "**Kann** ich kommen?"
+      },
+      "imperfekt": {
+        "forms": [
+          "μπορούσα",
+          "μπορούσες",
+          "μπορούσε",
+          "μπορούσαμε",
+          "μπορούσατε",
+          "μπορούσαν"
+        ],
+        "ich": "ich konnte (gerade / oft)",
+        "el": "Παλιά **μπορούσα** να τρέξω πολύ.",
+        "de": "Früher **konnte** ich viel laufen."
+      },
+      "aorist": {
+        "forms": [
+          "μπόρεσα",
+          "μπόρεσες",
+          "μπόρεσε",
+          "μπορέσαμε",
+          "μπορέσατε",
+          "μπόρεσαν"
+        ],
+        "ich": "ich konnte (einmal)",
+        "el": "Δεν **μπόρεσα** να έρθω.",
+        "de": "Ich **konnte** nicht kommen."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μπορώ",
+          "θα μπορείς",
+          "θα μπορεί",
+          "θα μπορούμε",
+          "θα μπορείτε",
+          "θα μπορούν"
+        ],
+        "ich": "ich werde (oft) können",
+        "el": "Αύριο **θα μπορώ** να μιλήσω.",
+        "de": "Morgen **werde** ich sprechen **können**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μπορέσω",
+          "θα μπορέσεις",
+          "θα μπορέσει",
+          "θα μπορέσουμε",
+          "θα μπορέσετε",
+          "θα μπορέσουν"
+        ],
+        "ich": "ich werde können",
+        "el": "Νομίζω ότι **θα μπορέσω**.",
+        "de": "Ich glaube, ich **werde** es **können**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "💪"
+}

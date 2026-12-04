@@ -1,0 +1,38 @@
+{
+  "id": "syzitisi",
+  "greek": "συζήτηση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Gespräch, die Diskussion",
+  "gender_note": "Achtung: im Deutschen „das Gespräch“ (aber „die Diskussion“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kouventa"
+    },
+    {
+      "id": "synentevxi"
+    },
+    {
+      "id": "dialogos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήταν ωραία **συζήτηση**.",
+      "de": "Es war ein schönes **Gespräch**."
+    },
+    {
+      "el": "Η **συζήτηση** κράτησε δύο ώρες.",
+      "de": "Die **Diskussion** dauerte zwei Stunden."
+    },
+    {
+      "el": "Τέλος η **συζήτηση**!",
+      "de": "Ende der **Diskussion**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🗣️"
+}

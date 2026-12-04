@@ -1,0 +1,111 @@
+{
+  "id": "thelo",
+  "greek": "θέλω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "wollen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mporo"
+    },
+    {
+      "id": "chreiazomai"
+    },
+    {
+      "id": "protimo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Θέλω** έναν καφέ.",
+      "de": "Ich **will** einen Kaffee."
+    },
+    {
+      "el": "Τι **θέλεις**;",
+      "de": "Was **willst** du?"
+    },
+    {
+      "el": "**Θέλεις** να πάμε σινεμά;",
+      "de": "**Willst** du ins Kino gehen?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "θελ-",
+      "einmal": "θελησ-"
+    },
+    "tip": "Imperfekt mit **ή-**: **ή**θελα. θέλησα und θα θελήσω sind selten – meist sagt man ήθελα und θα θέλω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "θέλω",
+          "θέλεις",
+          "θέλει",
+          "θέλουμε",
+          "θέλετε",
+          "θέλουν"
+        ],
+        "ich": "ich will",
+        "el": "**Θέλω** έναν καφέ.",
+        "de": "Ich **will** einen Kaffee."
+      },
+      "imperfekt": {
+        "forms": [
+          "ήθελα",
+          "ήθελες",
+          "ήθελε",
+          "θέλαμε",
+          "θέλατε",
+          "ήθελαν"
+        ],
+        "ich": "ich wollte (gerade / oft)",
+        "el": "**Ήθελα** να έρθω.",
+        "de": "Ich **wollte** kommen."
+      },
+      "aorist": {
+        "forms": [
+          "θέλησα",
+          "θέλησες",
+          "θέλησε",
+          "θελήσαμε",
+          "θελήσατε",
+          "θέλησαν"
+        ],
+        "ich": "ich wollte (einmal)",
+        "el": "Δεν **θέλησε** να μιλήσει.",
+        "de": "Er **wollte** nicht sprechen."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα θέλω",
+          "θα θέλεις",
+          "θα θέλει",
+          "θα θέλουμε",
+          "θα θέλετε",
+          "θα θέλουν"
+        ],
+        "ich": "ich werde (oft) wollen",
+        "el": "**Θα θέλω** πάντα να ταξιδεύω.",
+        "de": "Ich **werde** immer reisen **wollen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα θελήσω",
+          "θα θελήσεις",
+          "θα θελήσει",
+          "θα θελήσουμε",
+          "θα θελήσετε",
+          "θα θελήσουν"
+        ],
+        "ich": "ich werde wollen",
+        "el": "Σίγουρα **θα θελήσει** να έρθει.",
+        "de": "Sicher **wird** er kommen **wollen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙋"
+}

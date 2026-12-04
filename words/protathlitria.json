@@ -1,0 +1,37 @@
+{
+  "id": "protathlitria",
+  "greek": "πρωταθλήτρια",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Meisterin",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "protathlitis"
+    },
+    {
+      "id": "athlitria"
+    },
+    {
+      "id": "nikitria"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **πρωταθλήτρια** στο τένις.",
+      "de": "Sie ist **Meisterin** im Tennis."
+    },
+    {
+      "el": "Η **πρωταθλήτρια** κέρδισε ξανά.",
+      "de": "Die **Meisterin** hat wieder gewonnen."
+    },
+    {
+      "el": "Θέλω να γίνω **πρωταθλήτρια**.",
+      "de": "Ich will **Meisterin** werden."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🏅"
+}

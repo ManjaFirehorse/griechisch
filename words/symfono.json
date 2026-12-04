@@ -1,0 +1,116 @@
+{
+  "id": "symfono",
+  "greek": "συμφωνώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "zustimmen, einverstanden sein",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dechomai"
+    },
+    {
+      "id": "echeis-dikio"
+    },
+    {
+      "id": "diafono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συμφωνώ** μαζί σου.",
+      "de": "Ich **stimme** dir **zu**."
+    },
+    {
+      "el": "Δεν **συμφωνώ**.",
+      "de": "Ich **bin** nicht **einverstanden**."
+    },
+    {
+      "el": "**Συμφωνείς** με το σχέδιο;",
+      "de": "**Bist** du mit dem Plan **einverstanden**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "συν (zusammen) + φωνή (Stimme): wie in **Symphonie** – alle Stimmen klingen zusammen."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "συμφων-",
+      "einmal": "συμφωνησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: συμφωνώ → συμφώνησα. Im Aorist springt der Akzent nach vorne.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "συμφωνώ",
+          "συμφωνείς",
+          "συμφωνεί",
+          "συμφωνούμε",
+          "συμφωνείτε",
+          "συμφωνούν"
+        ],
+        "ich": "ich stimme zu",
+        "el": "**Συμφωνώ** μαζί σου.",
+        "de": "Ich **stimme** dir **zu**."
+      },
+      "imperfekt": {
+        "forms": [
+          "συμφωνούσα",
+          "συμφωνούσες",
+          "συμφωνούσε",
+          "συμφωνούσαμε",
+          "συμφωνούσατε",
+          "συμφωνούσαν"
+        ],
+        "ich": "ich stimmte zu (gerade / oft)",
+        "el": "Πάντα **συμφωνούσαμε**.",
+        "de": "Wir **waren** immer **einer Meinung**."
+      },
+      "aorist": {
+        "forms": [
+          "συμφώνησα",
+          "συμφώνησες",
+          "συμφώνησε",
+          "συμφωνήσαμε",
+          "συμφωνήσατε",
+          "συμφώνησαν"
+        ],
+        "ich": "ich stimmte zu (einmal)",
+        "el": "Στο τέλος **συμφώνησε**.",
+        "de": "Am Ende **stimmte** er **zu**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα συμφωνώ",
+          "θα συμφωνείς",
+          "θα συμφωνεί",
+          "θα συμφωνούμε",
+          "θα συμφωνείτε",
+          "θα συμφωνούν"
+        ],
+        "ich": "ich werde (oft) zustimmen",
+        "el": "**Θα συμφωνώ** πάντα μαζί σου.",
+        "de": "Ich **werde** dir immer **zustimmen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα συμφωνήσω",
+          "θα συμφωνήσεις",
+          "θα συμφωνήσει",
+          "θα συμφωνήσουμε",
+          "θα συμφωνήσετε",
+          "θα συμφωνήσουν"
+        ],
+        "ich": "ich werde zustimmen",
+        "el": "Νομίζω ότι **θα συμφωνήσει**.",
+        "de": "Ich glaube, sie **wird zustimmen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🤝"
+}

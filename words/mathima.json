@@ -1,0 +1,38 @@
+{
+  "id": "mathima",
+  "greek": "μάθημα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Unterricht, die Stunde; das Fach",
+  "gender_note": "Achtung: im Deutschen „der Unterricht / die Stunde“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "frontistirio"
+    },
+    {
+      "id": "scholeio"
+    },
+    {
+      "id": "askisi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **μάθημα** στις έξι.",
+      "de": "Ich habe um sechs **Unterricht**."
+    },
+    {
+      "el": "Το **μάθημα** ήταν δύσκολο.",
+      "de": "Die **Stunde** war schwer."
+    },
+    {
+      "el": "Ποιο **μάθημα** σου αρέσει;",
+      "de": "Welches **Fach** magst du?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📝"
+}

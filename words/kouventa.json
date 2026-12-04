@@ -1,0 +1,38 @@
+{
+  "id": "kouventa",
+  "greek": "κουβέντα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Gespräch, das Plaudern (locker)",
+  "gender_note": "Achtung: im Deutschen „das Gespräch“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "syzitisi"
+    },
+    {
+      "id": "kouventiazo"
+    },
+    {
+      "id": "flyaria"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πιάσαμε **κουβέντα**.",
+      "de": "Wir kamen ins **Gespräch**."
+    },
+    {
+      "el": "Ωραία **κουβέντα** είχαμε.",
+      "de": "Wir hatten ein schönes **Gespräch**."
+    },
+    {
+      "el": "Άσε την **κουβέντα**!",
+      "de": "Lass das **Gerede**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "☕"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "didasko",
+  "greek": "διδάσκω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "unterrichten, lehren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mathaino"
+    },
+    {
+      "id": "exigo"
+    },
+    {
+      "id": "daskalos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Διδάσκω** αγγλικά.",
+      "de": "Ich **unterrichte** Englisch."
+    },
+    {
+      "el": "Τι **διδάσκει** η Άννα;",
+      "de": "Was **unterrichtet** Anna?"
+    },
+    {
+      "el": "Ποιος σου **δίδαξε** ελληνικά;",
+      "de": "Wer **hat** dir Griechisch **beigebracht**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Didaktik** (die Kunst des Unterrichtens) kommt von διδάσκω."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "διδασκ-",
+      "einmal": "διδαξ-"
+    },
+    "tip": "**-σκ-** wird **-ξ-**: διδάσκω → δίδαξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "διδάσκω",
+          "διδάσκεις",
+          "διδάσκει",
+          "διδάσκουμε",
+          "διδάσκετε",
+          "διδάσκουν"
+        ],
+        "ich": "ich unterrichte",
+        "el": "**Διδάσκω** αγγλικά.",
+        "de": "Ich **unterrichte** Englisch."
+      },
+      "imperfekt": {
+        "forms": [
+          "δίδασκα",
+          "δίδασκες",
+          "δίδασκε",
+          "διδάσκαμε",
+          "διδάσκατε",
+          "δίδασκαν"
+        ],
+        "ich": "ich unterrichtete (gerade / oft)",
+        "el": "Ο πατέρας μου **δίδασκε** σε σχολείο.",
+        "de": "Mein Vater **unterrichtete** an einer Schule."
+      },
+      "aorist": {
+        "forms": [
+          "δίδαξα",
+          "δίδαξες",
+          "δίδαξε",
+          "διδάξαμε",
+          "διδάξατε",
+          "δίδαξαν"
+        ],
+        "ich": "ich unterrichtete (einmal)",
+        "el": "**Δίδαξα** δέκα χρόνια.",
+        "de": "Ich **habe** zehn Jahre **unterrichtet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα διδάσκω",
+          "θα διδάσκεις",
+          "θα διδάσκει",
+          "θα διδάσκουμε",
+          "θα διδάσκετε",
+          "θα διδάσκουν"
+        ],
+        "ich": "ich werde (oft) unterrichten",
+        "el": "Από τον Σεπτέμβριο **θα διδάσκω** εδώ.",
+        "de": "Ab September **werde** ich hier **unterrichten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα διδάξω",
+          "θα διδάξεις",
+          "θα διδάξει",
+          "θα διδάξουμε",
+          "θα διδάξετε",
+          "θα διδάξουν"
+        ],
+        "ich": "ich werde unterrichten",
+        "el": "**Θα διδάξω** μαθηματικά.",
+        "de": "Ich **werde** Mathe **unterrichten**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "👩‍🏫"
+}

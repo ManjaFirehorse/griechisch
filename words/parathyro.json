@@ -1,0 +1,37 @@
+{
+  "id": "parathyro",
+  "greek": "παράθυρο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Fenster",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "porta"
+    },
+    {
+      "id": "mpalkoni"
+    },
+    {
+      "id": "kourtina"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Άνοιξε το **παράθυρο**, κάνει ζέστη.",
+      "de": "Mach das **Fenster** auf, es ist heiß."
+    },
+    {
+      "el": "Κάθομαι δίπλα στο **παράθυρο**.",
+      "de": "Ich sitze am **Fenster**."
+    },
+    {
+      "el": "Το **παράθυρο** βλέπει στη θάλασσα.",
+      "de": "Das **Fenster** geht aufs Meer."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🪟"
+}

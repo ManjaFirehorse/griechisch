@@ -1,0 +1,116 @@
+{
+  "id": "xekleidono",
+  "greek": "ξεκλειδώνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "aufschließen; entsperren (Handy)",
+  "parts": [
+    {
+      "id": "kleidi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "anoigo"
+    },
+    {
+      "id": "kleidi"
+    },
+    {
+      "id": "kleidono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ξεκλειδώνω** την πόρτα.",
+      "de": "Ich **schließe** die Tür **auf**."
+    },
+    {
+      "el": "Πώς **ξεκλειδώνει** αυτή η πόρτα;",
+      "de": "Wie **schließt** man diese Tür **auf**?"
+    },
+    {
+      "el": "**Ξεκλείδωσε**, σε παρακαλώ.",
+      "de": "**Schließ** bitte **auf**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξεκλειδων-",
+      "einmal": "ξεκλειδωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: ξεκλειδώνω → ξεκλείδωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξεκλειδώνω",
+          "ξεκλειδώνεις",
+          "ξεκλειδώνει",
+          "ξεκλειδώνουμε",
+          "ξεκλειδώνετε",
+          "ξεκλειδώνουν"
+        ],
+        "ich": "ich schließe auf",
+        "el": "**Ξεκλειδώνω** την πόρτα.",
+        "de": "Ich **schließe** die Tür **auf**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ξεκλείδωνα",
+          "ξεκλείδωνες",
+          "ξεκλείδωνε",
+          "ξεκλειδώναμε",
+          "ξεκλειδώνατε",
+          "ξεκλείδωναν"
+        ],
+        "ich": "ich schloss auf (gerade / oft)",
+        "el": "Η μαμά **ξεκλείδωνε** κάθε πρωί.",
+        "de": "Mama **schloss** jeden Morgen **auf**."
+      },
+      "aorist": {
+        "forms": [
+          "ξεκλείδωσα",
+          "ξεκλείδωσες",
+          "ξεκλείδωσε",
+          "ξεκλειδώσαμε",
+          "ξεκλειδώσατε",
+          "ξεκλείδωσαν"
+        ],
+        "ich": "ich schloss auf (einmal)",
+        "el": "**Ξεκλείδωσα** το κινητό.",
+        "de": "Ich **habe** das Handy **entsperrt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξεκλειδώνω",
+          "θα ξεκλειδώνεις",
+          "θα ξεκλειδώνει",
+          "θα ξεκλειδώνουμε",
+          "θα ξεκλειδώνετε",
+          "θα ξεκλειδώνουν"
+        ],
+        "ich": "ich werde (oft) aufschließen",
+        "el": "Από αύριο **θα ξεκλειδώνεις** εσύ.",
+        "de": "Ab morgen **wirst** du **aufschließen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξεκλειδώσω",
+          "θα ξεκλειδώσεις",
+          "θα ξεκλειδώσει",
+          "θα ξεκλειδώσουμε",
+          "θα ξεκλειδώσετε",
+          "θα ξεκλειδώσουν"
+        ],
+        "ich": "ich werde aufschließen",
+        "el": "**Θα ξεκλειδώσω** την πόρτα.",
+        "de": "Ich **werde** die Tür **aufschließen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔑"
+}

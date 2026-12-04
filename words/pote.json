@@ -2,6 +2,37 @@
   "id": "pote",
   "greek": "ποτέ",
   "article": "",
-  "german": "nie",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "nie, niemals",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katholou"
+    },
+    {
+      "id": "spania"
+    },
+    {
+      "id": "panta",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν πίνω **ποτέ** καφέ.",
+      "de": "Ich trinke **nie** Kaffee."
+    },
+    {
+      "el": "**Ποτέ** ξανά!",
+      "de": "**Nie** wieder!"
+    },
+    {
+      "el": "Δεν έχω πάει **ποτέ** στην Κρήτη.",
+      "de": "Ich war **nie** auf Kreta."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🚫"
 }

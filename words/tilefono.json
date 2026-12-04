@@ -1,0 +1,41 @@
+{
+  "id": "tilefono",
+  "greek": "τηλέφωνο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Telefon",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kinito"
+    },
+    {
+      "id": "tilefonima"
+    },
+    {
+      "id": "klisi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πού είναι το **τηλέφωνό** μου;",
+      "de": "Wo ist mein **Telefon**?"
+    },
+    {
+      "el": "Το **τηλέφωνο** χτυπάει.",
+      "de": "Das **Telefon** klingelt."
+    },
+    {
+      "el": "Μιλάω στο **τηλέφωνο**.",
+      "de": "Ich spreche am **Telefon**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "τηλε (fern) + φωνή (Stimme): das **Telefon** ist eine „Fernstimme“."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📞"
+}

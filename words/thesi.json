@@ -1,0 +1,38 @@
+{
+  "id": "thesi",
+  "greek": "θέση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Platz, der Sitzplatz; die Stelle (Arbeit)",
+  "gender_note": "Achtung: im Deutschen „der Platz“ (aber „die Stelle“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kathisma"
+    },
+    {
+      "id": "karekla"
+    },
+    {
+      "id": "choros-2"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτή είναι η **θέση** μου.",
+      "de": "Das ist mein **Platz**."
+    },
+    {
+      "el": "Κράτησα δύο **θέσεις**.",
+      "de": "Ich habe zwei **Plätze** reserviert."
+    },
+    {
+      "el": "Βρήκε **θέση** σε μια τράπεζα.",
+      "de": "Sie hat eine **Stelle** bei einer Bank gefunden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎟️"
+}

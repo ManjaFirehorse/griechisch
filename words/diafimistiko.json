@@ -1,0 +1,38 @@
+{
+  "id": "diafimistiko",
+  "greek": "διαφημιστικό",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Werbespot; der Werbeprospekt",
+  "gender_note": "Achtung: im Deutschen „der Werbespot“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "diafimisi"
+    },
+    {
+      "id": "afisa"
+    },
+    {
+      "id": "tileorasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είδα ένα αστείο **διαφημιστικό**.",
+      "de": "Ich habe einen lustigen **Werbespot** gesehen."
+    },
+    {
+      "el": "Πάλι **διαφημιστικά**!",
+      "de": "Schon wieder **Werbung**!"
+    },
+    {
+      "el": "Το **διαφημιστικό** είναι πολύ μεγάλο.",
+      "de": "Der **Werbespot** ist sehr lang."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📺"
+}

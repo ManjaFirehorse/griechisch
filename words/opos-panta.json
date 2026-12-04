@@ -1,0 +1,44 @@
+{
+  "id": "opos-panta",
+  "greek": "όπως πάντα",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "wie immer",
+  "parts": [
+    {
+      "id": "opos"
+    },
+    {
+      "id": "panta"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "os-synithos"
+    },
+    {
+      "id": "synithos"
+    },
+    {
+      "id": "kathe-fora"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Όπως πάντα**, άργησε.",
+      "de": "**Wie immer** kam er zu spät."
+    },
+    {
+      "el": "Έναν φραπέ, **όπως πάντα**.",
+      "de": "Einen Frappé, **wie immer**."
+    },
+    {
+      "el": "Είσαι όμορφη, **όπως πάντα**.",
+      "de": "Du bist schön, **wie immer**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🔁"
+}

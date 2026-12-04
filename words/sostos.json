@@ -1,0 +1,38 @@
+{
+  "id": "sostos",
+  "greek": "σωστός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "richtig (σωστός, σωστή, σωστό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "akrivis"
+    },
+    {
+      "id": "kalos"
+    },
+    {
+      "id": "lathos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η απάντηση είναι **σωστή**.",
+      "de": "Die Antwort ist **richtig**."
+    },
+    {
+      "el": "**Σωστά**!",
+      "de": "**Richtig**!"
+    },
+    {
+      "el": "Είναι το **σωστό** λεωφορείο;",
+      "de": "Ist das der **richtige** Bus?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "✔️"
+}

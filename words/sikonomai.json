@@ -1,0 +1,112 @@
+{
+  "id": "sikonomai",
+  "greek": "σηκώνομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "aufstehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xypnao"
+    },
+    {
+      "id": "stekomai"
+    },
+    {
+      "id": "kathomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σηκώνομαι** στις επτά.",
+      "de": "Ich **stehe** um sieben **auf**."
+    },
+    {
+      "el": "**Σήκω**!",
+      "de": "**Steh auf**!"
+    },
+    {
+      "el": "Πότε **σηκώθηκες**;",
+      "de": "Wann **bist** du **aufgestanden**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "σηκων-",
+      "einmal": "σηκωθ-"
+    },
+    "tip": "Endet auf **-ομαι**. Aorist mit **-θηκ-**: σηκώθηκα, Futur: θα σηκωθώ.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σηκώνομαι",
+          "σηκώνεσαι",
+          "σηκώνεται",
+          "σηκωνόμαστε",
+          "σηκώνεστε",
+          "σηκώνονται"
+        ],
+        "ich": "ich stehe auf",
+        "el": "**Σηκώνομαι** στις επτά.",
+        "de": "Ich **stehe** um sieben **auf**."
+      },
+      "imperfekt": {
+        "forms": [
+          "σηκωνόμουν",
+          "σηκωνόσουν",
+          "σηκωνόταν",
+          "σηκωνόμασταν",
+          "σηκωνόσασταν",
+          "σηκώνονταν"
+        ],
+        "ich": "ich stand auf (gerade / oft)",
+        "el": "**Σηκωνόμουν** πάντα νωρίς.",
+        "de": "Ich **stand** immer früh **auf**."
+      },
+      "aorist": {
+        "forms": [
+          "σηκώθηκα",
+          "σηκώθηκες",
+          "σηκώθηκε",
+          "σηκωθήκαμε",
+          "σηκωθήκατε",
+          "σηκώθηκαν"
+        ],
+        "ich": "ich stand auf (einmal)",
+        "el": "Σήμερα **σηκώθηκα** αργά.",
+        "de": "Heute **bin** ich spät **aufgestanden**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σηκώνομαι",
+          "θα σηκώνεσαι",
+          "θα σηκώνεται",
+          "θα σηκωνόμαστε",
+          "θα σηκώνεστε",
+          "θα σηκώνονται"
+        ],
+        "ich": "ich werde (oft) aufstehen",
+        "el": "Από αύριο **θα σηκώνομαι** νωρίς.",
+        "de": "Ab morgen **werde** ich früh **aufstehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σηκωθώ",
+          "θα σηκωθείς",
+          "θα σηκωθεί",
+          "θα σηκωθούμε",
+          "θα σηκωθείτε",
+          "θα σηκωθούν"
+        ],
+        "ich": "ich werde aufstehen",
+        "el": "**Θα σηκωθώ** στις έξι.",
+        "de": "Ich **werde** um sechs **aufstehen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌅"
+}

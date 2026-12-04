@@ -1,0 +1,42 @@
+{
+  "id": "tilefonima",
+  "greek": "τηλεφώνημα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Anruf, das Telefonat",
+  "gender_note": "Achtung: im Deutschen „der Anruf“ (aber „das Telefonat“).",
+  "parts": [
+    {
+      "id": "tilefono"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "klisi"
+    },
+    {
+      "id": "minyma"
+    },
+    {
+      "id": "pairno-tilefono"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Περιμένω ένα **τηλεφώνημα**.",
+      "de": "Ich warte auf einen **Anruf**."
+    },
+    {
+      "el": "Ευχαριστώ για το **τηλεφώνημα**!",
+      "de": "Danke für den **Anruf**!"
+    },
+    {
+      "el": "Ήταν ένα σύντομο **τηλεφώνημα**.",
+      "de": "Es war ein kurzes **Telefonat**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "☎️"
+}

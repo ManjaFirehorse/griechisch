@@ -1,0 +1,38 @@
+{
+  "id": "sychna",
+  "greek": "συχνά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "oft",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "polles-fores"
+    },
+    {
+      "id": "synithos"
+    },
+    {
+      "id": "spania",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έρχεσαι **συχνά** εδώ;",
+      "de": "Kommst du **oft** hierher?"
+    },
+    {
+      "el": "**Συχνά** τρώω ψάρι.",
+      "de": "Ich esse **oft** Fisch."
+    },
+    {
+      "el": "Δεν βγαίνω **συχνά**.",
+      "de": "Ich gehe nicht **oft** aus."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔄"
+}

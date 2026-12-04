@@ -1,0 +1,37 @@
+{
+  "id": "kommotis",
+  "greek": "κομμωτής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Friseur (η κομμώτρια = die Friseurin)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kommotirio"
+    },
+    {
+      "id": "koureas"
+    },
+    {
+      "id": "mallia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στον **κομμωτή**.",
+      "de": "Ich gehe zum **Friseur**."
+    },
+    {
+      "el": "Ο **κομμωτής** μου είναι πολύ καλός.",
+      "de": "Mein **Friseur** ist sehr gut."
+    },
+    {
+      "el": "Έκλεισα ραντεβού με τον **κομμωτή**.",
+      "de": "Ich habe einen Termin beim **Friseur** gemacht."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "💈"
+}

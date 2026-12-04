@@ -1,0 +1,111 @@
+{
+  "id": "diavazo",
+  "greek": "διαβάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "lesen; lernen (für die Schule)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mathaino"
+    },
+    {
+      "id": "spoudazo"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Διαβάζω** ένα βιβλίο.",
+      "de": "Ich **lese** ein Buch."
+    },
+    {
+      "el": "**Διαβάζεις** για το τεστ;",
+      "de": "**Lernst** du für den Test?"
+    },
+    {
+      "el": "**Διάβασα** την εφημερίδα.",
+      "de": "Ich **habe** die Zeitung **gelesen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "διαβαζ-",
+      "einmal": "διαβασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: διαβάζω → διάβασα. Im Aorist springt der Akzent nach vorne.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "διαβάζω",
+          "διαβάζεις",
+          "διαβάζει",
+          "διαβάζουμε",
+          "διαβάζετε",
+          "διαβάζουν"
+        ],
+        "ich": "ich lese",
+        "el": "**Διαβάζω** ένα βιβλίο.",
+        "de": "Ich **lese** ein Buch."
+      },
+      "imperfekt": {
+        "forms": [
+          "διάβαζα",
+          "διάβαζες",
+          "διάβαζε",
+          "διαβάζαμε",
+          "διαβάζατε",
+          "διάβαζαν"
+        ],
+        "ich": "ich las (gerade / oft)",
+        "el": "Το βράδυ **διάβαζα** πολύ.",
+        "de": "Abends **las** ich viel."
+      },
+      "aorist": {
+        "forms": [
+          "διάβασα",
+          "διάβασες",
+          "διάβασε",
+          "διαβάσαμε",
+          "διαβάσατε",
+          "διάβασαν"
+        ],
+        "ich": "ich las (einmal)",
+        "el": "**Διάβασα** το μήνυμά σου.",
+        "de": "Ich **habe** deine Nachricht **gelesen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα διαβάζω",
+          "θα διαβάζεις",
+          "θα διαβάζει",
+          "θα διαβάζουμε",
+          "θα διαβάζετε",
+          "θα διαβάζουν"
+        ],
+        "ich": "ich werde (oft) lesen",
+        "el": "**Θα διαβάζω** κάθε βράδυ.",
+        "de": "Ich **werde** jeden Abend **lesen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα διαβάσω",
+          "θα διαβάσεις",
+          "θα διαβάσει",
+          "θα διαβάσουμε",
+          "θα διαβάσετε",
+          "θα διαβάσουν"
+        ],
+        "ich": "ich werde lesen",
+        "el": "**Θα διαβάσω** το βιβλίο.",
+        "de": "Ich **werde** das Buch **lesen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📖"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fagito",
+  "greek": "φαγητό",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Essen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fai"
+    },
+    {
+      "id": "gevma"
+    },
+    {
+      "id": "piato"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **φαγητό** είναι νόστιμο.",
+      "de": "Das **Essen** ist lecker."
+    },
+    {
+      "el": "Τι **φαγητό** σου αρέσει;",
+      "de": "Welches **Essen** magst du?"
+    },
+    {
+      "el": "Μαγειρεύω **φαγητό** για όλους.",
+      "de": "Ich koche **Essen** für alle."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🥘"
+}

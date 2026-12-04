@@ -1,0 +1,37 @@
+{
+  "id": "mousikos",
+  "greek": "μουσικός",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Musiker, die Musikerin (ο / η μουσικός)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tragoudistis"
+    },
+    {
+      "id": "mousiki"
+    },
+    {
+      "id": "mpanta"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο αδερφός μου είναι **μουσικός**.",
+      "de": "Mein Bruder ist **Musiker**."
+    },
+    {
+      "el": "Οι **μουσικοί** παίζουν στην πλατεία.",
+      "de": "Die **Musiker** spielen auf dem Platz."
+    },
+    {
+      "el": "Θέλω να γίνω **μουσικός**.",
+      "de": "Ich will **Musiker** werden."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🎻"
+}

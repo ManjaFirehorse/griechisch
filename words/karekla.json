@@ -1,0 +1,38 @@
+{
+  "id": "karekla",
+  "greek": "καρέκλα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Stuhl",
+  "gender_note": "Achtung: im Deutschen „der Stuhl“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kathisma"
+    },
+    {
+      "id": "trapezi"
+    },
+    {
+      "id": "kanapes"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάτσε στην **καρέκλα**.",
+      "de": "Setz dich auf den **Stuhl**."
+    },
+    {
+      "el": "Φέρε μια **καρέκλα**!",
+      "de": "Bring einen **Stuhl**!"
+    },
+    {
+      "el": "Η **καρέκλα** είναι σπασμένη.",
+      "de": "Der **Stuhl** ist kaputt."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🪑"
+}

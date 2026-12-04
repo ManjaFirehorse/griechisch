@@ -1,0 +1,112 @@
+{
+  "id": "dechomai",
+  "greek": "δέχομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "annehmen, akzeptieren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "symfono"
+    },
+    {
+      "id": "pairno"
+    },
+    {
+      "id": "arnoumai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Δέχομαι** την πρόταση.",
+      "de": "Ich **nehme** den Vorschlag **an**."
+    },
+    {
+      "el": "**Δέχεστε** κάρτα;",
+      "de": "**Nehmen** Sie Karte?"
+    },
+    {
+      "el": "Δεν **δέχεται** βοήθεια.",
+      "de": "Er **nimmt** keine Hilfe **an**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "δεχ-",
+      "einmal": "δεχτ-"
+    },
+    "tip": "Endet auf **-ομαι**. Aorist mit **-τηκ-**: δέχτηκα, Futur: θα δεχτώ.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "δέχομαι",
+          "δέχεσαι",
+          "δέχεται",
+          "δεχόμαστε",
+          "δέχεστε",
+          "δέχονται"
+        ],
+        "ich": "ich nehme an",
+        "el": "**Δέχομαι** την πρόταση.",
+        "de": "Ich **nehme** den Vorschlag **an**."
+      },
+      "imperfekt": {
+        "forms": [
+          "δεχόμουν",
+          "δεχόσουν",
+          "δεχόταν",
+          "δεχόμασταν",
+          "δεχόσασταν",
+          "δέχονταν"
+        ],
+        "ich": "ich nahm an (gerade / oft)",
+        "el": "Ο γιατρός **δεχόταν** το πρωί.",
+        "de": "Der Arzt **empfing** (Patienten) morgens."
+      },
+      "aorist": {
+        "forms": [
+          "δέχτηκα",
+          "δέχτηκες",
+          "δέχτηκε",
+          "δεχτήκαμε",
+          "δεχτήκατε",
+          "δέχτηκαν"
+        ],
+        "ich": "ich nahm an (einmal)",
+        "el": "**Δέχτηκα** τη δουλειά.",
+        "de": "Ich **habe** die Stelle **angenommen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα δέχομαι",
+          "θα δέχεσαι",
+          "θα δέχεται",
+          "θα δεχόμαστε",
+          "θα δέχεστε",
+          "θα δέχονται"
+        ],
+        "ich": "ich werde (oft) annehmen",
+        "el": "**Θα δέχομαι** μόνο μετρητά.",
+        "de": "Ich **werde** nur Bargeld **annehmen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα δεχτώ",
+          "θα δεχτείς",
+          "θα δεχτεί",
+          "θα δεχτούμε",
+          "θα δεχτείτε",
+          "θα δεχτούν"
+        ],
+        "ich": "ich werde annehmen",
+        "el": "Νομίζω ότι **θα δεχτεί**.",
+        "de": "Ich glaube, sie **wird annehmen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "✅"
+}

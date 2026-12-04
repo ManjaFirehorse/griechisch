@@ -1,0 +1,38 @@
+{
+  "id": "elevtheros",
+  "greek": "ελεύθερος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "frei (ελεύθερος, ελεύθερη, ελεύθερο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "anoichtos"
+    },
+    {
+      "id": "adeios"
+    },
+    {
+      "id": "piasmenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **ελεύθερη** αυτή η θέση;",
+      "de": "Ist dieser Platz **frei**?"
+    },
+    {
+      "el": "Αύριο είμαι **ελεύθερος**.",
+      "de": "Morgen bin ich **frei**."
+    },
+    {
+      "el": "Η είσοδος είναι **ελεύθερη**.",
+      "de": "Der Eintritt ist **frei**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🕊️"
+}

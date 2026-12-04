@@ -1,0 +1,38 @@
+{
+  "id": "mpalkoni",
+  "greek": "μπαλκόνι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Balkon",
+  "gender_note": "Achtung: im Deutschen „der Balkon“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parathyro"
+    },
+    {
+      "id": "veranta"
+    },
+    {
+      "id": "avli"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πίνω καφέ στο **μπαλκόνι**.",
+      "de": "Ich trinke Kaffee auf dem **Balkon**."
+    },
+    {
+      "el": "Το **μπαλκόνι** έχει θέα.",
+      "de": "Der **Balkon** hat Aussicht."
+    },
+    {
+      "el": "Έχεις **μπαλκόνι**;",
+      "de": "Hast du einen **Balkon**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🌿"
+}

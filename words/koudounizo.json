@@ -1,0 +1,115 @@
+{
+  "id": "koudounizo",
+  "greek": "κουδουνίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "klingeln; klimpern",
+  "parts": [
+    {
+      "id": "koudouni"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "chtypao"
+    },
+    {
+      "id": "koudouni"
+    },
+    {
+      "id": "xypnitiri"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το τηλέφωνο **κουδουνίζει**.",
+      "de": "Das Telefon **klingelt**."
+    },
+    {
+      "el": "Τα κλειδιά **κουδουνίζουν**.",
+      "de": "Die Schlüssel **klimpern**."
+    },
+    {
+      "el": "Κάποιος **κουδούνισε**.",
+      "de": "Jemand **hat geklingelt**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κουδουνιζ-",
+      "einmal": "κουδουνισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: κουδουνίζω → κουδούνισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κουδουνίζω",
+          "κουδουνίζεις",
+          "κουδουνίζει",
+          "κουδουνίζουμε",
+          "κουδουνίζετε",
+          "κουδουνίζουν"
+        ],
+        "ich": "ich klingle",
+        "el": "Το τηλέφωνο **κουδουνίζει**.",
+        "de": "Das Telefon **klingelt**."
+      },
+      "imperfekt": {
+        "forms": [
+          "κουδούνιζα",
+          "κουδούνιζες",
+          "κουδούνιζε",
+          "κουδουνίζαμε",
+          "κουδουνίζατε",
+          "κουδούνιζαν"
+        ],
+        "ich": "ich klingelte (gerade / oft)",
+        "el": "Το ξυπνητήρι **κουδούνιζε** για ώρα.",
+        "de": "Der Wecker **klingelte** lange."
+      },
+      "aorist": {
+        "forms": [
+          "κουδούνισα",
+          "κουδούνισες",
+          "κουδούνισε",
+          "κουδουνίσαμε",
+          "κουδουνίσατε",
+          "κουδούνισαν"
+        ],
+        "ich": "ich klingelte (einmal)",
+        "el": "Το κινητό **κουδούνισε**.",
+        "de": "Das Handy **klingelte**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κουδουνίζω",
+          "θα κουδουνίζεις",
+          "θα κουδουνίζει",
+          "θα κουδουνίζουμε",
+          "θα κουδουνίζετε",
+          "θα κουδουνίζουν"
+        ],
+        "ich": "ich werde (oft) klingeln",
+        "el": "**Θα κουδουνίζω** πάντα δύο φορές.",
+        "de": "Ich **werde** immer zweimal **klingeln**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κουδουνίσω",
+          "θα κουδουνίσεις",
+          "θα κουδουνίσει",
+          "θα κουδουνίσουμε",
+          "θα κουδουνίσετε",
+          "θα κουδουνίσουν"
+        ],
+        "ich": "ich werde klingeln",
+        "el": "**Θα κουδουνίσω** στις οχτώ.",
+        "de": "Ich **werde** um acht **klingeln**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🔔"
+}

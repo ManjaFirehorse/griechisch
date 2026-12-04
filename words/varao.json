@@ -1,0 +1,112 @@
+{
+  "id": "varao",
+  "greek": "βαράω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schlagen (locker); hämmern",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chtypao"
+    },
+    {
+      "id": "sprochno"
+    },
+    {
+      "id": "chaidevo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μη με **βαράς**!",
+      "de": "**Schlag** mich nicht!"
+    },
+    {
+      "el": "Το ρολόι **βαράει** δώδεκα.",
+      "de": "Die Uhr **schlägt** zwölf."
+    },
+    {
+      "el": "Ποιος **βάρεσε** την πόρτα;",
+      "de": "Wer **hämmerte** an die Tür?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βαρα-",
+      "einmal": "βαρεσ-"
+    },
+    "tip": "**-ά-** wird **-εσ-** (nicht -ησ-!): βαράω → βάρεσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βαράω",
+          "βαράς",
+          "βαράει",
+          "βαράμε",
+          "βαράτε",
+          "βαράνε"
+        ],
+        "ich": "ich schlage",
+        "el": "Μη με **βαράς**!",
+        "de": "**Schlag** mich nicht!"
+      },
+      "imperfekt": {
+        "forms": [
+          "βαρούσα",
+          "βαρούσες",
+          "βαρούσε",
+          "βαρούσαμε",
+          "βαρούσατε",
+          "βαρούσαν"
+        ],
+        "ich": "ich schlug (gerade / oft)",
+        "el": "Η βροχή **βαρούσε** στο παράθυρο.",
+        "de": "Der Regen **schlug** ans Fenster."
+      },
+      "aorist": {
+        "forms": [
+          "βάρεσα",
+          "βάρεσες",
+          "βάρεσε",
+          "βαρέσαμε",
+          "βαρέσατε",
+          "βάρεσαν"
+        ],
+        "ich": "ich schlug (einmal)",
+        "el": "**Βάρεσε** το τύμπανο.",
+        "de": "Er **schlug** die Trommel."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βαράω",
+          "θα βαράς",
+          "θα βαράει",
+          "θα βαράμε",
+          "θα βαράτε",
+          "θα βαράνε"
+        ],
+        "ich": "ich werde (oft) schlagen",
+        "el": "**Θα βαράω** την πόρτα μέχρι να ανοίξεις!",
+        "de": "Ich **werde** an die Tür **hämmern**, bis du aufmachst!"
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βαρέσω",
+          "θα βαρέσεις",
+          "θα βαρέσει",
+          "θα βαρέσουμε",
+          "θα βαρέσετε",
+          "θα βαρέσουν"
+        ],
+        "ich": "ich werde schlagen",
+        "el": "Το ρολόι **θα βαρέσει** δώδεκα.",
+        "de": "Die Uhr **wird** zwölf **schlagen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🥁"
+}

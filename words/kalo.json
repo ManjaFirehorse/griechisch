@@ -1,0 +1,111 @@
+{
+  "id": "kalo",
+  "greek": "καλώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "rufen; einladen; anrufen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tilefono-2"
+    },
+    {
+      "id": "fonazo"
+    },
+    {
+      "id": "proskalo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Καλώ** ένα ταξί.",
+      "de": "Ich **rufe** ein Taxi."
+    },
+    {
+      "el": "Σε **καλώ** για φαγητό.",
+      "de": "Ich **lade** dich zum Essen **ein**."
+    },
+    {
+      "el": "**Κάλεσα** τους φίλους μου.",
+      "de": "Ich **habe** meine Freunde **eingeladen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καλ-",
+      "einmal": "καλεσ-"
+    },
+    "tip": "**-ώ** wird **-εσ-** (wie μπορώ): καλώ → κάλεσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "καλώ",
+          "καλείς",
+          "καλεί",
+          "καλούμε",
+          "καλείτε",
+          "καλούν"
+        ],
+        "ich": "ich rufe / lade ein",
+        "el": "**Καλώ** ένα ταξί.",
+        "de": "Ich **rufe** ein Taxi."
+      },
+      "imperfekt": {
+        "forms": [
+          "καλούσα",
+          "καλούσες",
+          "καλούσε",
+          "καλούσαμε",
+          "καλούσατε",
+          "καλούσαν"
+        ],
+        "ich": "ich rief / lud ein (gerade / oft)",
+        "el": "Η μαμά μάς **καλούσε** για φαγητό.",
+        "de": "Mama **rief** uns zum Essen."
+      },
+      "aorist": {
+        "forms": [
+          "κάλεσα",
+          "κάλεσες",
+          "κάλεσε",
+          "καλέσαμε",
+          "καλέσατε",
+          "κάλεσαν"
+        ],
+        "ich": "ich rief / lud ein (einmal)",
+        "el": "**Κάλεσα** την αστυνομία.",
+        "de": "Ich **rief** die Polizei."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα καλώ",
+          "θα καλείς",
+          "θα καλεί",
+          "θα καλούμε",
+          "θα καλείτε",
+          "θα καλούν"
+        ],
+        "ich": "ich werde (oft) rufen / einladen",
+        "el": "**Θα καλώ** τη γιαγιά κάθε Κυριακή.",
+        "de": "Ich **werde** Oma jeden Sonntag **anrufen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα καλέσω",
+          "θα καλέσεις",
+          "θα καλέσει",
+          "θα καλέσουμε",
+          "θα καλέσετε",
+          "θα καλέσουν"
+        ],
+        "ich": "ich werde rufen / einladen",
+        "el": "**Θα καλέσω** ένα ταξί.",
+        "de": "Ich **werde** ein Taxi **rufen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📯"
+}

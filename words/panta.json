@@ -1,0 +1,38 @@
+{
+  "id": "panta",
+  "greek": "πάντα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "immer",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "synecheia"
+    },
+    {
+      "id": "kathe-mera"
+    },
+    {
+      "id": "pote",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πάντα** πίνω καφέ.",
+      "de": "Ich trinke **immer** Kaffee."
+    },
+    {
+      "el": "Σ' αγαπώ για **πάντα**.",
+      "de": "Ich liebe dich für **immer**."
+    },
+    {
+      "el": "Αργεί **πάντα**.",
+      "de": "Er kommt **immer** zu spät."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "♾️"
+}

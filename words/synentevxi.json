@@ -1,0 +1,38 @@
+{
+  "id": "synentevxi",
+  "greek": "συνέντευξη",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Interview; das Vorstellungsgespräch",
+  "gender_note": "Achtung: im Deutschen „das Interview“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "syzitisi"
+    },
+    {
+      "id": "kouventa"
+    },
+    {
+      "id": "dimosiografos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αύριο έχω **συνέντευξη** για δουλειά.",
+      "de": "Morgen habe ich ein **Vorstellungsgespräch**."
+    },
+    {
+      "el": "Διάβασα τη **συνέντευξη** του τραγουδιστή.",
+      "de": "Ich habe das **Interview** des Sängers gelesen."
+    },
+    {
+      "el": "Η **συνέντευξη** πήγε καλά.",
+      "de": "Das **Interview** lief gut."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎙️"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "afisa",
+  "greek": "αφίσα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Plakat, das Poster",
+  "gender_note": "Achtung: im Deutschen „das Plakat“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "diafimisi"
+    },
+    {
+      "id": "anakoinosi"
+    },
+    {
+      "id": "eikona"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κόλλησε μια **αφίσα**.",
+      "de": "Er hat ein **Plakat** aufgehängt."
+    },
+    {
+      "el": "Μου αρέσει αυτή η **αφίσα**.",
+      "de": "Mir gefällt dieses **Poster**."
+    },
+    {
+      "el": "Είδα την **αφίσα** της συναυλίας.",
+      "de": "Ich habe das **Plakat** des Konzerts gesehen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🖼️"
+}

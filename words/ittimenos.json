@@ -1,0 +1,38 @@
+{
+  "id": "ittimenos",
+  "greek": "ηττημένος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Verlierer",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "itta"
+    },
+    {
+      "id": "chano"
+    },
+    {
+      "id": "nikitis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **ηττημένος** είναι λυπημένος.",
+      "de": "Der **Verlierer** ist traurig."
+    },
+    {
+      "el": "Δεν υπάρχουν **ηττημένοι**.",
+      "de": "Es gibt keine **Verlierer**."
+    },
+    {
+      "el": "Ο **ηττημένος** πληρώνει τον καφέ.",
+      "de": "Der **Verlierer** zahlt den Kaffee."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "😞"
+}

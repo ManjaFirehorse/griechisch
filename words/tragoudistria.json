@@ -1,0 +1,41 @@
+{
+  "id": "tragoudistria",
+  "greek": "τραγουδίστρια",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Sängerin (ο τραγουδιστής = der Sänger)",
+  "parts": [
+    {
+      "id": "tragoudi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "tragoudistis"
+    },
+    {
+      "id": "mousikos"
+    },
+    {
+      "id": "chorodia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **τραγουδίστρια** τραγούδησε δύο τραγούδια.",
+      "de": "Die **Sängerin** sang zwei Lieder."
+    },
+    {
+      "el": "Θέλω να γίνω **τραγουδίστρια**.",
+      "de": "Ich will **Sängerin** werden."
+    },
+    {
+      "el": "Η **τραγουδίστρια** έχει ωραία φωνή.",
+      "de": "Die **Sängerin** hat eine schöne Stimme."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "👩‍🎤"
+}

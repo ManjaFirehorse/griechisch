@@ -1,0 +1,112 @@
+{
+  "id": "chaidevo",
+  "greek": "χαϊδεύω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "streicheln",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "agkaliazo"
+    },
+    {
+      "id": "filao"
+    },
+    {
+      "id": "chtypao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Χαϊδεύω** τη γάτα.",
+      "de": "Ich **streichle** die Katze."
+    },
+    {
+      "el": "Μην **χαϊδεύεις** τον σκύλο!",
+      "de": "**Streichle** den Hund nicht!"
+    },
+    {
+      "el": "Η μαμά **χάιδεψε** το παιδί.",
+      "de": "Mama **streichelte** das Kind."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "χαϊδευ-",
+      "einmal": "χαϊδεψ-"
+    },
+    "tip": "**-εύ-** wird **-εψ-**: χαϊδεύω → χάιδεψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χαϊδεύω",
+          "χαϊδεύεις",
+          "χαϊδεύει",
+          "χαϊδεύουμε",
+          "χαϊδεύετε",
+          "χαϊδεύουν"
+        ],
+        "ich": "ich streichle",
+        "el": "**Χαϊδεύω** τη γάτα.",
+        "de": "Ich **streichle** die Katze."
+      },
+      "imperfekt": {
+        "forms": [
+          "χάιδευα",
+          "χάιδευες",
+          "χάιδευε",
+          "χαϊδεύαμε",
+          "χαϊδεύατε",
+          "χάιδευαν"
+        ],
+        "ich": "ich streichelte (gerade / oft)",
+        "el": "Η γιαγιά μού **χάιδευε** τα μαλλιά.",
+        "de": "Oma **streichelte** mir die Haare."
+      },
+      "aorist": {
+        "forms": [
+          "χάιδεψα",
+          "χάιδεψες",
+          "χάιδεψε",
+          "χαϊδέψαμε",
+          "χαϊδέψατε",
+          "χάιδεψαν"
+        ],
+        "ich": "ich streichelte (einmal)",
+        "el": "**Χάιδεψα** τον σκύλο.",
+        "de": "Ich **streichelte** den Hund."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χαϊδεύω",
+          "θα χαϊδεύεις",
+          "θα χαϊδεύει",
+          "θα χαϊδεύουμε",
+          "θα χαϊδεύετε",
+          "θα χαϊδεύουν"
+        ],
+        "ich": "ich werde (oft) streicheln",
+        "el": "**Θα χαϊδεύω** τη γάτα κάθε μέρα.",
+        "de": "Ich **werde** die Katze jeden Tag **streicheln**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χαϊδέψω",
+          "θα χαϊδέψεις",
+          "θα χαϊδέψει",
+          "θα χαϊδέψουμε",
+          "θα χαϊδέψετε",
+          "θα χαϊδέψουν"
+        ],
+        "ich": "ich werde streicheln",
+        "el": "**Θα χαϊδέψω** το γατάκι.",
+        "de": "Ich **werde** das Kätzchen **streicheln**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🐈"
+}

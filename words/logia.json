@@ -1,0 +1,41 @@
+{
+  "id": "logia",
+  "greek": "λόγια",
+  "article": "τα",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Worte; der Liedtext (immer Mehrzahl)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lexi"
+    },
+    {
+      "id": "stichos"
+    },
+    {
+      "id": "frasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν θυμάμαι τα **λόγια** του τραγουδιού.",
+      "de": "Ich erinnere mich nicht an den **Liedtext**."
+    },
+    {
+      "el": "Ωραία **λόγια**!",
+      "de": "Schöne **Worte**!"
+    },
+    {
+      "el": "Τα **λόγια** δεν φτάνουν.",
+      "de": "**Worte** reichen nicht."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "λόγια gehört zu λόγος (Wort): wie in **Dialog** und **Logik**."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🎵"
+}

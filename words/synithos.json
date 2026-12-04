@@ -1,0 +1,38 @@
+{
+  "id": "synithos",
+  "greek": "συνήθως",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "normalerweise, meistens",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "panta"
+    },
+    {
+      "id": "sychna"
+    },
+    {
+      "id": "spania",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συνήθως** τρώω στις δύο.",
+      "de": "**Normalerweise** esse ich um zwei."
+    },
+    {
+      "el": "Τι κάνεις **συνήθως** το βράδυ;",
+      "de": "Was machst du **normalerweise** abends?"
+    },
+    {
+      "el": "**Συνήθως** παίρνω το λεωφορείο.",
+      "de": "**Meistens** nehme ich den Bus."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🗓️"
+}

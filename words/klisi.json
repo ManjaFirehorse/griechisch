@@ -1,0 +1,38 @@
+{
+  "id": "klisi",
+  "greek": "κλήση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Anruf",
+  "gender_note": "Achtung: im Deutschen „der Anruf“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tilefonima"
+    },
+    {
+      "id": "minyma"
+    },
+    {
+      "id": "prosklisi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχεις μια **κλήση**.",
+      "de": "Du hast einen **Anruf**."
+    },
+    {
+      "el": "Είχα τρεις αναπάντητες **κλήσεις**.",
+      "de": "Ich hatte drei verpasste **Anrufe**."
+    },
+    {
+      "el": "Η **κλήση** διακόπηκε.",
+      "de": "Der **Anruf** wurde unterbrochen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "📳"
+}

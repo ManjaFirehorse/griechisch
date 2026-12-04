@@ -1,0 +1,112 @@
+{
+  "id": "diafono",
+  "greek": "διαφωνώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "anderer Meinung sein, widersprechen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "arnoumai"
+    },
+    {
+      "id": "malono"
+    },
+    {
+      "id": "symfono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Διαφωνώ** μαζί σου.",
+      "de": "Ich **bin** anderer **Meinung** als du."
+    },
+    {
+      "el": "Γιατί **διαφωνείς**;",
+      "de": "Warum **widersprichst** du?"
+    },
+    {
+      "el": "Συχνά **διαφωνούμε**.",
+      "de": "Wir **sind** oft **uneinig**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "διαφων-",
+      "einmal": "διαφωνησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: διαφωνώ → διαφώνησα (wie συμφωνώ).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "διαφωνώ",
+          "διαφωνείς",
+          "διαφωνεί",
+          "διαφωνούμε",
+          "διαφωνείτε",
+          "διαφωνούν"
+        ],
+        "ich": "ich widerspreche",
+        "el": "**Διαφωνώ** μαζί σου.",
+        "de": "Ich **bin** anderer **Meinung** als du."
+      },
+      "imperfekt": {
+        "forms": [
+          "διαφωνούσα",
+          "διαφωνούσες",
+          "διαφωνούσε",
+          "διαφωνούσαμε",
+          "διαφωνούσατε",
+          "διαφωνούσαν"
+        ],
+        "ich": "ich widersprach (gerade / oft)",
+        "el": "Πάντα **διαφωνούσαν**.",
+        "de": "Sie **waren** immer **uneinig**."
+      },
+      "aorist": {
+        "forms": [
+          "διαφώνησα",
+          "διαφώνησες",
+          "διαφώνησε",
+          "διαφωνήσαμε",
+          "διαφωνήσατε",
+          "διαφώνησαν"
+        ],
+        "ich": "ich widersprach (einmal)",
+        "el": "Ο Νίκος **διαφώνησε**.",
+        "de": "Nikos **widersprach**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα διαφωνώ",
+          "θα διαφωνείς",
+          "θα διαφωνεί",
+          "θα διαφωνούμε",
+          "θα διαφωνείτε",
+          "θα διαφωνούν"
+        ],
+        "ich": "ich werde (oft) widersprechen",
+        "el": "**Θα διαφωνώ** πάντα!",
+        "de": "Ich **werde** immer **widersprechen**!"
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα διαφωνήσω",
+          "θα διαφωνήσεις",
+          "θα διαφωνήσει",
+          "θα διαφωνήσουμε",
+          "θα διαφωνήσετε",
+          "θα διαφωνήσουν"
+        ],
+        "ich": "ich werde widersprechen",
+        "el": "Ξέρω ότι **θα διαφωνήσεις**.",
+        "de": "Ich weiß, dass du **widersprechen wirst**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🙅"
+}

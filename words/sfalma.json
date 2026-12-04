@@ -1,0 +1,38 @@
+{
+  "id": "sfalma",
+  "greek": "σφάλμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Fehler (formell, z. B. am Computer)",
+  "gender_note": "Achtung: im Deutschen „der Fehler“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lathos"
+    },
+    {
+      "id": "gkafa"
+    },
+    {
+      "id": "provlima"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Υπάρχει ένα **σφάλμα**.",
+      "de": "Es gibt einen **Fehler**."
+    },
+    {
+      "el": "**Σφάλμα** στο σύστημα.",
+      "de": "**Fehler** im System."
+    },
+    {
+      "el": "Ήταν ένα μικρό **σφάλμα**.",
+      "de": "Es war ein kleiner **Fehler**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "⚠️"
+}

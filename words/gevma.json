@@ -1,0 +1,38 @@
+{
+  "id": "gevma",
+  "greek": "γεύμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Mahlzeit",
+  "gender_note": "Achtung: im Deutschen „die Mahlzeit“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "fai"
+    },
+    {
+      "id": "deipno"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ένα ελαφρύ **γεύμα**.",
+      "de": "Eine leichte **Mahlzeit**."
+    },
+    {
+      "el": "Τρώω τρία **γεύματα** τη μέρα.",
+      "de": "Ich esse drei **Mahlzeiten** am Tag."
+    },
+    {
+      "el": "Το **γεύμα** ήταν νόστιμο.",
+      "de": "Die **Mahlzeit** war lecker."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🥗"
+}

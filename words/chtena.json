@@ -1,0 +1,38 @@
+{
+  "id": "chtena",
+  "greek": "χτένα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Kamm",
+  "gender_note": "Achtung: im Deutschen „der Kamm“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vourtsa"
+    },
+    {
+      "id": "mallia"
+    },
+    {
+      "id": "kommotis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πού είναι η **χτένα** μου;",
+      "de": "Wo ist mein **Kamm**?"
+    },
+    {
+      "el": "Αγόρασα μια νέα **χτένα**.",
+      "de": "Ich habe einen neuen **Kamm** gekauft."
+    },
+    {
+      "el": "Δώσε μου τη **χτένα**.",
+      "de": "Gib mir den **Kamm**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🪮"
+}

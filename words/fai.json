@@ -1,0 +1,37 @@
+{
+  "id": "fai",
+  "greek": "φαΐ",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Essen (locker)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "gevma"
+    },
+    {
+      "id": "mesimeriano"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **φαΐ** είναι έτοιμο!",
+      "de": "Das **Essen** ist fertig!"
+    },
+    {
+      "el": "Τι **φαΐ** έχουμε;",
+      "de": "Was gibt's zu **essen**?"
+    },
+    {
+      "el": "Πάμε για **φαΐ**;",
+      "de": "Gehen wir **essen**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🍲"
+}

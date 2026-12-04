@@ -1,0 +1,42 @@
+{
+  "id": "mikros",
+  "greek": "μικρός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "klein; jung (μικρός, μικρή, μικρό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "neos"
+    },
+    {
+      "id": "ligos"
+    },
+    {
+      "id": "megalos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το σπίτι είναι **μικρό**.",
+      "de": "Das Haus ist **klein**."
+    },
+    {
+      "el": "Ο **μικρός** μου αδερφός.",
+      "de": "Mein **kleiner** Bruder."
+    },
+    {
+      "el": "Όταν ήμουν **μικρή**...",
+      "de": "Als ich **klein** war ..."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Mikro**skop, **Mikro**fon: μικρός = klein."
+  },
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "🐭"
+}

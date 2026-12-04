@@ -1,0 +1,112 @@
+{
+  "id": "ftano",
+  "greek": "φτάνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "ankommen; reichen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "erchomai"
+    },
+    {
+      "id": "gyrizo"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πότε **φτάνει** το λεωφορείο;",
+      "de": "Wann **kommt** der Bus **an**?"
+    },
+    {
+      "el": "**Έφτασα**!",
+      "de": "Ich **bin angekommen**!"
+    },
+    {
+      "el": "**Φτάνει**, ευχαριστώ!",
+      "de": "Das **reicht**, danke!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φταν-",
+      "einmal": "φτασ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: φτάνω → έφτασα. Vorne kommt ein **ε-** dazu (έφτασα), aber nicht bei φτάσαμε.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φτάνω",
+          "φτάνεις",
+          "φτάνει",
+          "φτάνουμε",
+          "φτάνετε",
+          "φτάνουν"
+        ],
+        "ich": "ich komme an",
+        "el": "Πότε **φτάνει** το λεωφορείο;",
+        "de": "Wann **kommt** der Bus **an**?"
+      },
+      "imperfekt": {
+        "forms": [
+          "έφτανα",
+          "έφτανες",
+          "έφτανε",
+          "φτάναμε",
+          "φτάνατε",
+          "έφταναν"
+        ],
+        "ich": "ich kam an (gerade / oft)",
+        "el": "Πάντα **έφτανε** αργά.",
+        "de": "Er **kam** immer spät **an**."
+      },
+      "aorist": {
+        "forms": [
+          "έφτασα",
+          "έφτασες",
+          "έφτασε",
+          "φτάσαμε",
+          "φτάσατε",
+          "έφτασαν"
+        ],
+        "ich": "ich kam an (einmal)",
+        "el": "Το τρένο **έφτασε** στις δέκα.",
+        "de": "Der Zug **kam** um zehn **an**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φτάνω",
+          "θα φτάνεις",
+          "θα φτάνει",
+          "θα φτάνουμε",
+          "θα φτάνετε",
+          "θα φτάνουν"
+        ],
+        "ich": "ich werde (oft) ankommen",
+        "el": "Από αύριο **θα φτάνω** νωρίς.",
+        "de": "Ab morgen **werde** ich früh **ankommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φτάσω",
+          "θα φτάσεις",
+          "θα φτάσει",
+          "θα φτάσουμε",
+          "θα φτάσετε",
+          "θα φτάσουν"
+        ],
+        "ich": "ich werde ankommen",
+        "el": "**Θα φτάσω** σε πέντε λεπτά.",
+        "de": "Ich **werde** in fünf Minuten **ankommen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🏁"
+}
