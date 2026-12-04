@@ -13,6 +13,8 @@ Batch file (see the add-greek-words skill for the full rules):
      "marks":   [ {"issue": 9, "status": "Rechtschreibung prüfen"} ]}
     full board = {"greek", "article", "pos", "german", "gender_note"?, "parts": [ref], "synonyms": [ref x3],
                   "sentences": [{"el", "de"} x3], "memory_tip"?: {"kind", "text"}, "picture"?: picture,
+                  "verb"?: {"stems": {"dauer", "einmal"}, "tip"?, "tenses": {<tense>: {"forms": [6], "ich", "el", "de"}}}
+                  (verb is required when pos is Verb; tenses: praesens imperfekt aorist futur_dauer futur_einmal)
                   "source": "sie" | "verwandt", "issue"?: number of her form entry}
     After a clean build, apply comments on and closes every issue named in the batch.
     ref = {"greek", "article"?, "german", "note"?}   (missing refs become stubs automatically)
@@ -43,6 +45,7 @@ ARTICLES = {"", "ο", "η", "το", "οι", "τα"}
 NOUN_POS = {"Nomen"}
 POS = {"Nomen", "Verb", "Adjektiv", "Adverb", "Ausdruck", "Pronomen", "Präposition", "Konjunktion", "Zahl"}
 SOURCES = {"sie", "verwandt"}
+TENSES = ("praesens", "imperfekt", "aorist", "futur_dauer", "futur_einmal")
 TIP_KINDS = {"gleiche Wurzel", "klingt wie", "falscher Freund", "Eselsbrücke"}
 IMAGE_EXT = (".jpg", ".png", ".webp", ".gif", ".svg")
 UA = {"User-Agent": "GreekWordBook/1.0 (personal learning tool; https://github.com/ManjaFirehorse/griechisch) Python-urllib"}
@@ -152,8 +155,39 @@ def check(words):
         tip = w.get("memory_tip")
         if tip and (tip.get("kind") not in TIP_KINDS or not tip.get("text")):
             errors.append(f"{where} memory_tip kind must be one of {sorted(TIP_KINDS)}")
+        if w.get("pos") == "Verb":
+            errors += check_verb(where, w.get("verb"))
+        elif w.get("verb"):
+            errors.append(f"{where} has verb forms but pos is not Verb")
         if not picture_file(wid) and not w.get("emoji"):
             errors.append(f"{where} has no picture and no emoji")
+    return errors
+
+
+def check_verb(where, v):
+    """A verb board needs its two stems and all five tenses: 6 forms, the German ich-form, one sentence."""
+    if not v:
+        return [f"{where} a verb needs 'verb' (stems + five tenses)"]
+    errors = []
+    stems = v.get("stems", {})
+    if not stems.get("dauer") or not stems.get("einmal"):
+        errors.append(f"{where} verb.stems needs dauer and einmal")
+    tenses = v.get("tenses", {})
+    for k in TENSES:
+        t = tenses.get(k)
+        if not t:
+            errors.append(f"{where} verb.tenses.{k} is missing")
+            continue
+        forms = t.get("forms", [])
+        if len(forms) != 6 or not all(isinstance(f, str) and f.strip() for f in forms):
+            errors.append(f"{where} verb.tenses.{k} needs 6 forms (εγώ … αυτοί)")
+        if k.startswith("futur") and not all(f.startswith("θα ") for f in forms):
+            errors.append(f"{where} verb.tenses.{k} forms start with 'θα '")
+        if not t.get("ich") or not t.get("el") or not t.get("de"):
+            errors.append(f"{where} verb.tenses.{k} needs ich, el and de")
+    for k in tenses:
+        if k not in TENSES:
+            errors.append(f"{where} verb.tenses.{k} is not a known tense")
     return errors
 
 
@@ -161,7 +195,7 @@ def public(w):
     """What the website gets for one word."""
     out = {k: w[k] for k in ("id", "greek", "article", "german", "full") if k in w}
     if w.get("full"):
-        for k in ("pos", "gender_note", "parts", "synonyms", "sentences", "memory_tip", "source", "added", "emoji"):
+        for k in ("pos", "gender_note", "parts", "synonyms", "sentences", "memory_tip", "verb", "source", "added", "emoji"):
             if w.get(k):
                 out[k] = w[k]
         pic = picture_file(w["id"])
@@ -422,6 +456,8 @@ def apply_batch(path):
         w["sentences"] = e.get("sentences", [])
         if e.get("memory_tip"):
             w["memory_tip"] = e["memory_tip"]
+        if e.get("verb"):
+            w["verb"] = e["verb"]
         w["source"] = "sie" if "sie" in (e.get("source"), old.get("source")) else "verwandt"
         w["added"] = old.get("added") or today
         if old.get("emoji"):

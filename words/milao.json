@@ -33,5 +33,79 @@
   ],
   "source": "sie",
   "added": "2026-12-04",
-  "emoji": "🗣️"
+  "emoji": "🗣️",
+  "verb": {
+    "stems": {
+      "dauer": "μιλα-",
+      "einmal": "μιλησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: **μί**λησα. **θα** macht immer Zukunft.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μιλάω",
+          "μιλάς",
+          "μιλάει",
+          "μιλάμε",
+          "μιλάτε",
+          "μιλάνε"
+        ],
+        "ich": "ich spreche",
+        "el": "**Μιλάω** λίγα ελληνικά.",
+        "de": "Ich **spreche** ein bisschen Griechisch."
+      },
+      "imperfekt": {
+        "forms": [
+          "μιλούσα",
+          "μιλούσες",
+          "μιλούσε",
+          "μιλούσαμε",
+          "μιλούσατε",
+          "μιλούσαν"
+        ],
+        "ich": "ich sprach (gerade / oft)",
+        "el": "**Μιλούσα** στο τηλέφωνο, όταν ήρθες.",
+        "de": "Ich **sprach gerade** am Telefon, als du kamst."
+      },
+      "aorist": {
+        "forms": [
+          "μίλησα",
+          "μίλησες",
+          "μίλησε",
+          "μιλήσαμε",
+          "μιλήσατε",
+          "μίλησαν"
+        ],
+        "ich": "ich sprach (einmal)",
+        "el": "Χθες **μίλησα** με τη Μαρία.",
+        "de": "Gestern **habe** ich mit Maria **gesprochen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μιλάω",
+          "θα μιλάς",
+          "θα μιλάει",
+          "θα μιλάμε",
+          "θα μιλάτε",
+          "θα μιλάνε"
+        ],
+        "ich": "ich werde (oft) sprechen",
+        "el": "**Θα μιλάω** ελληνικά κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag Griechisch **sprechen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μιλήσω",
+          "θα μιλήσεις",
+          "θα μιλήσει",
+          "θα μιλήσουμε",
+          "θα μιλήσετε",
+          "θα μιλήσουν"
+        ],
+        "ich": "ich werde sprechen",
+        "el": "Αύριο **θα μιλήσουμε**.",
+        "de": "Morgen **werden** wir **sprechen**."
+      }
+    }
+  }
 }

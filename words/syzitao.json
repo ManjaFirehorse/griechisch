@@ -33,5 +33,79 @@
   ],
   "source": "verwandt",
   "added": "2026-12-04",
-  "emoji": "🗨️"
+  "emoji": "🗨️",
+  "verb": {
+    "stems": {
+      "dauer": "συζητα-",
+      "einmal": "συζητησ-"
+    },
+    "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: συ**ζή**τησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "συζητάω",
+          "συζητάς",
+          "συζητάει",
+          "συζητάμε",
+          "συζητάτε",
+          "συζητάνε"
+        ],
+        "ich": "ich diskutiere",
+        "el": "**Συζητάμε** για τη δουλειά.",
+        "de": "Wir **diskutieren** über die Arbeit."
+      },
+      "imperfekt": {
+        "forms": [
+          "συζητούσα",
+          "συζητούσες",
+          "συζητούσε",
+          "συζητούσαμε",
+          "συζητούσατε",
+          "συζητούσαν"
+        ],
+        "ich": "ich diskutierte (gerade / oft)",
+        "el": "**Συζητούσαμε** ώρες στο καφέ.",
+        "de": "Wir **diskutierten** stundenlang im Café."
+      },
+      "aorist": {
+        "forms": [
+          "συζήτησα",
+          "συζήτησες",
+          "συζήτησε",
+          "συζητήσαμε",
+          "συζητήσατε",
+          "συζήτησαν"
+        ],
+        "ich": "ich diskutierte (einmal)",
+        "el": "Χθες **συζητήσαμε** το πρόβλημα.",
+        "de": "Gestern **haben** wir das Problem **besprochen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα συζητάω",
+          "θα συζητάς",
+          "θα συζητάει",
+          "θα συζητάμε",
+          "θα συζητάτε",
+          "θα συζητάνε"
+        ],
+        "ich": "ich werde (oft) diskutieren",
+        "el": "**Θα συζητάμε** κάθε Δευτέρα.",
+        "de": "Wir **werden** jeden Montag **diskutieren**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα συζητήσω",
+          "θα συζητήσεις",
+          "θα συζητήσει",
+          "θα συζητήσουμε",
+          "θα συζητήσετε",
+          "θα συζητήσουν"
+        ],
+        "ich": "ich werde diskutieren",
+        "el": "**Θα το συζητήσουμε** αύριο.",
+        "de": "Wir **werden** es morgen **besprechen**."
+      }
+    }
+  }
 }

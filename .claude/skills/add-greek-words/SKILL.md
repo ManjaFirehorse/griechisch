@@ -62,6 +62,24 @@ Rules for every full board (`apply` rejects boards that break the counted ones):
 - `parts`: only when the breakdown really helps (compound, clear prefix like ξανα- or suffix like -άκι). Otherwise `[]`. Never force one.
 - `synonyms`: **exactly 3**. True synonyms first; if there aren't 3, use close words, and an opposite with `"note": "Gegenteil"`. Each with its `german` (and `article` for nouns).
 - `sentences`: **exactly 3**, short (max ~8 words), everyday A1/A2, natural Modern Greek. Bold the word with `**…**` in both the Greek and the German.
+- `verb`: **required for every `"pos": "Verb"` board** (and only there). The board shows two stems, a table of all forms and one sentence per tense; the flashcards quiz the forms. Shape:
+  ```json
+  "verb": {"stems": {"dauer": "μιλα-", "einmal": "μιλησ-"},
+           "tip": "**-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: **μί**λησα.",
+           "tenses": {
+             "praesens":     {"forms": ["μιλάω","μιλάς","μιλάει","μιλάμε","μιλάτε","μιλάνε"], "ich": "ich spreche",
+                              "el": "**Μιλάω** λίγα ελληνικά.", "de": "Ich **spreche** ein bisschen Griechisch."},
+             "imperfekt":    {"forms": ["μιλούσα", …6], "ich": "ich sprach (gerade / oft)", "el": …, "de": …},
+             "aorist":       {"forms": ["μίλησα", …6], "ich": "ich sprach (einmal)", "el": …, "de": …},
+             "futur_dauer":  {"forms": ["θα μιλάω", …6], "ich": "ich werde (oft) sprechen", "el": …, "de": …},
+             "futur_einmal": {"forms": ["θα μιλήσω", …6], "ich": "ich werde sprechen", "el": …, "de": …}}}
+  ```
+  - All five tenses, each with **6 forms** in the order εγώ, εσύ, αυτός, εμείς, εσείς, αυτοί. Futur forms start with `θα `. Standard Modern Greek, monotonic accents; use the everyday form (μιλάνε, not μιλούν) and keep one variant per cell. Double-check accents in the Aorist (it moves back: μίλησα but μιλήσαμε) and the augment in the Imperfekt/Aorist (έλεγα, but λέγαμε).
+  - `stems`: the Dauerstamm (Präsens, Imperfekt, Futur dauernd) and the Einmal-Stamm (Aorist, Futur einmalig), written with a trailing hyphen. Irregular: give both shapes ("π- / είπ-").
+  - `ich`: the German ich-form, with "(gerade / oft)" for Imperfekt, "(einmal)" for Aorist, "(oft)" for Futur dauernd, so the flashcard fronts differ.
+  - `el` / `de`: one short A1/A2 sentence per tense, the verb form bolded in both, the same rules as `sentences`. The Präsens one may reuse a board sentence.
+  - `tip`: one German line on how the stem changes (-ά- → -ησ-, -ζ- → -σ-, accent moves back); for irregular verbs say so plainly ("Unregelmäßig! … auswendig lernen").
+  - The site colours the changing part itself; never mark it in the data.
 - `gender_note`: only when the Greek gender differs from the German word's gender ("Achtung: im Deutschen „das Meer“."). The site shows ο blue, η red, το green, like der/die/das.
 - `memory_tip`: optional and **rare**. Only a real "oh!" link: a German or international word with the same Greek root (Kaleidoskop, Hygiene, Thermometer, ephemer), a true false friend, or a genuinely funny sound-alike for a German speaker. `kind`: gleiche Wurzel, klingt wie, falscher Freund or Eselsbrücke. Never invent an etymology, never a plain translation. No tip beats a forced one.
 - `picture`: her link if she gave one. Otherwise a concrete thing gets `{"wiki": "<English Wikipedia article>", "emoji": "…"}`; an abstract word gets `{"emoji": "…"}`. Always include an emoji as the fallback. Pick something specific to this word, not a generic one.

@@ -37,5 +37,79 @@
   },
   "source": "sie",
   "added": "2026-12-04",
-  "emoji": "💬"
+  "emoji": "💬",
+  "verb": {
+    "stems": {
+      "dauer": "λε- / λεγ-",
+      "einmal": "π- / είπ-"
+    },
+    "tip": "**Unregelmäßig!** Der Einmal-Stamm ist ganz anders: **είπα** (ich sagte), **θα πω** (ich werde sagen). Am besten auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "λέω",
+          "λες",
+          "λέει",
+          "λέμε",
+          "λέτε",
+          "λένε"
+        ],
+        "ich": "ich sage",
+        "el": "**Λέω** την αλήθεια.",
+        "de": "Ich **sage** die Wahrheit."
+      },
+      "imperfekt": {
+        "forms": [
+          "έλεγα",
+          "έλεγες",
+          "έλεγε",
+          "λέγαμε",
+          "λέγατε",
+          "έλεγαν"
+        ],
+        "ich": "ich sagte (gerade / oft)",
+        "el": "Η μαμά μου **έλεγε** πάντα «σιγά σιγά».",
+        "de": "Meine Mama **sagte** immer „langsam, langsam“."
+      },
+      "aorist": {
+        "forms": [
+          "είπα",
+          "είπες",
+          "είπε",
+          "είπαμε",
+          "είπατε",
+          "είπαν"
+        ],
+        "ich": "ich sagte (einmal)",
+        "el": "Τι **είπες**;",
+        "de": "Was **hast** du **gesagt**?"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα λέω",
+          "θα λες",
+          "θα λέει",
+          "θα λέμε",
+          "θα λέτε",
+          "θα λένε"
+        ],
+        "ich": "ich werde (oft) sagen",
+        "el": "**Θα λέω** «καλημέρα» κάθε πρωί.",
+        "de": "Ich **werde** jeden Morgen „Guten Morgen“ **sagen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πω",
+          "θα πεις",
+          "θα πει",
+          "θα πούμε",
+          "θα πείτε",
+          "θα πουν"
+        ],
+        "ich": "ich werde sagen",
+        "el": "**Θα σου πω** αύριο.",
+        "de": "Ich **werde** es dir morgen **sagen**."
+      }
+    }
+  }
 }

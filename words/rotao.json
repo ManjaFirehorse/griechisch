@@ -34,5 +34,79 @@
   ],
   "source": "verwandt",
   "added": "2026-12-04",
-  "emoji": "❓"
+  "emoji": "❓",
+  "verb": {
+    "stems": {
+      "dauer": "ρωτα-",
+      "einmal": "ρωτησ-"
+    },
+    "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: **ρώ**τησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ρωτάω",
+          "ρωτάς",
+          "ρωτάει",
+          "ρωτάμε",
+          "ρωτάτε",
+          "ρωτάνε"
+        ],
+        "ich": "ich frage",
+        "el": "**Ρωτάω** τον δάσκαλο.",
+        "de": "Ich **frage** den Lehrer."
+      },
+      "imperfekt": {
+        "forms": [
+          "ρωτούσα",
+          "ρωτούσες",
+          "ρωτούσε",
+          "ρωτούσαμε",
+          "ρωτούσατε",
+          "ρωτούσαν"
+        ],
+        "ich": "ich fragte (gerade / oft)",
+        "el": "Το παιδί **ρωτούσε** συνέχεια «γιατί;».",
+        "de": "Das Kind **fragte** ständig „warum?“."
+      },
+      "aorist": {
+        "forms": [
+          "ρώτησα",
+          "ρώτησες",
+          "ρώτησε",
+          "ρωτήσαμε",
+          "ρωτήσατε",
+          "ρώτησαν"
+        ],
+        "ich": "ich fragte (einmal)",
+        "el": "**Ρώτησα** για τον δρόμο.",
+        "de": "Ich **habe** nach dem Weg **gefragt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ρωτάω",
+          "θα ρωτάς",
+          "θα ρωτάει",
+          "θα ρωτάμε",
+          "θα ρωτάτε",
+          "θα ρωτάνε"
+        ],
+        "ich": "ich werde (oft) fragen",
+        "el": "**Θα ρωτάω**, αν δεν καταλαβαίνω.",
+        "de": "Ich **werde fragen**, wenn ich etwas nicht verstehe."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ρωτήσω",
+          "θα ρωτήσεις",
+          "θα ρωτήσει",
+          "θα ρωτήσουμε",
+          "θα ρωτήσετε",
+          "θα ρωτήσουν"
+        ],
+        "ich": "ich werde fragen",
+        "el": "**Θα ρωτήσω** τη Μαρία.",
+        "de": "Ich **werde** Maria **fragen**."
+      }
+    }
+  }
 }

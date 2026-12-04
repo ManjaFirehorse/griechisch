@@ -34,5 +34,79 @@
   ],
   "source": "verwandt",
   "added": "2026-12-04",
-  "emoji": "↩️"
+  "emoji": "↩️",
+  "verb": {
+    "stems": {
+      "dauer": "απαντα-",
+      "einmal": "απαντησ-"
+    },
+    "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: α**πά**ντησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "απαντάω",
+          "απαντάς",
+          "απαντάει",
+          "απαντάμε",
+          "απαντάτε",
+          "απαντάνε"
+        ],
+        "ich": "ich antworte",
+        "el": "**Απαντάω** αύριο.",
+        "de": "Ich **antworte** morgen."
+      },
+      "imperfekt": {
+        "forms": [
+          "απαντούσα",
+          "απαντούσες",
+          "απαντούσε",
+          "απαντούσαμε",
+          "απαντούσατε",
+          "απαντούσαν"
+        ],
+        "ich": "ich antwortete (gerade / oft)",
+        "el": "Πάντα **απαντούσε** γρήγορα.",
+        "de": "Er **antwortete** immer schnell."
+      },
+      "aorist": {
+        "forms": [
+          "απάντησα",
+          "απάντησες",
+          "απάντησε",
+          "απαντήσαμε",
+          "απαντήσατε",
+          "απάντησαν"
+        ],
+        "ich": "ich antwortete (einmal)",
+        "el": "Δεν **απάντησε** στο μήνυμα.",
+        "de": "Er **hat** auf die Nachricht nicht **geantwortet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα απαντάω",
+          "θα απαντάς",
+          "θα απαντάει",
+          "θα απαντάμε",
+          "θα απαντάτε",
+          "θα απαντάνε"
+        ],
+        "ich": "ich werde (oft) antworten",
+        "el": "**Θα απαντάω** σε όλα τα μηνύματα.",
+        "de": "Ich **werde** auf alle Nachrichten **antworten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα απαντήσω",
+          "θα απαντήσεις",
+          "θα απαντήσει",
+          "θα απαντήσουμε",
+          "θα απαντήσετε",
+          "θα απαντήσουν"
+        ],
+        "ich": "ich werde antworten",
+        "el": "**Θα απαντήσω** αμέσως.",
+        "de": "Ich **werde** sofort **antworten**."
+      }
+    }
+  }
 }

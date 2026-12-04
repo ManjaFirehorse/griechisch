@@ -68,6 +68,80 @@ window.WORDS = [
     "de": "Warum **antwortest** du nicht?"
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "απαντα-",
+    "einmal": "απαντησ-"
+   },
+   "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: α**πά**ντησα.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "απαντάω",
+      "απαντάς",
+      "απαντάει",
+      "απαντάμε",
+      "απαντάτε",
+      "απαντάνε"
+     ],
+     "ich": "ich antworte",
+     "el": "**Απαντάω** αύριο.",
+     "de": "Ich **antworte** morgen."
+    },
+    "imperfekt": {
+     "forms": [
+      "απαντούσα",
+      "απαντούσες",
+      "απαντούσε",
+      "απαντούσαμε",
+      "απαντούσατε",
+      "απαντούσαν"
+     ],
+     "ich": "ich antwortete (gerade / oft)",
+     "el": "Πάντα **απαντούσε** γρήγορα.",
+     "de": "Er **antwortete** immer schnell."
+    },
+    "aorist": {
+     "forms": [
+      "απάντησα",
+      "απάντησες",
+      "απάντησε",
+      "απαντήσαμε",
+      "απαντήσατε",
+      "απάντησαν"
+     ],
+     "ich": "ich antwortete (einmal)",
+     "el": "Δεν **απάντησε** στο μήνυμα.",
+     "de": "Er **hat** auf die Nachricht nicht **geantwortet**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα απαντάω",
+      "θα απαντάς",
+      "θα απαντάει",
+      "θα απαντάμε",
+      "θα απαντάτε",
+      "θα απαντάνε"
+     ],
+     "ich": "ich werde (oft) antworten",
+     "el": "**Θα απαντάω** σε όλα τα μηνύματα.",
+     "de": "Ich **werde** auf alle Nachrichten **antworten**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα απαντήσω",
+      "θα απαντήσεις",
+      "θα απαντήσει",
+      "θα απαντήσουμε",
+      "θα απαντήσετε",
+      "θα απαντήσουν"
+     ],
+     "ich": "ich werde antworten",
+     "el": "**Θα απαντήσω** αμέσως.",
+     "de": "Ich **werde** sofort **antworten**."
+    }
+   }
+  },
   "source": "verwandt",
   "added": "2026-12-04",
   "emoji": "↩️"
@@ -736,6 +810,80 @@ window.WORDS = [
     "de": "Die Frauen **plaudern** im Hof."
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "κουβεντιαζ-",
+    "einmal": "κουβεντιασ-"
+   },
+   "tip": "**-ζ-** wird **-σ-**. In der Vergangenheit springt der Akzent nach vorne: κου**βέ**ντιασα.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "κουβεντιάζω",
+      "κουβεντιάζεις",
+      "κουβεντιάζει",
+      "κουβεντιάζουμε",
+      "κουβεντιάζετε",
+      "κουβεντιάζουν"
+     ],
+     "ich": "ich plaudere",
+     "el": "**Κουβεντιάζουμε** στο καφενείο.",
+     "de": "Wir **plaudern** im Kafenio."
+    },
+    "imperfekt": {
+     "forms": [
+      "κουβέντιαζα",
+      "κουβέντιαζες",
+      "κουβέντιαζε",
+      "κουβεντιάζαμε",
+      "κουβεντιάζατε",
+      "κουβέντιαζαν"
+     ],
+     "ich": "ich plauderte (gerade / oft)",
+     "el": "Οι γιαγιάδες **κουβέντιαζαν** στην αυλή.",
+     "de": "Die Omas **plauderten** im Hof."
+    },
+    "aorist": {
+     "forms": [
+      "κουβέντιασα",
+      "κουβέντιασες",
+      "κουβέντιασε",
+      "κουβεντιάσαμε",
+      "κουβεντιάσατε",
+      "κουβέντιασαν"
+     ],
+     "ich": "ich plauderte (einmal)",
+     "el": "**Κουβεντιάσαμε** λίγο μετά το μάθημα.",
+     "de": "Wir **haben** nach dem Unterricht ein bisschen **geplaudert**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα κουβεντιάζω",
+      "θα κουβεντιάζεις",
+      "θα κουβεντιάζει",
+      "θα κουβεντιάζουμε",
+      "θα κουβεντιάζετε",
+      "θα κουβεντιάζουν"
+     ],
+     "ich": "ich werde (oft) plaudern",
+     "el": "Στις διακοπές **θα κουβεντιάζουμε** κάθε βράδυ.",
+     "de": "Im Urlaub **werden** wir jeden Abend **plaudern**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα κουβεντιάσω",
+      "θα κουβεντιάσεις",
+      "θα κουβεντιάσει",
+      "θα κουβεντιάσουμε",
+      "θα κουβεντιάσετε",
+      "θα κουβεντιάσουν"
+     ],
+     "ich": "ich werde plaudern",
+     "el": "**Θα κουβεντιάσουμε** αύριο.",
+     "de": "Wir **werden** morgen **plaudern**."
+    }
+   }
+  },
   "source": "verwandt",
   "added": "2026-12-04",
   "emoji": "☕"
@@ -775,6 +923,80 @@ window.WORDS = [
   "memory_tip": {
    "kind": "gleiche Wurzel",
    "text": "Von λέω kommt λέξη (Wort) – daher unser **Lex**ikon. Auch im **Dia**log steckt dieselbe Wurzel."
+  },
+  "verb": {
+   "stems": {
+    "dauer": "λε- / λεγ-",
+    "einmal": "π- / είπ-"
+   },
+   "tip": "**Unregelmäßig!** Der Einmal-Stamm ist ganz anders: **είπα** (ich sagte), **θα πω** (ich werde sagen). Am besten auswendig lernen.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "λέω",
+      "λες",
+      "λέει",
+      "λέμε",
+      "λέτε",
+      "λένε"
+     ],
+     "ich": "ich sage",
+     "el": "**Λέω** την αλήθεια.",
+     "de": "Ich **sage** die Wahrheit."
+    },
+    "imperfekt": {
+     "forms": [
+      "έλεγα",
+      "έλεγες",
+      "έλεγε",
+      "λέγαμε",
+      "λέγατε",
+      "έλεγαν"
+     ],
+     "ich": "ich sagte (gerade / oft)",
+     "el": "Η μαμά μου **έλεγε** πάντα «σιγά σιγά».",
+     "de": "Meine Mama **sagte** immer „langsam, langsam“."
+    },
+    "aorist": {
+     "forms": [
+      "είπα",
+      "είπες",
+      "είπε",
+      "είπαμε",
+      "είπατε",
+      "είπαν"
+     ],
+     "ich": "ich sagte (einmal)",
+     "el": "Τι **είπες**;",
+     "de": "Was **hast** du **gesagt**?"
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα λέω",
+      "θα λες",
+      "θα λέει",
+      "θα λέμε",
+      "θα λέτε",
+      "θα λένε"
+     ],
+     "ich": "ich werde (oft) sagen",
+     "el": "**Θα λέω** «καλημέρα» κάθε πρωί.",
+     "de": "Ich **werde** jeden Morgen „Guten Morgen“ **sagen**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα πω",
+      "θα πεις",
+      "θα πει",
+      "θα πούμε",
+      "θα πείτε",
+      "θα πουν"
+     ],
+     "ich": "ich werde sagen",
+     "el": "**Θα σου πω** αύριο.",
+     "de": "Ich **werde** es dir morgen **sagen**."
+    }
+   }
   },
   "source": "sie",
   "added": "2026-12-04",
@@ -869,6 +1091,80 @@ window.WORDS = [
     "de": "Wir **sprechen** morgen."
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "μιλα-",
+    "einmal": "μιλησ-"
+   },
+   "tip": "**-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: **μί**λησα. **θα** macht immer Zukunft.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "μιλάω",
+      "μιλάς",
+      "μιλάει",
+      "μιλάμε",
+      "μιλάτε",
+      "μιλάνε"
+     ],
+     "ich": "ich spreche",
+     "el": "**Μιλάω** λίγα ελληνικά.",
+     "de": "Ich **spreche** ein bisschen Griechisch."
+    },
+    "imperfekt": {
+     "forms": [
+      "μιλούσα",
+      "μιλούσες",
+      "μιλούσε",
+      "μιλούσαμε",
+      "μιλούσατε",
+      "μιλούσαν"
+     ],
+     "ich": "ich sprach (gerade / oft)",
+     "el": "**Μιλούσα** στο τηλέφωνο, όταν ήρθες.",
+     "de": "Ich **sprach gerade** am Telefon, als du kamst."
+    },
+    "aorist": {
+     "forms": [
+      "μίλησα",
+      "μίλησες",
+      "μίλησε",
+      "μιλήσαμε",
+      "μιλήσατε",
+      "μίλησαν"
+     ],
+     "ich": "ich sprach (einmal)",
+     "el": "Χθες **μίλησα** με τη Μαρία.",
+     "de": "Gestern **habe** ich mit Maria **gesprochen**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα μιλάω",
+      "θα μιλάς",
+      "θα μιλάει",
+      "θα μιλάμε",
+      "θα μιλάτε",
+      "θα μιλάνε"
+     ],
+     "ich": "ich werde (oft) sprechen",
+     "el": "**Θα μιλάω** ελληνικά κάθε μέρα.",
+     "de": "Ich **werde** jeden Tag Griechisch **sprechen**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα μιλήσω",
+      "θα μιλήσεις",
+      "θα μιλήσει",
+      "θα μιλήσουμε",
+      "θα μιλήσετε",
+      "θα μιλήσουν"
+     ],
+     "ich": "ich werde sprechen",
+     "el": "Αύριο **θα μιλήσουμε**.",
+     "de": "Morgen **werden** wir **sprechen**."
+    }
+   }
+  },
   "source": "sie",
   "added": "2026-12-04",
   "emoji": "🗣️"
@@ -1254,6 +1550,80 @@ window.WORDS = [
     "de": "Warum **fragst** du?"
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "ρωτα-",
+    "einmal": "ρωτησ-"
+   },
+   "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: **ρώ**τησα.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "ρωτάω",
+      "ρωτάς",
+      "ρωτάει",
+      "ρωτάμε",
+      "ρωτάτε",
+      "ρωτάνε"
+     ],
+     "ich": "ich frage",
+     "el": "**Ρωτάω** τον δάσκαλο.",
+     "de": "Ich **frage** den Lehrer."
+    },
+    "imperfekt": {
+     "forms": [
+      "ρωτούσα",
+      "ρωτούσες",
+      "ρωτούσε",
+      "ρωτούσαμε",
+      "ρωτούσατε",
+      "ρωτούσαν"
+     ],
+     "ich": "ich fragte (gerade / oft)",
+     "el": "Το παιδί **ρωτούσε** συνέχεια «γιατί;».",
+     "de": "Das Kind **fragte** ständig „warum?“."
+    },
+    "aorist": {
+     "forms": [
+      "ρώτησα",
+      "ρώτησες",
+      "ρώτησε",
+      "ρωτήσαμε",
+      "ρωτήσατε",
+      "ρώτησαν"
+     ],
+     "ich": "ich fragte (einmal)",
+     "el": "**Ρώτησα** για τον δρόμο.",
+     "de": "Ich **habe** nach dem Weg **gefragt**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα ρωτάω",
+      "θα ρωτάς",
+      "θα ρωτάει",
+      "θα ρωτάμε",
+      "θα ρωτάτε",
+      "θα ρωτάνε"
+     ],
+     "ich": "ich werde (oft) fragen",
+     "el": "**Θα ρωτάω**, αν δεν καταλαβαίνω.",
+     "de": "Ich **werde fragen**, wenn ich etwas nicht verstehe."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα ρωτήσω",
+      "θα ρωτήσεις",
+      "θα ρωτήσει",
+      "θα ρωτήσουμε",
+      "θα ρωτήσετε",
+      "θα ρωτήσουν"
+     ],
+     "ich": "ich werde fragen",
+     "el": "**Θα ρωτήσω** τη Μαρία.",
+     "de": "Ich **werde** Maria **fragen**."
+    }
+   }
+  },
   "source": "verwandt",
   "added": "2026-12-04",
   "emoji": "❓"
@@ -1344,6 +1714,80 @@ window.WORDS = [
     "de": "Sie **diskutieren** viel."
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "συζητα-",
+    "einmal": "συζητησ-"
+   },
+   "tip": "Wie μιλάω: **-ά-** wird **-ησ-**. Im Aorist springt der Akzent nach vorne: συ**ζή**τησα.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "συζητάω",
+      "συζητάς",
+      "συζητάει",
+      "συζητάμε",
+      "συζητάτε",
+      "συζητάνε"
+     ],
+     "ich": "ich diskutiere",
+     "el": "**Συζητάμε** για τη δουλειά.",
+     "de": "Wir **diskutieren** über die Arbeit."
+    },
+    "imperfekt": {
+     "forms": [
+      "συζητούσα",
+      "συζητούσες",
+      "συζητούσε",
+      "συζητούσαμε",
+      "συζητούσατε",
+      "συζητούσαν"
+     ],
+     "ich": "ich diskutierte (gerade / oft)",
+     "el": "**Συζητούσαμε** ώρες στο καφέ.",
+     "de": "Wir **diskutierten** stundenlang im Café."
+    },
+    "aorist": {
+     "forms": [
+      "συζήτησα",
+      "συζήτησες",
+      "συζήτησε",
+      "συζητήσαμε",
+      "συζητήσατε",
+      "συζήτησαν"
+     ],
+     "ich": "ich diskutierte (einmal)",
+     "el": "Χθες **συζητήσαμε** το πρόβλημα.",
+     "de": "Gestern **haben** wir das Problem **besprochen**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα συζητάω",
+      "θα συζητάς",
+      "θα συζητάει",
+      "θα συζητάμε",
+      "θα συζητάτε",
+      "θα συζητάνε"
+     ],
+     "ich": "ich werde (oft) diskutieren",
+     "el": "**Θα συζητάμε** κάθε Δευτέρα.",
+     "de": "Wir **werden** jeden Montag **diskutieren**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα συζητήσω",
+      "θα συζητήσεις",
+      "θα συζητήσει",
+      "θα συζητήσουμε",
+      "θα συζητήσετε",
+      "θα συζητήσουν"
+     ],
+     "ich": "ich werde diskutieren",
+     "el": "**Θα το συζητήσουμε** αύριο.",
+     "de": "Wir **werden** es morgen **besprechen**."
+    }
+   }
+  },
   "source": "verwandt",
   "added": "2026-12-04",
   "emoji": "🗨️"

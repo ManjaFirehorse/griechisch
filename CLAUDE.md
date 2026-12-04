@@ -13,6 +13,7 @@ Live at https://manjafirehorse.github.io/griechisch/ (repo ManjaFirehorse/griech
 - `pictures/<id>.(jpg|png|webp|gif|svg)`: one picture per word; without one the board shows its `emoji`.
 - `words.js`: **generated**, never edit. `python tools/greek.py build` after changing words or pictures.
 - `tools/greek.py`: inbox, exists, apply, build, check, stats (see its docstring). It uses git's stored GitHub sign-in to close issues.
+- Verbs: a `Verb` board also has `verb` (two stems, five tenses: Präsens, Imperfekt, Aorist, Futur dauernd, Futur einmalig; 6 forms each, German ich-form, one sentence each). The board shows stems, the full table and a sentence per tense; the changing part of each form is coloured in `app.js` (amber / violet / teal, never blue/red/green). Flashcards add German→Greek form cards (`<id>~<tense>`) once she has practised the verb itself.
 - Her progress (flashcard boxes, due dates) lives in her browser's localStorage only.
 - Pronunciation ("So spricht man es") is made in `app.js` from the Greek (`translit`), German-friendly, nothing to store. The "Anhören" buttons use the device's Greek voice and stay hidden if it has none.
 - `style.css` and the scripts load with `?v=<time>`, so changes show at once.
