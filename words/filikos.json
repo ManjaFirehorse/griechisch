@@ -1,0 +1,37 @@
+{
+  "id": "filikos",
+  "greek": "φιλικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "freundlich, freundschaftlich (φιλικός, φιλική, φιλικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "evgenikos"
+    },
+    {
+      "id": "kalos"
+    },
+    {
+      "id": "filos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Οι άνθρωποι εδώ είναι πολύ **φιλικοί**.",
+      "de": "Die Menschen hier sind sehr **freundlich**."
+    },
+    {
+      "el": "Ο σερβιτόρος είναι **φιλικός**.",
+      "de": "Der Kellner ist **freundlich**."
+    },
+    {
+      "el": "Είναι ένα **φιλικό** μέρος.",
+      "de": "Das ist ein **freundlicher** Ort."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "😊"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "filia",
+  "greek": "φιλία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Freundschaft",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "filos"
+    },
+    {
+      "id": "agapi"
+    },
+    {
+      "id": "echthros",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **φιλία** μας είναι σημαντική.",
+      "de": "Unsere **Freundschaft** ist wichtig."
+    },
+    {
+      "el": "Είναι μια μεγάλη **φιλία**.",
+      "de": "Das ist eine große **Freundschaft**."
+    },
+    {
+      "el": "Στη **φιλία** μας!",
+      "de": "Auf unsere **Freundschaft**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "💛"
+}

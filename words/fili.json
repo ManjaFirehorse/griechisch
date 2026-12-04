@@ -1,0 +1,37 @@
+{
+  "id": "fili",
+  "greek": "φίλη",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Freundin",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "filos"
+    },
+    {
+      "id": "filia"
+    },
+    {
+      "id": "kolliti"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η Μαρία είναι **φίλη** μου.",
+      "de": "Maria ist meine **Freundin**."
+    },
+    {
+      "el": "Περιμένω μια **φίλη**.",
+      "de": "Ich warte auf eine **Freundin**."
+    },
+    {
+      "el": "Η **φίλη** μου μένει στην Κρήτη.",
+      "de": "Meine **Freundin** wohnt auf Kreta."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-04",
+  "emoji": "👭"
+}

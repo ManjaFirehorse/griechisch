@@ -1,0 +1,41 @@
+{
+  "id": "filos",
+  "greek": "φίλος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Freund (Freundin: η φίλη)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fili"
+    },
+    {
+      "id": "filia"
+    },
+    {
+      "id": "filikos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτός είναι ο **φίλος** μου.",
+      "de": "Das ist mein **Freund**."
+    },
+    {
+      "el": "Έχω πολλούς **φίλους** στην Αθήνα.",
+      "de": "Ich habe viele **Freunde** in Athen."
+    },
+    {
+      "el": "Πάμε για καφέ με **φίλους**.",
+      "de": "Wir gehen mit **Freunden** Kaffee trinken."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "φίλος steckt in **Philo**sophie (Freund der Weisheit), **Phil**harmonie und in Wörtern wie **frankophil**."
+  },
+  "source": "sie",
+  "added": "2026-12-04",
+  "emoji": "🤝"
+}
