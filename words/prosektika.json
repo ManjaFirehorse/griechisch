@@ -1,0 +1,42 @@
+{
+  "id": "prosektika",
+  "greek": "προσεκτικά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "vorsichtig, aufmerksam",
+  "parts": [
+    {
+      "id": "prosecho"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "prosecho"
+    },
+    {
+      "id": "arga"
+    },
+    {
+      "id": "aprosekta",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Οδήγα **προσεκτικά**!",
+      "de": "Fahr **vorsichtig**!"
+    },
+    {
+      "el": "Διαβάστε **προσεκτικά** το κείμενο.",
+      "de": "Lesen Sie den Text **aufmerksam**."
+    },
+    {
+      "el": "Ανοίγει **προσεκτικά** το δέμα.",
+      "de": "Sie öffnet das Paket **vorsichtig**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔍"
+}

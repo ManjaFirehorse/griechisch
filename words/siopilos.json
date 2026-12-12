@@ -1,0 +1,42 @@
+{
+  "id": "siopilos",
+  "greek": "σιωπηλός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schweigsam, still (σιωπηλός, σιωπηλή, σιωπηλό)",
+  "parts": [
+    {
+      "id": "siopi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "isychos"
+    },
+    {
+      "id": "siopi"
+    },
+    {
+      "id": "omilitikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Γιατί είσαι τόσο **σιωπηλή**;",
+      "de": "Warum bist du so **still**?"
+    },
+    {
+      "el": "Ο παππούς ήταν **σιωπηλός** άνθρωπος.",
+      "de": "Opa war ein **schweigsamer** Mensch."
+    },
+    {
+      "el": "Το βράδυ ο δρόμος είναι **σιωπηλός**.",
+      "de": "Abends ist die Straße **still**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤐"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "simeioma",
+  "greek": "σημείωμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Zettel, die Notiz",
+  "gender_note": "Achtung: im Deutschen „der Zettel“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "minyma"
+    },
+    {
+      "id": "gramma"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου άφησα ένα **σημείωμα**.",
+      "de": "Ich habe dir einen **Zettel** hinterlassen."
+    },
+    {
+      "el": "Τι γράφει το **σημείωμα**;",
+      "de": "Was steht auf dem **Zettel**?"
+    },
+    {
+      "el": "Βρήκα το **σημείωμά** σου στην πόρτα.",
+      "de": "Ich habe deine **Notiz** an der Tür gefunden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗒️"
+}

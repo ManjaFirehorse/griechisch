@@ -1,0 +1,111 @@
+{
+  "id": "organono",
+  "greek": "οργανώνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "organisieren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "etoimazo"
+    },
+    {
+      "id": "programma"
+    },
+    {
+      "id": "ekdilosi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Οργανώνω** ένα πάρτι.",
+      "de": "Ich **organisiere** eine Party."
+    },
+    {
+      "el": "Ποιος **οργανώνει** την εκδήλωση;",
+      "de": "Wer **organisiert** die Veranstaltung?"
+    },
+    {
+      "el": "Πρέπει να **οργανώσουμε** το ταξίδι.",
+      "de": "Wir müssen die Reise **organisieren**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "οργανων-",
+      "einmal": "οργανωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**. Im Aorist springt der Akzent nach vorne: οργ**ά**νωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "οργανώνω",
+          "οργανώνεις",
+          "οργανώνει",
+          "οργανώνουμε",
+          "οργανώνετε",
+          "οργανώνουν"
+        ],
+        "ich": "ich organisiere",
+        "el": "**Οργανώνω** ένα πάρτι.",
+        "de": "Ich **organisiere** eine Party."
+      },
+      "imperfekt": {
+        "forms": [
+          "οργάνωνα",
+          "οργάνωνες",
+          "οργάνωνε",
+          "οργανώναμε",
+          "οργανώνατε",
+          "οργάνωναν"
+        ],
+        "ich": "ich organisierte (gerade / oft)",
+        "el": "Κάθε χρόνο **οργάνωνα** μια γιορτή.",
+        "de": "Jedes Jahr **organisierte** ich ein Fest."
+      },
+      "aorist": {
+        "forms": [
+          "οργάνωσα",
+          "οργάνωσες",
+          "οργάνωσε",
+          "οργανώσαμε",
+          "οργανώσατε",
+          "οργάνωσαν"
+        ],
+        "ich": "ich organisierte (einmal)",
+        "el": "**Οργάνωσα** μια εκδρομή.",
+        "de": "Ich **habe** einen Ausflug **organisiert**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα οργανώνω",
+          "θα οργανώνεις",
+          "θα οργανώνει",
+          "θα οργανώνουμε",
+          "θα οργανώνετε",
+          "θα οργανώνουν"
+        ],
+        "ich": "ich werde (oft) organisieren",
+        "el": "**Θα οργανώνω** μια συναυλία τον μήνα.",
+        "de": "Ich **werde** ein Konzert pro Monat **organisieren**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα οργανώσω",
+          "θα οργανώσεις",
+          "θα οργανώσει",
+          "θα οργανώσουμε",
+          "θα οργανώσετε",
+          "θα οργανώσουν"
+        ],
+        "ich": "ich werde organisieren",
+        "el": "**Θα οργανώσω** τα γενέθλιά της.",
+        "de": "Ich **werde** ihren Geburtstag **organisieren**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📋"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "paliopaido",
+  "greek": "παλιόπαιδο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Lausbub, der Bengel",
+  "gender_note": "Achtung: im Deutschen „der Lausbub“.",
+  "parts": [
+    {
+      "id": "paidi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "paidi"
+    },
+    {
+      "id": "ataktos"
+    },
+    {
+      "id": "kakos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έλα εδώ, **παλιόπαιδο**!",
+      "de": "Komm her, du **Lausbub**!"
+    },
+    {
+      "el": "Αυτό το **παλιόπαιδο** έσπασε το παράθυρο.",
+      "de": "Dieser **Bengel** hat das Fenster zerbrochen."
+    },
+    {
+      "el": "Τα **παλιόπαιδα** κάνουν πάλι φασαρία.",
+      "de": "Die **Lausbuben** machen wieder Krach."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😈"
+}

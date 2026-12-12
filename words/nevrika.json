@@ -1,0 +1,47 @@
+{
+  "id": "nevrika",
+  "greek": "νευρικά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "nervös",
+  "parts": [
+    {
+      "id": "nevro"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "nevrikos",
+      "note": "Adjektiv dazu"
+    },
+    {
+      "id": "agchos"
+    },
+    {
+      "id": "irema",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Γελάει **νευρικά**.",
+      "de": "Sie lacht **nervös**."
+    },
+    {
+      "el": "Περπατάει **νευρικά** στο δωμάτιο.",
+      "de": "Er läuft **nervös** im Zimmer herum."
+    },
+    {
+      "el": "Κοίταξε **νευρικά** το ρολόι.",
+      "de": "Er schaute **nervös** auf die Uhr."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "νεύρο = **Nerv**, wie in **Neuro**logie."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😬"
+}

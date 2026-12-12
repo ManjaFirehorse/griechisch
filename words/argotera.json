@@ -1,0 +1,42 @@
+{
+  "id": "argotera",
+  "greek": "αργότερα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "später",
+  "parts": [
+    {
+      "id": "arga"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "meta"
+    },
+    {
+      "id": "ystera"
+    },
+    {
+      "id": "noritera",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα λέμε **αργότερα**!",
+      "de": "Bis **später**!"
+    },
+    {
+      "el": "Θα έρθω **αργότερα**.",
+      "de": "Ich komme **später**."
+    },
+    {
+      "el": "Μία ώρα **αργότερα** γύρισε.",
+      "de": "Eine Stunde **später** kam sie zurück."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🕗"
+}

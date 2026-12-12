@@ -1,0 +1,41 @@
+{
+  "id": "simainei",
+  "greek": "σημαίνει",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "das bedeutet, es heißt",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ennoo"
+    },
+    {
+      "id": "simantikos"
+    },
+    {
+      "id": "diladi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **σημαίνει** αυτή η λέξη;",
+      "de": "Was **bedeutet** dieses Wort?"
+    },
+    {
+      "el": "Τι **σημαίνει** αυτό;",
+      "de": "Was soll das **heißen**?"
+    },
+    {
+      "el": "«Ναι» **σημαίνει** «ja».",
+      "de": "„Ναι“ **bedeutet** „ja“."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "σήμα (Zeichen) steckt in **Semant**ik. Grundform: σημαίνω."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔤"
+}

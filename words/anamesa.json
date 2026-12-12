@@ -1,0 +1,37 @@
+{
+  "id": "anamesa",
+  "greek": "ανάμεσα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "zwischen, dazwischen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "metaxy"
+    },
+    {
+      "id": "dipla"
+    },
+    {
+      "id": "mesi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάθομαι **ανάμεσα** σε δύο φίλες.",
+      "de": "Ich sitze **zwischen** zwei Freundinnen."
+    },
+    {
+      "el": "Το μαγαζί είναι **ανάμεσα** στην τράπεζα και το σχολείο.",
+      "de": "Der Laden ist **zwischen** der Bank und der Schule."
+    },
+    {
+      "el": "Αυτό μένει **ανάμεσά** μας.",
+      "de": "Das bleibt **unter** uns."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "↔️"
+}

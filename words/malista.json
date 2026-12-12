@@ -1,0 +1,38 @@
+{
+  "id": "malista",
+  "greek": "μάλιστα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "jawohl, sehr wohl; sogar",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "nai"
+    },
+    {
+      "id": "vevaia"
+    },
+    {
+      "id": "ochi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μάλιστα**, κύριε.",
+      "de": "**Jawohl**, mein Herr."
+    },
+    {
+      "el": "Είναι καλός, **μάλιστα** πολύ καλός.",
+      "de": "Er ist gut, **sogar** sehr gut."
+    },
+    {
+      "el": "**Μάλιστα**, κατάλαβα.",
+      "de": "**Aha**, ich verstehe."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🫡"
+}

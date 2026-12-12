@@ -1,0 +1,42 @@
+{
+  "id": "periptosi",
+  "greek": "περίπτωση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Fall",
+  "gender_note": "Achtung: im Deutschen „der Fall“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "evkairia"
+    },
+    {
+      "id": "thema"
+    },
+    {
+      "id": "katastasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε καμία **περίπτωση**!",
+      "de": "Auf keinen **Fall**!"
+    },
+    {
+      "el": "Σε αυτή την **περίπτωση** μένω σπίτι.",
+      "de": "In diesem **Fall** bleibe ich zu Hause."
+    },
+    {
+      "el": "Πάρε ομπρέλα, για κάθε **περίπτωση**.",
+      "de": "Nimm einen Schirm mit, für alle **Fälle**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Genau wie im Deutschen: **Fall** kommt von fallen, περί**πτωση** von πτώση (der Fall, Sturz)."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📂"
+}

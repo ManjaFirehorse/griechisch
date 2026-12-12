@@ -1,0 +1,116 @@
+{
+  "id": "synechizo",
+  "greek": "συνεχίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "weitermachen, fortsetzen",
+  "parts": [
+    {
+      "id": "synecheia"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "prochorao"
+    },
+    {
+      "id": "synecheia"
+    },
+    {
+      "id": "stamatao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συνεχίζω** το μάθημα αύριο.",
+      "de": "Ich **mache** morgen mit dem Unterricht **weiter**."
+    },
+    {
+      "el": "**Συνεχίστε** ευθεία, παρακαλώ.",
+      "de": "Gehen Sie bitte geradeaus **weiter**."
+    },
+    {
+      "el": "Η βροχή **συνεχίζει**.",
+      "de": "Der Regen **geht weiter**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "συνεχιζ-",
+      "einmal": "συνεχισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: συνεχίζω → συν**έ**χισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "συνεχίζω",
+          "συνεχίζεις",
+          "συνεχίζει",
+          "συνεχίζουμε",
+          "συνεχίζετε",
+          "συνεχίζουν"
+        ],
+        "ich": "ich mache weiter",
+        "el": "**Συνεχίζω** το μάθημα αύριο.",
+        "de": "Ich **mache** morgen mit dem Unterricht **weiter**."
+      },
+      "imperfekt": {
+        "forms": [
+          "συνέχιζα",
+          "συνέχιζες",
+          "συνέχιζε",
+          "συνεχίζαμε",
+          "συνεχίζατε",
+          "συνέχιζαν"
+        ],
+        "ich": "ich machte weiter (gerade / oft)",
+        "el": "Εκείνη μιλούσε κι εγώ **συνέχιζα** τη δουλειά.",
+        "de": "Sie redete und ich **machte** mit der Arbeit **weiter**."
+      },
+      "aorist": {
+        "forms": [
+          "συνέχισα",
+          "συνέχισες",
+          "συνέχισε",
+          "συνεχίσαμε",
+          "συνεχίσατε",
+          "συνέχισαν"
+        ],
+        "ich": "ich machte weiter (einmal)",
+        "el": "**Συνέχισα** μετά το διάλειμμα.",
+        "de": "Ich **habe** nach der Pause **weitergemacht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα συνεχίζω",
+          "θα συνεχίζεις",
+          "θα συνεχίζει",
+          "θα συνεχίζουμε",
+          "θα συνεχίζετε",
+          "θα συνεχίζουν"
+        ],
+        "ich": "ich werde (oft) weitermachen",
+        "el": "**Θα συνεχίζω** να μαθαίνω ελληνικά.",
+        "de": "Ich **werde weiter** Griechisch lernen."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα συνεχίσω",
+          "θα συνεχίσεις",
+          "θα συνεχίσει",
+          "θα συνεχίσουμε",
+          "θα συνεχίσετε",
+          "θα συνεχίσουν"
+        ],
+        "ich": "ich werde weitermachen",
+        "el": "**Θα συνεχίσω** αύριο.",
+        "de": "Ich **werde** morgen **weitermachen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏩"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "servitoros",
+  "greek": "σερβιτόρος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Kellner",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "estiatorio"
+    },
+    {
+      "id": "ypallilos"
+    },
+    {
+      "id": "pelatis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **σερβιτόρος** φέρνει το κρασί.",
+      "de": "Der **Kellner** bringt den Wein."
+    },
+    {
+      "el": "Φωνάζω τον **σερβιτόρο**.",
+      "de": "Ich rufe den **Kellner**."
+    },
+    {
+      "el": "Δουλεύει το καλοκαίρι ως **σερβιτόρος**.",
+      "de": "Im Sommer arbeitet er als **Kellner**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "klingt wie",
+    "text": "σερβίρω heißt „**servier**en“."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤵"
+}

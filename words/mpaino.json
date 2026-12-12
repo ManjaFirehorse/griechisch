@@ -1,0 +1,112 @@
+{
+  "id": "mpaino",
+  "greek": "μπαίνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "hineingehen, hereinkommen, einsteigen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "eisodos"
+    },
+    {
+      "id": "erchomai"
+    },
+    {
+      "id": "vgaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μπαίνω** στο σπίτι.",
+      "de": "Ich **gehe** ins Haus **hinein**."
+    },
+    {
+      "el": "**Μπες** μέσα!",
+      "de": "**Komm** herein!"
+    },
+    {
+      "el": "Το νερό **μπαίνει** από το παράθυρο.",
+      "de": "Das Wasser **kommt** durchs Fenster **herein**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μπαιν-",
+      "einmal": "μπηκ- / μπ-"
+    },
+    "tip": "Unregelmäßig! μπαίνω → **μπήκα**, θα **μπω** (genau wie βγαίνω → βγήκα).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μπαίνω",
+          "μπαίνεις",
+          "μπαίνει",
+          "μπαίνουμε",
+          "μπαίνετε",
+          "μπαίνουν"
+        ],
+        "ich": "ich gehe hinein",
+        "el": "**Μπαίνω** στο σπίτι.",
+        "de": "Ich **gehe** ins Haus **hinein**."
+      },
+      "imperfekt": {
+        "forms": [
+          "έμπαινα",
+          "έμπαινες",
+          "έμπαινε",
+          "μπαίναμε",
+          "μπαίνατε",
+          "έμπαιναν"
+        ],
+        "ich": "ich ging hinein (gerade / oft)",
+        "el": "**Έμπαινα** στο μαγαζί όταν χτύπησε το κινητό.",
+        "de": "Ich **ging** gerade in den Laden, als das Handy klingelte."
+      },
+      "aorist": {
+        "forms": [
+          "μπήκα",
+          "μπήκες",
+          "μπήκε",
+          "μπήκαμε",
+          "μπήκατε",
+          "μπήκαν"
+        ],
+        "ich": "ich ging hinein (einmal)",
+        "el": "**Μπήκα** στο λεωφορείο.",
+        "de": "Ich **bin** in den Bus **eingestiegen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μπαίνω",
+          "θα μπαίνεις",
+          "θα μπαίνει",
+          "θα μπαίνουμε",
+          "θα μπαίνετε",
+          "θα μπαίνουν"
+        ],
+        "ich": "ich werde (oft) hineingehen",
+        "el": "**Θα μπαίνω** από την πίσω πόρτα.",
+        "de": "Ich **werde** immer durch die Hintertür **hineingehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μπω",
+          "θα μπεις",
+          "θα μπει",
+          "θα μπούμε",
+          "θα μπείτε",
+          "θα μπουν"
+        ],
+        "ich": "ich werde hineingehen",
+        "el": "**Θα μπω** σε λίγο.",
+        "de": "Ich **werde** gleich **hineingehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚪"
+}

@@ -2,6 +2,114 @@
   "id": "protimo",
   "greek": "προτιμώ",
   "article": "",
-  "german": "lieber wollen, bevorzugen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "lieber mögen, bevorzugen (auch: προτιμάω)",
+  "parts": [
+    {
+      "id": "timi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "thelo"
+    },
+    {
+      "id": "dialego"
+    },
+    {
+      "id": "mou-aresei"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Προτιμώ** το τσάι.",
+      "de": "Ich **mag lieber** Tee."
+    },
+    {
+      "el": "Τι **προτιμάς**, θάλασσα ή βουνό;",
+      "de": "Was **magst** du **lieber**, Meer oder Berge?"
+    },
+    {
+      "el": "**Προτιμάμε** να μείνουμε σπίτι.",
+      "de": "Wir **bleiben lieber** zu Hause."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "προτιμα-",
+      "einmal": "προτιμησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): προτιμάω → προτ**ί**μησα. „Ich“ kann προτιμώ oder προτιμάω heißen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "προτιμώ",
+          "προτιμάς",
+          "προτιμάει",
+          "προτιμάμε",
+          "προτιμάτε",
+          "προτιμάνε"
+        ],
+        "ich": "ich bevorzuge",
+        "el": "**Προτιμώ** το τσάι.",
+        "de": "Ich **mag lieber** Tee."
+      },
+      "imperfekt": {
+        "forms": [
+          "προτιμούσα",
+          "προτιμούσες",
+          "προτιμούσε",
+          "προτιμούσαμε",
+          "προτιμούσατε",
+          "προτιμούσαν"
+        ],
+        "ich": "ich bevorzugte (gerade / oft)",
+        "el": "Μικρή **προτιμούσα** το γάλα.",
+        "de": "Als Kind **mochte** ich **lieber** Milch."
+      },
+      "aorist": {
+        "forms": [
+          "προτίμησα",
+          "προτίμησες",
+          "προτίμησε",
+          "προτιμήσαμε",
+          "προτιμήσατε",
+          "προτίμησαν"
+        ],
+        "ich": "ich bevorzugte (einmal)",
+        "el": "**Προτίμησα** το τρένο.",
+        "de": "Ich **habe** den Zug **vorgezogen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα προτιμώ",
+          "θα προτιμάς",
+          "θα προτιμάει",
+          "θα προτιμάμε",
+          "θα προτιμάτε",
+          "θα προτιμάνε"
+        ],
+        "ich": "ich werde (oft) bevorzugen",
+        "el": "Πάντα **θα προτιμώ** το καλοκαίρι.",
+        "de": "Ich **werde** immer den Sommer **bevorzugen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα προτιμήσω",
+          "θα προτιμήσεις",
+          "θα προτιμήσει",
+          "θα προτιμήσουμε",
+          "θα προτιμήσετε",
+          "θα προτιμήσουν"
+        ],
+        "ich": "ich werde bevorzugen",
+        "el": "**Θα προτιμήσω** το ψάρι.",
+        "de": "Ich **werde lieber** den Fisch **nehmen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "☕"
 }

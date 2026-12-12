@@ -1,0 +1,42 @@
+{
+  "id": "synallagma",
+  "greek": "συνάλλαγμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Devisen, die Fremdwährung",
+  "gender_note": "Achtung: im Deutschen „die Devisen“.",
+  "parts": [
+    {
+      "id": "allazo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "chrimata"
+    },
+    {
+      "id": "trapeza"
+    },
+    {
+      "id": "allazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πού αλλάζω **συνάλλαγμα**;",
+      "de": "Wo kann ich **Devisen** wechseln?"
+    },
+    {
+      "el": "Η τράπεζα έχει **συνάλλαγμα**.",
+      "de": "Die Bank hat **Devisen**."
+    },
+    {
+      "el": "Δεν χρειάζεσαι **συνάλλαγμα**, έχουμε ευρώ.",
+      "de": "Du brauchst keine **Fremdwährung**, wir haben Euro."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💱"
+}

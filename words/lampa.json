@@ -1,0 +1,41 @@
+{
+  "id": "lampa",
+  "greek": "λάμπα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Lampe",
+  "parts": [
+    {
+      "id": "lampo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "fos"
+    },
+    {
+      "id": "lampo"
+    },
+    {
+      "id": "keri"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **λάμπα** είναι πάνω στο γραφείο.",
+      "de": "Die **Lampe** steht auf dem Schreibtisch."
+    },
+    {
+      "el": "Άναψε τη **λάμπα**, παρακαλώ.",
+      "de": "Mach bitte die **Lampe** an."
+    },
+    {
+      "el": "Η **λάμπα** δεν ανάβει.",
+      "de": "Die **Lampe** geht nicht an."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💡"
+}

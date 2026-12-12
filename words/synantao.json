@@ -1,0 +1,111 @@
+{
+  "id": "synantao",
+  "greek": "συναντάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "treffen, begegnen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vlepo"
+    },
+    {
+      "id": "rantevou"
+    },
+    {
+      "id": "vrisko"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συναντάω** τους φίλους μου στην πλατεία.",
+      "de": "Ich **treffe** meine Freunde auf dem Platz."
+    },
+    {
+      "el": "Πού **συναντάς** τη Μαρία;",
+      "de": "Wo **triffst** du Maria?"
+    },
+    {
+      "el": "Χάρηκα που σε **συνάντησα**.",
+      "de": "Schön, dass ich dich **getroffen** habe."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "συναντα-",
+      "einmal": "συναντησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): συναντάω → συν**ά**ντησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "συναντάω",
+          "συναντάς",
+          "συναντάει",
+          "συναντάμε",
+          "συναντάτε",
+          "συναντάνε"
+        ],
+        "ich": "ich treffe",
+        "el": "**Συναντάω** τους φίλους μου στην πλατεία.",
+        "de": "Ich **treffe** meine Freunde auf dem Platz."
+      },
+      "imperfekt": {
+        "forms": [
+          "συναντούσα",
+          "συναντούσες",
+          "συναντούσε",
+          "συναντούσαμε",
+          "συναντούσατε",
+          "συναντούσαν"
+        ],
+        "ich": "ich traf (gerade / oft)",
+        "el": "Τον **συναντούσα** συχνά στο λεωφορείο.",
+        "de": "Ich **traf** ihn oft im Bus."
+      },
+      "aorist": {
+        "forms": [
+          "συνάντησα",
+          "συνάντησες",
+          "συνάντησε",
+          "συναντήσαμε",
+          "συναντήσατε",
+          "συνάντησαν"
+        ],
+        "ich": "ich traf (einmal)",
+        "el": "Χθες **συνάντησα** έναν παλιό φίλο.",
+        "de": "Gestern **habe** ich einen alten Freund **getroffen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα συναντάω",
+          "θα συναντάς",
+          "θα συναντάει",
+          "θα συναντάμε",
+          "θα συναντάτε",
+          "θα συναντάνε"
+        ],
+        "ich": "ich werde (oft) treffen",
+        "el": "**Θα** σε **συναντάω** κάθε Σάββατο.",
+        "de": "Ich **werde** dich jeden Samstag **treffen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα συναντήσω",
+          "θα συναντήσεις",
+          "θα συναντήσει",
+          "θα συναντήσουμε",
+          "θα συναντήσετε",
+          "θα συναντήσουν"
+        ],
+        "ich": "ich werde treffen",
+        "el": "**Θα συναντήσω** τη φίλη μου στις πέντε.",
+        "de": "Ich **werde** um fünf meine Freundin **treffen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤝"
+}

@@ -2,6 +2,119 @@
   "id": "fonazo",
   "greek": "φωνάζω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "rufen, schreien",
-  "full": false
+  "parts": [
+    {
+      "id": "foni"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kalo"
+    },
+    {
+      "id": "malono"
+    },
+    {
+      "id": "psithyrizo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε **φωνάζω** εδώ και ώρα!",
+      "de": "Ich **rufe** dich schon seit einer Weile!"
+    },
+    {
+      "el": "Μη **φωνάζεις**!",
+      "de": "**Schrei** nicht!"
+    },
+    {
+      "el": "Η μαμά **φωνάζει** τα παιδιά.",
+      "de": "Mama **ruft** die Kinder."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "φωνή (Stimme) steckt in Tele**fon** und Mikro**fon**."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "φωναζ-",
+      "einmal": "φωναξ-"
+    },
+    "tip": "Achtung: **-ζ-** wird hier **-ξ-**: φωνάζω → φ**ώ**ναξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φωνάζω",
+          "φωνάζεις",
+          "φωνάζει",
+          "φωνάζουμε",
+          "φωνάζετε",
+          "φωνάζουν"
+        ],
+        "ich": "ich rufe",
+        "el": "Σε **φωνάζω** εδώ και ώρα!",
+        "de": "Ich **rufe** dich schon seit einer Weile!"
+      },
+      "imperfekt": {
+        "forms": [
+          "φώναζα",
+          "φώναζες",
+          "φώναζε",
+          "φωνάζαμε",
+          "φωνάζατε",
+          "φώναζαν"
+        ],
+        "ich": "ich rief (gerade / oft)",
+        "el": "**Φώναζα**, αλλά δεν άκουγες.",
+        "de": "Ich **rief**, aber du hörtest nicht."
+      },
+      "aorist": {
+        "forms": [
+          "φώναξα",
+          "φώναξες",
+          "φώναξε",
+          "φωνάξαμε",
+          "φωνάξατε",
+          "φώναξαν"
+        ],
+        "ich": "ich rief (einmal)",
+        "el": "**Φώναξα** τον σερβιτόρο.",
+        "de": "Ich **habe** den Kellner **gerufen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φωνάζω",
+          "θα φωνάζεις",
+          "θα φωνάζει",
+          "θα φωνάζουμε",
+          "θα φωνάζετε",
+          "θα φωνάζουν"
+        ],
+        "ich": "ich werde (oft) rufen",
+        "el": "Δεν **θα φωνάζω** πια.",
+        "de": "Ich **werde** nicht mehr **schreien**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φωνάξω",
+          "θα φωνάξεις",
+          "θα φωνάξει",
+          "θα φωνάξουμε",
+          "θα φωνάξετε",
+          "θα φωνάξουν"
+        ],
+        "ich": "ich werde rufen",
+        "el": "**Θα φωνάξω** έναν γιατρό.",
+        "de": "Ich **werde** einen Arzt **rufen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📣"
 }

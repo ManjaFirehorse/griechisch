@@ -1,0 +1,42 @@
+{
+  "id": "kinisi",
+  "greek": "κίνηση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Verkehr; die Bewegung",
+  "gender_note": "Achtung: im Deutschen „der Verkehr“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "avtokinito"
+    },
+    {
+      "id": "dromos"
+    },
+    {
+      "id": "kykloforo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει πολλή **κίνηση** σήμερα.",
+      "de": "Heute ist viel **Verkehr**."
+    },
+    {
+      "el": "Άργησα λόγω **κίνησης**.",
+      "de": "Ich bin wegen des **Verkehrs** zu spät."
+    },
+    {
+      "el": "Κάνε μια μικρή **κίνηση**.",
+      "de": "Mach eine kleine **Bewegung**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "κίνηση (Bewegung) steckt in **Kino**: bewegte Bilder."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚦"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "diaskedazo",
+  "greek": "διασκεδάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "Spaß haben, sich amüsieren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gelao"
+    },
+    {
+      "id": "diaskedasi"
+    },
+    {
+      "id": "variemai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Διασκεδάζω** πολύ μαζί σας!",
+      "de": "Ich **habe** viel **Spaß** mit euch!"
+    },
+    {
+      "el": "**Διασκέδασες** στο πάρτι;",
+      "de": "Hast du dich auf der Party **amüsiert**?"
+    },
+    {
+      "el": "Τα παιδιά **διασκεδάζουν** στη θάλασσα.",
+      "de": "Die Kinder **haben Spaß** am Meer."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "διασκεδαζ-",
+      "einmal": "διασκεδασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: διασκεδάζω → διασκ**έ**δασα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "διασκεδάζω",
+          "διασκεδάζεις",
+          "διασκεδάζει",
+          "διασκεδάζουμε",
+          "διασκεδάζετε",
+          "διασκεδάζουν"
+        ],
+        "ich": "ich habe Spaß",
+        "el": "**Διασκεδάζω** πολύ μαζί σας!",
+        "de": "Ich **habe** viel **Spaß** mit euch!"
+      },
+      "imperfekt": {
+        "forms": [
+          "διασκέδαζα",
+          "διασκέδαζες",
+          "διασκέδαζε",
+          "διασκεδάζαμε",
+          "διασκεδάζατε",
+          "διασκέδαζαν"
+        ],
+        "ich": "ich hatte Spaß (gerade / oft)",
+        "el": "Ως φοιτήτρια **διασκέδαζα** κάθε βράδυ.",
+        "de": "Als Studentin **hatte** ich jeden Abend **Spaß**."
+      },
+      "aorist": {
+        "forms": [
+          "διασκέδασα",
+          "διασκέδασες",
+          "διασκέδασε",
+          "διασκεδάσαμε",
+          "διασκεδάσατε",
+          "διασκέδασαν"
+        ],
+        "ich": "ich hatte Spaß (einmal)",
+        "el": "Χθες **διασκέδασα** πολύ.",
+        "de": "Gestern **hatte** ich viel **Spaß**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα διασκεδάζω",
+          "θα διασκεδάζεις",
+          "θα διασκεδάζει",
+          "θα διασκεδάζουμε",
+          "θα διασκεδάζετε",
+          "θα διασκεδάζουν"
+        ],
+        "ich": "ich werde (oft) Spaß haben",
+        "el": "Στις διακοπές **θα διασκεδάζω** κάθε μέρα.",
+        "de": "Im Urlaub **werde** ich jeden Tag **Spaß haben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα διασκεδάσω",
+          "θα διασκεδάσεις",
+          "θα διασκεδάσει",
+          "θα διασκεδάσουμε",
+          "θα διασκεδάσετε",
+          "θα διασκεδάσουν"
+        ],
+        "ich": "ich werde Spaß haben",
+        "el": "Απόψε **θα διασκεδάσω**!",
+        "de": "Heute Abend **werde** ich **Spaß haben**!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥳"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "alitheia",
+  "greek": "αλήθεια",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Wahrheit",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pistevo"
+    },
+    {
+      "id": "sostos"
+    },
+    {
+      "id": "psema",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πες μου την **αλήθεια**!",
+      "de": "Sag mir die **Wahrheit**!"
+    },
+    {
+      "el": "**Αλήθεια**;",
+      "de": "**Wirklich**?"
+    },
+    {
+      "el": "Η **αλήθεια** είναι ότι δεν ξέρω.",
+      "de": "Die **Wahrheit** ist, dass ich es nicht weiß."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤞"
+}

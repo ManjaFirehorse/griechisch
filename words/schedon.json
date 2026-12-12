@@ -1,0 +1,38 @@
+{
+  "id": "schedon",
+  "greek": "σχεδόν",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "fast, beinahe",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "peripou"
+    },
+    {
+      "id": "ligo"
+    },
+    {
+      "id": "akrivos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **σχεδόν** οκτώ η ώρα.",
+      "de": "Es ist **fast** acht Uhr."
+    },
+    {
+      "el": "**Σχεδόν** τελείωσα.",
+      "de": "Ich bin **fast** fertig."
+    },
+    {
+      "el": "Πηγαίνω **σχεδόν** κάθε μέρα.",
+      "de": "Ich gehe **fast** jeden Tag."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤏"
+}

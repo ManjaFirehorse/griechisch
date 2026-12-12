@@ -1,0 +1,37 @@
+{
+  "id": "fakelos",
+  "greek": "φάκελος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Umschlag; der Ordner",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gramma"
+    },
+    {
+      "id": "dema"
+    },
+    {
+      "id": "grammatosimo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Βάζω το γράμμα στον **φάκελο**.",
+      "de": "Ich stecke den Brief in den **Umschlag**."
+    },
+    {
+      "el": "Ο **φάκελος** είναι πάνω στο τραπέζι.",
+      "de": "Der **Umschlag** liegt auf dem Tisch."
+    },
+    {
+      "el": "Θέλω έναν μεγάλο **φάκελο**, παρακαλώ.",
+      "de": "Ich möchte einen großen **Umschlag**, bitte."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✉️"
+}

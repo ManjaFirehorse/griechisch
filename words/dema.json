@@ -1,0 +1,37 @@
+{
+  "id": "dema",
+  "greek": "δέμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Paket",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kouti"
+    },
+    {
+      "id": "fakelos"
+    },
+    {
+      "id": "tachydromeio"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήρθε ένα **δέμα** για σένα.",
+      "de": "Es ist ein **Paket** für dich gekommen."
+    },
+    {
+      "el": "Στέλνω ένα **δέμα** στη Γερμανία.",
+      "de": "Ich schicke ein **Paket** nach Deutschland."
+    },
+    {
+      "el": "Το **δέμα** είναι πολύ βαρύ.",
+      "de": "Das **Paket** ist sehr schwer."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📦"
+}

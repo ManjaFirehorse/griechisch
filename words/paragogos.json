@@ -1,0 +1,38 @@
+{
+  "id": "paragogos",
+  "greek": "παραγωγός",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Produzent, der Hersteller",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "manatzer"
+    },
+    {
+      "id": "ftiachno"
+    },
+    {
+      "id": "agorastis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **παραγωγός** ακούει το τραγούδι.",
+      "de": "Der **Produzent** hört das Lied an."
+    },
+    {
+      "el": "Είναι **παραγωγός** στο ραδιόφωνο.",
+      "de": "Sie ist **Produzentin** beim Radio."
+    },
+    {
+      "el": "Αγοράζω λάδι από τον **παραγωγό**.",
+      "de": "Ich kaufe Öl direkt vom **Erzeuger**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎚️"
+}

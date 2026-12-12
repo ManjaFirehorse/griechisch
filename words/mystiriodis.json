@@ -1,0 +1,42 @@
+{
+  "id": "mystiriodis",
+  "greek": "μυστηριώδης",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "geheimnisvoll, mysteriös (ο/η μυστηριώδης, το μυστηριώδες)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "periergos"
+    },
+    {
+      "id": "mystiko"
+    },
+    {
+      "id": "xekatharos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο γείτονας είναι **μυστηριώδης**.",
+      "de": "Der Nachbar ist **geheimnisvoll**."
+    },
+    {
+      "el": "Είναι μια **μυστηριώδης** ιστορία.",
+      "de": "Es ist eine **mysteriöse** Geschichte."
+    },
+    {
+      "el": "Πήρα ένα **μυστηριώδες** γράμμα.",
+      "de": "Ich habe einen **geheimnisvollen** Brief bekommen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Dasselbe Wort wie **mysteriös** (μυστήριο = Mysterium)."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🕵️"
+}

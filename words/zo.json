@@ -1,0 +1,112 @@
+{
+  "id": "zo",
+  "greek": "ζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "leben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zoi"
+    },
+    {
+      "id": "meno"
+    },
+    {
+      "id": "pethaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ζω** στη Γερμανία.",
+      "de": "Ich **lebe** in Deutschland."
+    },
+    {
+      "el": "Οι παππούδες μου **ζουν** στο χωριό.",
+      "de": "Meine Großeltern **leben** im Dorf."
+    },
+    {
+      "el": "Πού **ζεις**;",
+      "de": "Wo **lebst** du?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ζ-",
+      "einmal": "ζησ-"
+    },
+    "tip": "**ζω** wird **ζησ-**: έζησα, θα ζήσω. „Χρόνια πολλά, να **ζήσεις**!“ singt man zum Geburtstag.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ζω",
+          "ζεις",
+          "ζει",
+          "ζούμε",
+          "ζείτε",
+          "ζουν"
+        ],
+        "ich": "ich lebe",
+        "el": "**Ζω** στη Γερμανία.",
+        "de": "Ich **lebe** in Deutschland."
+      },
+      "imperfekt": {
+        "forms": [
+          "ζούσα",
+          "ζούσες",
+          "ζούσε",
+          "ζούσαμε",
+          "ζούσατε",
+          "ζούσαν"
+        ],
+        "ich": "ich lebte (gerade / oft)",
+        "el": "Παλιά **ζούσα** στο Μόναχο.",
+        "de": "Früher **lebte** ich in München."
+      },
+      "aorist": {
+        "forms": [
+          "έζησα",
+          "έζησες",
+          "έζησε",
+          "ζήσαμε",
+          "ζήσατε",
+          "έζησαν"
+        ],
+        "ich": "ich lebte (einmal)",
+        "el": "**Έζησα** δύο χρόνια στην Ελλάδα.",
+        "de": "Ich **habe** zwei Jahre in Griechenland **gelebt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ζω",
+          "θα ζεις",
+          "θα ζει",
+          "θα ζούμε",
+          "θα ζείτε",
+          "θα ζουν"
+        ],
+        "ich": "ich werde (oft) leben",
+        "el": "Πάντα **θα ζω** κοντά στη θάλασσα.",
+        "de": "Ich **werde** immer am Meer **leben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ζήσω",
+          "θα ζήσεις",
+          "θα ζήσει",
+          "θα ζήσουμε",
+          "θα ζήσετε",
+          "θα ζήσουν"
+        ],
+        "ich": "ich werde leben",
+        "el": "Μια μέρα **θα ζήσω** σε νησί.",
+        "de": "Eines Tages **werde** ich auf einer Insel **leben**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌱"
+}

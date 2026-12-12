@@ -1,0 +1,41 @@
+{
+  "id": "xekatharos",
+  "greek": "ξεκάθαρος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "klar, eindeutig (ξεκάθαρος, ξεκάθαρη, ξεκάθαρο)",
+  "parts": [
+    {
+      "id": "katharos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "safis"
+    },
+    {
+      "id": "katharos"
+    },
+    {
+      "id": "sigouros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η απάντηση είναι **ξεκάθαρη**.",
+      "de": "Die Antwort ist **eindeutig**."
+    },
+    {
+      "el": "Θέλω μια **ξεκάθαρη** απάντηση.",
+      "de": "Ich will eine **klare** Antwort."
+    },
+    {
+      "el": "Τώρα όλα είναι **ξεκάθαρα**.",
+      "de": "Jetzt ist alles **klar**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💎"
+}

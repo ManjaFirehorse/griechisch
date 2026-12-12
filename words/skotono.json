@@ -1,0 +1,112 @@
+{
+  "id": "skotono",
+  "greek": "σκοτώνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "töten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pethaino"
+    },
+    {
+      "id": "chtypao"
+    },
+    {
+      "id": "zo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σκοτώνω** το κουνούπι.",
+      "de": "Ich **töte** die Mücke."
+    },
+    {
+      "el": "Η γάτα **σκότωσε** ένα ποντίκι.",
+      "de": "Die Katze hat eine Maus **getötet**."
+    },
+    {
+      "el": "Μη **σκοτώνεις** τις μέλισσες!",
+      "de": "**Töte** die Bienen nicht!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "σκοτων-",
+      "einmal": "σκοτωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: σκοτώνω → σκ**ό**τωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σκοτώνω",
+          "σκοτώνεις",
+          "σκοτώνει",
+          "σκοτώνουμε",
+          "σκοτώνετε",
+          "σκοτώνουν"
+        ],
+        "ich": "ich töte",
+        "el": "**Σκοτώνω** το κουνούπι.",
+        "de": "Ich **töte** die Mücke."
+      },
+      "imperfekt": {
+        "forms": [
+          "σκότωνα",
+          "σκότωνες",
+          "σκότωνε",
+          "σκοτώναμε",
+          "σκοτώνατε",
+          "σκότωναν"
+        ],
+        "ich": "ich tötete (gerade / oft)",
+        "el": "Κάθε βράδυ **σκότωνα** κουνούπια.",
+        "de": "Jeden Abend **tötete** ich Mücken."
+      },
+      "aorist": {
+        "forms": [
+          "σκότωσα",
+          "σκότωσες",
+          "σκότωσε",
+          "σκοτώσαμε",
+          "σκοτώσατε",
+          "σκότωσαν"
+        ],
+        "ich": "ich tötete (einmal)",
+        "el": "**Σκότωσα** μια κατσαρίδα.",
+        "de": "Ich **habe** eine Kakerlake **getötet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σκοτώνω",
+          "θα σκοτώνεις",
+          "θα σκοτώνει",
+          "θα σκοτώνουμε",
+          "θα σκοτώνετε",
+          "θα σκοτώνουν"
+        ],
+        "ich": "ich werde (oft) töten",
+        "el": "Δεν **θα σκοτώνω** ζώα.",
+        "de": "Ich **werde** keine Tiere **töten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σκοτώσω",
+          "θα σκοτώσεις",
+          "θα σκοτώσει",
+          "θα σκοτώσουμε",
+          "θα σκοτώσετε",
+          "θα σκοτώσουν"
+        ],
+        "ich": "ich werde töten",
+        "el": "Η μαμά **θα** με **σκοτώσει**!",
+        "de": "Mama **wird** mich **umbringen**!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗡️"
+}

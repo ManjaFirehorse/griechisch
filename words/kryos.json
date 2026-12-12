@@ -1,0 +1,42 @@
+{
+  "id": "kryos",
+  "greek": "κρύος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "kalt (κρύος, κρύα, κρύο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "droseros"
+    },
+    {
+      "id": "cheimonas"
+    },
+    {
+      "id": "zestos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο καφές είναι **κρύος**.",
+      "de": "Der Kaffee ist **kalt**."
+    },
+    {
+      "el": "Θέλω μια **κρύα** μπίρα.",
+      "de": "Ich möchte ein **kaltes** Bier."
+    },
+    {
+      "el": "Το νερό είναι πολύ **κρύο**!",
+      "de": "Das Wasser ist sehr **kalt**!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "κρύος steckt in **Kryo**technik, der Kältetechnik."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥶"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "zoo",
+  "greek": "ζώο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Tier",
+  "parts": [
+    {
+      "id": "zo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "skylos"
+    },
+    {
+      "id": "gata"
+    },
+    {
+      "id": "anthropos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αγαπάω τα **ζώα**.",
+      "de": "Ich liebe **Tiere**."
+    },
+    {
+      "el": "Ο σκύλος είναι έξυπνο **ζώο**.",
+      "de": "Der Hund ist ein kluges **Tier**."
+    },
+    {
+      "el": "Έχετε **ζώα** στο σπίτι;",
+      "de": "Habt ihr **Tiere** zu Hause?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "ζώο steckt in **Zoo** und **Zoo**logie."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🐾"
+}

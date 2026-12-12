@@ -1,0 +1,37 @@
+{
+  "id": "eisitirio",
+  "greek": "εισιτήριο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Ticket, die Eintrittskarte, die Fahrkarte",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "aplo-i-me-epistrofi"
+    },
+    {
+      "id": "thesi"
+    },
+    {
+      "id": "eisodos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δύο **εισιτήρια**, παρακαλώ.",
+      "de": "Zwei **Fahrkarten**, bitte."
+    },
+    {
+      "el": "Πόσο κάνει το **εισιτήριο**;",
+      "de": "Was kostet das **Ticket**?"
+    },
+    {
+      "el": "Έχω **εισιτήρια** για τη συναυλία.",
+      "de": "Ich habe **Tickets** für das Konzert."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎫"
+}

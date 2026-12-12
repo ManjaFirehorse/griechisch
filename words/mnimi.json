@@ -1,0 +1,43 @@
+{
+  "id": "mnimi",
+  "greek": "μνήμη",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Gedächtnis, die Erinnerung; der Speicher",
+  "gender_note": "Achtung: im Deutschen „das Gedächtnis“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thymamai"
+    },
+    {
+      "id": "myalo"
+    },
+    {
+      "id": "xechnao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω καλή **μνήμη**.",
+      "de": "Ich habe ein gutes **Gedächtnis**."
+    },
+    {
+      "el": "Το κινητό δεν έχει άλλη **μνήμη**.",
+      "de": "Das Handy hat keinen **Speicher** mehr."
+    },
+    {
+      "el": "Η γιαγιά χάνει τη **μνήμη** της.",
+      "de": "Oma verliert ihr **Gedächtnis**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "μνήμη steckt in **Am-nesie** (ohne Gedächtnis)."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧠"
+}

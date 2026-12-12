@@ -1,0 +1,38 @@
+{
+  "id": "perissoteros",
+  "greek": "περισσότερος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "mehr (περισσότερος, περισσότερη, περισσότερο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pio-polys"
+    },
+    {
+      "id": "polys"
+    },
+    {
+      "id": "ligoteros",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω **περισσότερο** χρόνο.",
+      "de": "Ich möchte **mehr** Zeit."
+    },
+    {
+      "el": "Σήμερα έχει **περισσότερη** ζέστη.",
+      "de": "Heute ist es **heißer**."
+    },
+    {
+      "el": "Οι **περισσότεροι** φίλοι μου μένουν εδώ.",
+      "de": "Die **meisten** meiner Freunde wohnen hier."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "➕"
+}

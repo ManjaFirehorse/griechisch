@@ -2,6 +2,115 @@
   "id": "teleiono",
   "greek": "τελειώνω",
   "article": "",
-  "german": "beenden",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "beenden, fertig sein; enden",
+  "parts": [
+    {
+      "id": "telos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "stamatao"
+    },
+    {
+      "id": "kleino"
+    },
+    {
+      "id": "archizo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Τελειώνω** τη δουλειά στις πέντε.",
+      "de": "Ich **beende** die Arbeit um fünf."
+    },
+    {
+      "el": "Το μάθημα **τελειώνει** τώρα.",
+      "de": "Der Unterricht **endet** jetzt."
+    },
+    {
+      "el": "**Τελείωσες**;",
+      "de": "**Bist** du **fertig**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "τελειων-",
+      "einmal": "τελειωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: τελειώνω → τελ**εί**ωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "τελειώνω",
+          "τελειώνεις",
+          "τελειώνει",
+          "τελειώνουμε",
+          "τελειώνετε",
+          "τελειώνουν"
+        ],
+        "ich": "ich werde fertig",
+        "el": "**Τελειώνω** τη δουλειά στις πέντε.",
+        "de": "Ich **beende** die Arbeit um fünf."
+      },
+      "imperfekt": {
+        "forms": [
+          "τελείωνα",
+          "τελείωνες",
+          "τελείωνε",
+          "τελειώναμε",
+          "τελειώνατε",
+          "τελείωναν"
+        ],
+        "ich": "ich wurde fertig (gerade / oft)",
+        "el": "Παλιά **τελείωνα** στις τρεις.",
+        "de": "Früher **war** ich um drei **fertig**."
+      },
+      "aorist": {
+        "forms": [
+          "τελείωσα",
+          "τελείωσες",
+          "τελείωσε",
+          "τελειώσαμε",
+          "τελειώσατε",
+          "τελείωσαν"
+        ],
+        "ich": "ich wurde fertig (einmal)",
+        "el": "**Τελείωσα** το βιβλίο.",
+        "de": "Ich **habe** das Buch **zu Ende gelesen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα τελειώνω",
+          "θα τελειώνεις",
+          "θα τελειώνει",
+          "θα τελειώνουμε",
+          "θα τελειώνετε",
+          "θα τελειώνουν"
+        ],
+        "ich": "ich werde (oft) fertig werden",
+        "el": "Από Δευτέρα **θα τελειώνω** νωρίς.",
+        "de": "Ab Montag **werde** ich früh **fertig sein**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα τελειώσω",
+          "θα τελειώσεις",
+          "θα τελειώσει",
+          "θα τελειώσουμε",
+          "θα τελειώσετε",
+          "θα τελειώσουν"
+        ],
+        "ich": "ich werde fertig werden",
+        "el": "**Θα τελειώσω** σε μία ώρα.",
+        "de": "Ich **werde** in einer Stunde **fertig sein**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏁"
 }

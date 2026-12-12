@@ -1,0 +1,48 @@
+{
+  "id": "ypografi",
+  "greek": "υπογραφή",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Unterschrift",
+  "parts": [
+    {
+      "id": "ypo"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "ypografo"
+    },
+    {
+      "id": "symvolaio"
+    },
+    {
+      "id": "onoma"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Βάλτε εδώ την **υπογραφή** σας.",
+      "de": "Setzen Sie hier Ihre **Unterschrift** hin."
+    },
+    {
+      "el": "Η **υπογραφή** λείπει.",
+      "de": "Die **Unterschrift** fehlt."
+    },
+    {
+      "el": "Δεν μπορώ να διαβάσω την **υπογραφή**.",
+      "de": "Ich kann die **Unterschrift** nicht lesen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Genau gebaut wie im Deutschen: υπό (unter) + γράφω (schreiben) = **Unter-schrift**."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✍️"
+}

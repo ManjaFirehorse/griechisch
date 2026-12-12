@@ -1,0 +1,38 @@
+{
+  "id": "nefos",
+  "greek": "νέφος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Smog; die Wolke",
+  "gender_note": "Achtung: im Deutschen „der Smog“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "rypansi"
+    },
+    {
+      "id": "synnefo"
+    },
+    {
+      "id": "kapnos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα έχει **νέφος** στην Αθήνα.",
+      "de": "Heute gibt es **Smog** in Athen."
+    },
+    {
+      "el": "Το **νέφος** είναι κακό για την υγεία.",
+      "de": "Der **Smog** ist schlecht für die Gesundheit."
+    },
+    {
+      "el": "Δεν βλέπω το βουνό από το **νέφος**.",
+      "de": "Vor lauter **Smog** sehe ich den Berg nicht."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌫️"
+}

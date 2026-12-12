@@ -1,0 +1,112 @@
+{
+  "id": "kourazo",
+  "greek": "κουράζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "ermüden, anstrengen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kourasmenos"
+    },
+    {
+      "id": "dyskolos"
+    },
+    {
+      "id": "xekourazomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε **κουράζω** με τις ερωτήσεις μου;",
+      "de": "**Ermüde** ich dich mit meinen Fragen?"
+    },
+    {
+      "el": "Η δουλειά με **κουράζει**.",
+      "de": "Die Arbeit **macht** mich **müde**."
+    },
+    {
+      "el": "Το ταξίδι μας **κούρασε**.",
+      "de": "Die Reise hat uns **müde gemacht**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κουραζ-",
+      "einmal": "κουρασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: κουράζω → κ**ού**ρασα. Selbst müde werden: κουράζομαι.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κουράζω",
+          "κουράζεις",
+          "κουράζει",
+          "κουράζουμε",
+          "κουράζετε",
+          "κουράζουν"
+        ],
+        "ich": "ich ermüde",
+        "el": "Σε **κουράζω** με τις ερωτήσεις μου;",
+        "de": "**Ermüde** ich dich mit meinen Fragen?"
+      },
+      "imperfekt": {
+        "forms": [
+          "κούραζα",
+          "κούραζες",
+          "κούραζε",
+          "κουράζαμε",
+          "κουράζατε",
+          "κούραζαν"
+        ],
+        "ich": "ich ermüdete (gerade / oft)",
+        "el": "Σε **κούραζα** με τα προβλήματά μου.",
+        "de": "Ich **ermüdete** dich mit meinen Problemen."
+      },
+      "aorist": {
+        "forms": [
+          "κούρασα",
+          "κούρασες",
+          "κούρασε",
+          "κουράσαμε",
+          "κουράσατε",
+          "κούρασαν"
+        ],
+        "ich": "ich ermüdete (einmal)",
+        "el": "Σε **κούρασα**, συγγνώμη.",
+        "de": "Ich **habe** dich **ermüdet**, entschuldige."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κουράζω",
+          "θα κουράζεις",
+          "θα κουράζει",
+          "θα κουράζουμε",
+          "θα κουράζετε",
+          "θα κουράζουν"
+        ],
+        "ich": "ich werde (oft) ermüden",
+        "el": "Δεν **θα** σε **κουράζω** άλλο.",
+        "de": "Ich **werde** dich nicht länger **ermüden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κουράσω",
+          "θα κουράσεις",
+          "θα κουράσει",
+          "θα κουράσουμε",
+          "θα κουράσετε",
+          "θα κουράσουν"
+        ],
+        "ich": "ich werde ermüden",
+        "el": "Δεν **θα** σας **κουράσω** πολύ.",
+        "de": "Ich **werde** euch nicht sehr **ermüden**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥱"
+}

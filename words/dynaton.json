@@ -1,0 +1,46 @@
+{
+  "id": "dynaton",
+  "greek": "δυνατόν",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "möglich",
+  "parts": [
+    {
+      "id": "dynatos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "mporo"
+    },
+    {
+      "id": "isos"
+    },
+    {
+      "id": "adynaton",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **δυνατόν**;",
+      "de": "Ist das **möglich**?"
+    },
+    {
+      "el": "Όσο πιο γρήγορα είναι **δυνατόν**.",
+      "de": "So schnell wie **möglich**."
+    },
+    {
+      "el": "Αν είναι **δυνατόν**, έλα στις πέντε.",
+      "de": "Wenn **möglich**, komm um fünf."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "δύναμη (Kraft) steckt in **Dynam**ik und **Dynam**it."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✅"
+}

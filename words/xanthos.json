@@ -1,0 +1,39 @@
+{
+  "id": "xanthos",
+  "greek": "ξανθός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "blond (ξανθός, ξανθή, ξανθό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mallia"
+    },
+    {
+      "id": "mpira",
+      "note": "„eine Blonde“: μια ξανθιά"
+    },
+    {
+      "id": "melachrinos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει **ξανθά** μαλλιά.",
+      "de": "Sie hat **blonde** Haare."
+    },
+    {
+      "el": "Ο φίλος μου είναι **ξανθός**.",
+      "de": "Mein Freund ist **blond**."
+    },
+    {
+      "el": "Ποιος είναι ο **ξανθός** άντρας;",
+      "de": "Wer ist der **blonde** Mann?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👱‍♀️"
+}

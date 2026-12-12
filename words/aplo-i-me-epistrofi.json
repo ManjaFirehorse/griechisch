@@ -1,0 +1,44 @@
+{
+  "id": "aplo-i-me-epistrofi",
+  "greek": "απλό ή με επιστροφή",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "einfach oder hin und zurück (Fahrkarte)",
+  "parts": [
+    {
+      "id": "aplos"
+    },
+    {
+      "id": "epistrofi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "eisitirio"
+    },
+    {
+      "id": "epistrofi"
+    },
+    {
+      "id": "epistrefo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλετε **απλό ή με επιστροφή**;",
+      "de": "Möchten Sie **einfach oder hin und zurück**?"
+    },
+    {
+      "el": "Ένα **απλό** για Πάτρα, παρακαλώ.",
+      "de": "Einmal **einfach** nach Patras, bitte."
+    },
+    {
+      "el": "**Με επιστροφή**, παρακαλώ.",
+      "de": "**Hin und zurück**, bitte."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎟️"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "gata",
+  "greek": "γάτα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Katze",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zoo"
+    },
+    {
+      "id": "gataki"
+    },
+    {
+      "id": "skylos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **γάτα** κοιμάται στον ήλιο.",
+      "de": "Die **Katze** schläft in der Sonne."
+    },
+    {
+      "el": "Στην Ελλάδα έχει πολλές **γάτες**.",
+      "de": "In Griechenland gibt es viele **Katzen**."
+    },
+    {
+      "el": "Η **γάτα** μου είναι άσπρη.",
+      "de": "Meine **Katze** ist weiß."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🐈"
+}

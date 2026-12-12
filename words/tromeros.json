@@ -1,0 +1,41 @@
+{
+  "id": "tromeros",
+  "greek": "τρομερός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "furchtbar; (locker) fantastisch (τρομερός, τρομερή, τρομερό)",
+  "parts": [
+    {
+      "id": "tromos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "foveros"
+    },
+    {
+      "id": "katapliktikos"
+    },
+    {
+      "id": "apaisios"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάνει **τρομερή** ζέστη.",
+      "de": "Es ist **furchtbar** heiß."
+    },
+    {
+      "el": "Είσαι **τρομερός**!",
+      "de": "Du bist **fantastisch**!"
+    },
+    {
+      "el": "Άκουσα έναν **τρομερό** θόρυβο.",
+      "de": "Ich hörte einen **furchtbaren** Lärm."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌋"
+}

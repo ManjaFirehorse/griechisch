@@ -1,0 +1,112 @@
+{
+  "id": "klaio",
+  "greek": "κλαίω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "weinen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "klama"
+    },
+    {
+      "id": "lypamai"
+    },
+    {
+      "id": "gelao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κλαίω** στις λυπημένες ταινίες.",
+      "de": "Ich **weine** bei traurigen Filmen."
+    },
+    {
+      "el": "Γιατί **κλαις**;",
+      "de": "Warum **weinst** du?"
+    },
+    {
+      "el": "Το μωρό **κλαίει** όλη τη νύχτα.",
+      "de": "Das Baby **weint** die ganze Nacht."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κλαι-",
+      "einmal": "κλαψ-"
+    },
+    "tip": "Unregelmäßig: κλαίω → **έκλαιγα** → **έκλαψα**. Im Präsens fehlt das ι oft: κλαις, κλαίμε.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κλαίω",
+          "κλαις",
+          "κλαίει",
+          "κλαίμε",
+          "κλαίτε",
+          "κλαίνε"
+        ],
+        "ich": "ich weine",
+        "el": "**Κλαίω** στις λυπημένες ταινίες.",
+        "de": "Ich **weine** bei traurigen Filmen."
+      },
+      "imperfekt": {
+        "forms": [
+          "έκλαιγα",
+          "έκλαιγες",
+          "έκλαιγε",
+          "κλαίγαμε",
+          "κλαίγατε",
+          "έκλαιγαν"
+        ],
+        "ich": "ich weinte (gerade / oft)",
+        "el": "Μικρός **έκλαιγα** συχνά.",
+        "de": "Als Kind **weinte** ich oft."
+      },
+      "aorist": {
+        "forms": [
+          "έκλαψα",
+          "έκλαψες",
+          "έκλαψε",
+          "κλάψαμε",
+          "κλάψατε",
+          "έκλαψαν"
+        ],
+        "ich": "ich weinte (einmal)",
+        "el": "Χθες **έκλαψα** πολύ.",
+        "de": "Gestern **habe** ich viel **geweint**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κλαίω",
+          "θα κλαις",
+          "θα κλαίει",
+          "θα κλαίμε",
+          "θα κλαίτε",
+          "θα κλαίνε"
+        ],
+        "ich": "ich werde (oft) weinen",
+        "el": "Δεν **θα κλαίω** άλλο για σένα.",
+        "de": "Ich **werde** nicht mehr um dich **weinen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κλάψω",
+          "θα κλάψεις",
+          "θα κλάψει",
+          "θα κλάψουμε",
+          "θα κλάψετε",
+          "θα κλάψουν"
+        ],
+        "ich": "ich werde weinen",
+        "el": "**Θα κλάψω** από χαρά!",
+        "de": "Ich **werde** vor Freude **weinen**!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😢"
+}

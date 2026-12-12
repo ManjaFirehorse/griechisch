@@ -1,0 +1,38 @@
+{
+  "id": "symvolaio",
+  "greek": "συμβόλαιο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Vertrag",
+  "gender_note": "Achtung: im Deutschen „der Vertrag“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ypografi"
+    },
+    {
+      "id": "symfonia"
+    },
+    {
+      "id": "dikigoros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Διαβάζω το **συμβόλαιο**.",
+      "de": "Ich lese den **Vertrag**."
+    },
+    {
+      "el": "Πού υπογράφω το **συμβόλαιο**;",
+      "de": "Wo unterschreibe ich den **Vertrag**?"
+    },
+    {
+      "el": "Το **συμβόλαιο** είναι για ένα χρόνο.",
+      "de": "Der **Vertrag** ist für ein Jahr."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📝"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kavgas",
+  "greek": "καβγάς",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Streit",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "malono"
+    },
+    {
+      "id": "fasaria"
+    },
+    {
+      "id": "fonazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είχαμε έναν μεγάλο **καβγά**.",
+      "de": "Wir hatten einen großen **Streit**."
+    },
+    {
+      "el": "Δεν θέλω **καβγάδες**.",
+      "de": "Ich will keinen **Streit**."
+    },
+    {
+      "el": "Ο **καβγάς** τελείωσε.",
+      "de": "Der **Streit** ist vorbei."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥊"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mpogia",
+  "greek": "μπογιά",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Farbe (zum Malen, Streichen)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chroma"
+    },
+    {
+      "id": "pinelo"
+    },
+    {
+      "id": "vafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αγόρασα άσπρη **μπογιά**.",
+      "de": "Ich habe weiße **Farbe** gekauft."
+    },
+    {
+      "el": "Προσοχή, η **μπογιά** είναι φρέσκια!",
+      "de": "Vorsicht, die **Farbe** ist frisch!"
+    },
+    {
+      "el": "Τα παιδιά παίζουν με τις **μπογιές**.",
+      "de": "Die Kinder spielen mit den **Farben**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎨"
+}

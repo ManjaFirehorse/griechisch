@@ -1,0 +1,41 @@
+{
+  "id": "poianou",
+  "greek": "ποιανού",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "wessen (auch: τίνος)",
+  "parts": [
+    {
+      "id": "poios"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "tinos"
+    },
+    {
+      "id": "poios"
+    },
+    {
+      "id": "dikos-mou"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ποιανού** είναι αυτό;",
+      "de": "**Wem** gehört das?"
+    },
+    {
+      "el": "**Ποιανού** είναι το παλτό;",
+      "de": "**Wessen** Mantel ist das?"
+    },
+    {
+      "el": "**Ποιανού** σειρά είναι;",
+      "de": "**Wer** ist dran?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "❓"
+}

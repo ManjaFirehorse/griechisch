@@ -1,0 +1,39 @@
+{
+  "id": "thoryvos",
+  "greek": "θόρυβος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Lärm, das Geräusch",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fasaria"
+    },
+    {
+      "id": "isychos",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "isychia",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **θόρυβος** με ενοχλεί.",
+      "de": "Der **Lärm** stört mich."
+    },
+    {
+      "el": "Άκουσες αυτόν τον **θόρυβο**;",
+      "de": "Hast du dieses **Geräusch** gehört?"
+    },
+    {
+      "el": "Μην κάνεις **θόρυβο**!",
+      "de": "Mach keinen **Lärm**!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔊"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "tsanta",
+  "greek": "τσάντα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Tasche",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sakoula"
+    },
+    {
+      "id": "valitsa"
+    },
+    {
+      "id": "portofoli"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **τσάντα** μου είναι βαριά.",
+      "de": "Meine **Tasche** ist schwer."
+    },
+    {
+      "el": "Τι έχεις στην **τσάντα**;",
+      "de": "Was hast du in der **Tasche**?"
+    },
+    {
+      "el": "Ξέχασα την **τσάντα** μου!",
+      "de": "Ich habe meine **Tasche** vergessen!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👜"
+}

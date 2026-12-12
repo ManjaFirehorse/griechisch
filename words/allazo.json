@@ -1,0 +1,116 @@
+{
+  "id": "allazo",
+  "greek": "αλλάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "ändern, wechseln; umsteigen",
+  "parts": [
+    {
+      "id": "allos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "diaforetikos"
+    },
+    {
+      "id": "allagi"
+    },
+    {
+      "id": "meno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αλλάζω** δουλειά.",
+      "de": "Ich **wechsle** die Arbeit."
+    },
+    {
+      "el": "Ο καιρός **αλλάζει**.",
+      "de": "Das Wetter **ändert** sich."
+    },
+    {
+      "el": "Πού πρέπει να **αλλάξω** τρένο;",
+      "de": "Wo muss ich **umsteigen**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αλλαζ-",
+      "einmal": "αλλαξ-"
+    },
+    "tip": "Achtung: **-ζ-** wird hier **-ξ-**: αλλάζω → **ά**λλαξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αλλάζω",
+          "αλλάζεις",
+          "αλλάζει",
+          "αλλάζουμε",
+          "αλλάζετε",
+          "αλλάζουν"
+        ],
+        "ich": "ich ändere",
+        "el": "**Αλλάζω** δουλειά.",
+        "de": "Ich **wechsle** die Arbeit."
+      },
+      "imperfekt": {
+        "forms": [
+          "άλλαζα",
+          "άλλαζες",
+          "άλλαζε",
+          "αλλάζαμε",
+          "αλλάζατε",
+          "άλλαζαν"
+        ],
+        "ich": "ich änderte (gerade / oft)",
+        "el": "Παλιά **άλλαζα** συχνά σπίτι.",
+        "de": "Früher **wechselte** ich oft die Wohnung."
+      },
+      "aorist": {
+        "forms": [
+          "άλλαξα",
+          "άλλαξες",
+          "άλλαξε",
+          "αλλάξαμε",
+          "αλλάξατε",
+          "άλλαξαν"
+        ],
+        "ich": "ich änderte (einmal)",
+        "el": "**Άλλαξα** τον αριθμό μου.",
+        "de": "Ich **habe** meine Nummer **geändert**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αλλάζω",
+          "θα αλλάζεις",
+          "θα αλλάζει",
+          "θα αλλάζουμε",
+          "θα αλλάζετε",
+          "θα αλλάζουν"
+        ],
+        "ich": "ich werde (oft) ändern",
+        "el": "**Θα αλλάζω** τα σεντόνια κάθε εβδομάδα.",
+        "de": "Ich **werde** die Bettwäsche jede Woche **wechseln**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αλλάξω",
+          "θα αλλάξεις",
+          "θα αλλάξει",
+          "θα αλλάξουμε",
+          "θα αλλάξετε",
+          "θα αλλάξουν"
+        ],
+        "ich": "ich werde ändern",
+        "el": "**Θα αλλάξω** ρούχα.",
+        "de": "Ich **werde** mich **umziehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔄"
+}

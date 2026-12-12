@@ -1,0 +1,49 @@
+{
+  "id": "dekapentachronos",
+  "greek": "δεκαπεντάχρονος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "fünfzehnjährig; als Nomen: der Fünfzehnjährige (δεκαπεντάχρονος, δεκαπεντάχρονη, δεκαπεντάχρονο)",
+  "parts": [
+    {
+      "id": "dekapente"
+    },
+    {
+      "id": "chronos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "efivos"
+    },
+    {
+      "id": "nearos"
+    },
+    {
+      "id": "ilikiomenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω έναν **δεκαπεντάχρονο** γιο.",
+      "de": "Ich habe einen **fünfzehnjährigen** Sohn."
+    },
+    {
+      "el": "Η **δεκαπεντάχρονη** παίζει κιθάρα.",
+      "de": "Die **Fünfzehnjährige** spielt Gitarre."
+    },
+    {
+      "el": "Ένας **δεκαπεντάχρονος** κέρδισε τον αγώνα.",
+      "de": "Ein **Fünfzehnjähriger** hat das Rennen gewonnen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Mit jeder Zahl geht das: **δεκά**χρονος (zehnjährig), **εικοσά**χρονος (zwanzigjährig)."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧑"
+}

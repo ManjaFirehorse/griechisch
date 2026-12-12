@@ -1,0 +1,41 @@
+{
+  "id": "akroatis",
+  "greek": "ακροατής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Zuhörer",
+  "parts": [
+    {
+      "id": "akouo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "koino"
+    },
+    {
+      "id": "akouo"
+    },
+    {
+      "id": "radiofono"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **ακροατής** παίρνει τηλέφωνο στο ραδιόφωνο.",
+      "de": "Der **Zuhörer** ruft beim Radio an."
+    },
+    {
+      "el": "Καλησπέρα, αγαπητοί **ακροατές**!",
+      "de": "Guten Abend, liebe **Zuhörer**!"
+    },
+    {
+      "el": "Είσαι καλός **ακροατής**.",
+      "de": "Du bist ein guter **Zuhörer**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎧"
+}

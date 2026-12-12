@@ -1,0 +1,42 @@
+{
+  "id": "evcharistimenos",
+  "greek": "ευχαριστημένος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "zufrieden (ευχαριστημένος, ευχαριστημένη, ευχαριστημένο)",
+  "parts": [
+    {
+      "id": "evcharisto"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "charoumenos"
+    },
+    {
+      "id": "evtychismenos"
+    },
+    {
+      "id": "lypimenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι πολύ **ευχαριστημένη** με το σπίτι.",
+      "de": "Ich bin sehr **zufrieden** mit dem Haus."
+    },
+    {
+      "el": "Ο δάσκαλος είναι **ευχαριστημένος**.",
+      "de": "Der Lehrer ist **zufrieden**."
+    },
+    {
+      "el": "Δεν φαίνεσαι **ευχαριστημένος**.",
+      "de": "Du siehst nicht **zufrieden** aus."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😌"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "afino",
+  "greek": "αφήνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "lassen, loslassen, hinterlassen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "paratao"
+    },
+    {
+      "id": "fevgo"
+    },
+    {
+      "id": "pairno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αφήνω** τα κλειδιά στο τραπέζι.",
+      "de": "Ich **lasse** die Schlüssel auf dem Tisch."
+    },
+    {
+      "el": "**Άφησέ** με ήσυχο!",
+      "de": "**Lass** mich in Ruhe!"
+    },
+    {
+      "el": "Δεν με **αφήνει** να κοιμηθώ.",
+      "de": "Er **lässt** mich nicht schlafen."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αφην-",
+      "einmal": "αφησ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: αφήνω → **ά**φησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αφήνω",
+          "αφήνεις",
+          "αφήνει",
+          "αφήνουμε",
+          "αφήνετε",
+          "αφήνουν"
+        ],
+        "ich": "ich lasse",
+        "el": "**Αφήνω** τα κλειδιά στο τραπέζι.",
+        "de": "Ich **lasse** die Schlüssel auf dem Tisch."
+      },
+      "imperfekt": {
+        "forms": [
+          "άφηνα",
+          "άφηνες",
+          "άφηνε",
+          "αφήναμε",
+          "αφήνατε",
+          "άφηναν"
+        ],
+        "ich": "ich ließ (gerade / oft)",
+        "el": "**Άφηνα** πάντα το φως ανοιχτό.",
+        "de": "Ich **ließ** immer das Licht an."
+      },
+      "aorist": {
+        "forms": [
+          "άφησα",
+          "άφησες",
+          "άφησε",
+          "αφήσαμε",
+          "αφήσατε",
+          "άφησαν"
+        ],
+        "ich": "ich ließ (einmal)",
+        "el": "**Άφησα** το κινητό στο σπίτι.",
+        "de": "Ich **habe** das Handy zu Hause **gelassen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αφήνω",
+          "θα αφήνεις",
+          "θα αφήνει",
+          "θα αφήνουμε",
+          "θα αφήνετε",
+          "θα αφήνουν"
+        ],
+        "ich": "ich werde (oft) lassen",
+        "el": "**Θα αφήνω** το κλειδί στη γειτόνισσα.",
+        "de": "Ich **werde** den Schlüssel immer bei der Nachbarin **lassen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αφήσω",
+          "θα αφήσεις",
+          "θα αφήσει",
+          "θα αφήσουμε",
+          "θα αφήσετε",
+          "θα αφήσουν"
+        ],
+        "ich": "ich werde lassen",
+        "el": "**Θα αφήσω** ένα σημείωμα.",
+        "de": "Ich **werde** einen Zettel **hinterlassen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🫳"
+}

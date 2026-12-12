@@ -1,0 +1,42 @@
+{
+  "id": "epikindynos",
+  "greek": "επικίνδυνος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "gefährlich (επικίνδυνος, επικίνδυνη, επικίνδυνο)",
+  "parts": [
+    {
+      "id": "kindynos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kindynos"
+    },
+    {
+      "id": "prosecho"
+    },
+    {
+      "id": "asfalis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο δρόμος είναι **επικίνδυνος**.",
+      "de": "Die Straße ist **gefährlich**."
+    },
+    {
+      "el": "Μην τρέχεις, είναι **επικίνδυνο**!",
+      "de": "Renn nicht, das ist **gefährlich**!"
+    },
+    {
+      "el": "Ο σκύλος δεν είναι **επικίνδυνος**.",
+      "de": "Der Hund ist nicht **gefährlich**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⚠️"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "parallila",
+  "greek": "παράλληλα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "gleichzeitig, nebenbei; parallel",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sygchronos"
+    },
+    {
+      "id": "mazi"
+    },
+    {
+      "id": "ystera",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σπουδάζω και **παράλληλα** δουλεύω.",
+      "de": "Ich studiere und arbeite **nebenbei**."
+    },
+    {
+      "el": "Οι δύο δρόμοι πάνε **παράλληλα**.",
+      "de": "Die zwei Straßen laufen **parallel**."
+    },
+    {
+      "el": "Μαγειρεύει και **παράλληλα** ακούει μουσική.",
+      "de": "Er kocht und hört **gleichzeitig** Musik."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das deutsche Wort **parallel** kommt direkt aus dem Griechischen."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏸️"
+}

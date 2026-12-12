@@ -1,0 +1,38 @@
+{
+  "id": "trelos",
+  "greek": "τρελός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "verrückt (τρελός, τρελή, τρελό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chazos"
+    },
+    {
+      "id": "periergos"
+    },
+    {
+      "id": "logikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είσαι **τρελός**;",
+      "de": "Bist du **verrückt**?"
+    },
+    {
+      "el": "Έχω μια **τρελή** ιδέα!",
+      "de": "Ich habe eine **verrückte** Idee!"
+    },
+    {
+      "el": "Είναι **τρελός** για το ποδόσφαιρο.",
+      "de": "Er ist **verrückt** nach Fußball."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤪"
+}

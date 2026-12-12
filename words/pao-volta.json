@@ -1,0 +1,44 @@
+{
+  "id": "pao-volta",
+  "greek": "πάω βόλτα",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "spazieren gehen",
+  "parts": [
+    {
+      "id": "pigaino"
+    },
+    {
+      "id": "volta"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "perpatao"
+    },
+    {
+      "id": "vgaino"
+    },
+    {
+      "id": "ekdromi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πάω βόλτα** στην παραλία.",
+      "de": "Ich **gehe** am Strand **spazieren**."
+    },
+    {
+      "el": "**Πάμε βόλτα**;",
+      "de": "**Gehen** wir **spazieren**?"
+    },
+    {
+      "el": "Το βράδυ **πήγαμε βόλτα**.",
+      "de": "Am Abend sind wir **spazieren gegangen**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚶‍♀️"
+}

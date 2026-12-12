@@ -1,0 +1,42 @@
+{
+  "id": "dystychismenos",
+  "greek": "δυστυχισμένος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "unglücklich (δυστυχισμένος, δυστυχισμένη, δυστυχισμένο)",
+  "parts": [
+    {
+      "id": "tychi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "lypimenos"
+    },
+    {
+      "id": "dystychia"
+    },
+    {
+      "id": "evtychismenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **δυστυχισμένη**.",
+      "de": "Sie ist sehr **unglücklich**."
+    },
+    {
+      "el": "Γιατί είσαι **δυστυχισμένος**;",
+      "de": "Warum bist du **unglücklich**?"
+    },
+    {
+      "el": "Χωρίς μουσική είμαι **δυστυχισμένος**.",
+      "de": "Ohne Musik bin ich **unglücklich**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😞"
+}

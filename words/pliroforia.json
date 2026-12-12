@@ -1,0 +1,37 @@
+{
+  "id": "pliroforia",
+  "greek": "πληροφορία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Information",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "eidisi"
+    },
+    {
+      "id": "apantisi"
+    },
+    {
+      "id": "anakoinosi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω μια **πληροφορία**, παρακαλώ.",
+      "de": "Ich möchte eine **Information**, bitte."
+    },
+    {
+      "el": "Για **πληροφορίες** ρωτήστε εδώ.",
+      "de": "Für **Informationen** fragen Sie hier."
+    },
+    {
+      "el": "Βρήκα πολλές **πληροφορίες** στο ίντερνετ.",
+      "de": "Ich habe viele **Informationen** im Internet gefunden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "ℹ️"
+}

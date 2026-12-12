@@ -1,0 +1,41 @@
+{
+  "id": "katakokkinos",
+  "greek": "κατακόκκινος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "knallrot, feuerrot (κατακόκκινος, κατακόκκινη, κατακόκκινο)",
+  "parts": [
+    {
+      "id": "kokkinos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kokkinos"
+    },
+    {
+      "id": "ntomata"
+    },
+    {
+      "id": "ntropi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έγινε **κατακόκκινος** από ντροπή.",
+      "de": "Er wurde **knallrot** vor Scham."
+    },
+    {
+      "el": "Φοράει ένα **κατακόκκινο** φόρεμα.",
+      "de": "Sie trägt ein **knallrotes** Kleid."
+    },
+    {
+      "el": "Οι ντομάτες είναι **κατακόκκινες**.",
+      "de": "Die Tomaten sind **feuerrot**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🟥"
+}

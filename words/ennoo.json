@@ -1,0 +1,111 @@
+{
+  "id": "ennoo",
+  "greek": "εννοώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "meinen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "simainei"
+    },
+    {
+      "id": "thelo-na-po"
+    },
+    {
+      "id": "katalavaino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **εννοώ** αυτό.",
+      "de": "Das **meine** ich nicht."
+    },
+    {
+      "el": "Τι **εννοείς**;",
+      "de": "Was **meinst** du?"
+    },
+    {
+      "el": "Το **εννοούσε** σοβαρά.",
+      "de": "Er hat es ernst **gemeint**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "εννο-",
+      "einmal": "εννοησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**. Im Alltag hörst du für „ich meinte“ fast immer das Imperfekt: **εννοούσα**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "εννοώ",
+          "εννοείς",
+          "εννοεί",
+          "εννοούμε",
+          "εννοείτε",
+          "εννοούν"
+        ],
+        "ich": "ich meine",
+        "el": "Δεν **εννοώ** αυτό.",
+        "de": "Das **meine** ich nicht."
+      },
+      "imperfekt": {
+        "forms": [
+          "εννοούσα",
+          "εννοούσες",
+          "εννοούσε",
+          "εννοούσαμε",
+          "εννοούσατε",
+          "εννοούσαν"
+        ],
+        "ich": "ich meinte (gerade / oft)",
+        "el": "**Εννοούσα** κάτι άλλο.",
+        "de": "Ich **meinte** etwas anderes."
+      },
+      "aorist": {
+        "forms": [
+          "εννόησα",
+          "εννόησες",
+          "εννόησε",
+          "εννοήσαμε",
+          "εννοήσατε",
+          "εννόησαν"
+        ],
+        "ich": "ich meinte (einmal)",
+        "el": "Δεν ξέρω αν το **εννόησα** έτσι.",
+        "de": "Ich weiß nicht, ob ich es so **gemeint habe**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα εννοώ",
+          "θα εννοείς",
+          "θα εννοεί",
+          "θα εννοούμε",
+          "θα εννοείτε",
+          "θα εννοούν"
+        ],
+        "ich": "ich werde (oft) meinen",
+        "el": "Πάντα **θα εννοώ** αυτό που λέω.",
+        "de": "Ich **werde** immer **meinen**, was ich sage."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα εννοήσω",
+          "θα εννοήσεις",
+          "θα εννοήσει",
+          "θα εννοήσουμε",
+          "θα εννοήσετε",
+          "θα εννοήσουν"
+        ],
+        "ich": "ich werde meinen",
+        "el": "Τι **θα εννοήσει** ο κόσμος;",
+        "de": "Was **werden** die Leute darunter **verstehen**?"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💬"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "metadido",
+  "greek": "μεταδίδω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "übertragen, senden",
+  "parts": [
+    {
+      "id": "dino"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "tileorasi"
+    },
+    {
+      "id": "stelno"
+    },
+    {
+      "id": "dino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μεταδίδω** τα νέα στο ραδιόφωνο.",
+      "de": "Ich **sende** die Neuigkeiten im Radio."
+    },
+    {
+      "el": "Η τηλεόραση **μεταδίδει** τον αγώνα.",
+      "de": "Das Fernsehen **überträgt** das Spiel."
+    },
+    {
+      "el": "Το κουνούπι **μεταδίδει** αρρώστιες.",
+      "de": "Die Mücke **überträgt** Krankheiten."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μεταδιδ-",
+      "einmal": "μεταδωσ-"
+    },
+    "tip": "**-διδ-** wird **-δωσ-** (wie δίνω). Vergangenheit mit ε: μετ**έ**δωσα, aber μεταδώσαμε.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μεταδίδω",
+          "μεταδίδεις",
+          "μεταδίδει",
+          "μεταδίδουμε",
+          "μεταδίδετε",
+          "μεταδίδουν"
+        ],
+        "ich": "ich übertrage",
+        "el": "**Μεταδίδω** τα νέα στο ραδιόφωνο.",
+        "de": "Ich **sende** die Neuigkeiten im Radio."
+      },
+      "imperfekt": {
+        "forms": [
+          "μετέδιδα",
+          "μετέδιδες",
+          "μετέδιδε",
+          "μεταδίδαμε",
+          "μεταδίδατε",
+          "μετέδιδαν"
+        ],
+        "ich": "ich übertrug (gerade / oft)",
+        "el": "**Μετέδιδα** κάθε μέρα από την Αθήνα.",
+        "de": "Ich **sendete** jeden Tag aus Athen."
+      },
+      "aorist": {
+        "forms": [
+          "μετέδωσα",
+          "μετέδωσες",
+          "μετέδωσε",
+          "μεταδώσαμε",
+          "μεταδώσατε",
+          "μετέδωσαν"
+        ],
+        "ich": "ich übertrug (einmal)",
+        "el": "**Μετέδωσα** το μήνυμα σε όλους.",
+        "de": "Ich **habe** die Nachricht an alle **weitergegeben**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μεταδίδω",
+          "θα μεταδίδεις",
+          "θα μεταδίδει",
+          "θα μεταδίδουμε",
+          "θα μεταδίδετε",
+          "θα μεταδίδουν"
+        ],
+        "ich": "ich werde (oft) übertragen",
+        "el": "**Θα μεταδίδω** κάθε Κυριακή.",
+        "de": "Ich **werde** jeden Sonntag **senden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μεταδώσω",
+          "θα μεταδώσεις",
+          "θα μεταδώσει",
+          "θα μεταδώσουμε",
+          "θα μεταδώσετε",
+          "θα μεταδώσουν"
+        ],
+        "ich": "ich werde übertragen",
+        "el": "**Θα μεταδώσω** τη συναυλία ζωντανά.",
+        "de": "Ich **werde** das Konzert live **übertragen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📡"
+}

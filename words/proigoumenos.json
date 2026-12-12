@@ -1,0 +1,38 @@
+{
+  "id": "proigoumenos",
+  "greek": "προηγούμενος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "vorherig, voriger (προηγούμενος, προηγούμενη, προηγούμενο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "televtaios"
+    },
+    {
+      "id": "prin"
+    },
+    {
+      "id": "epomenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Την **προηγούμενη** εβδομάδα ήμουν άρρωστη.",
+      "de": "**Vorige** Woche war ich krank."
+    },
+    {
+      "el": "Η **προηγούμενη** δουλειά μου ήταν δύσκολη.",
+      "de": "Meine **vorherige** Arbeit war schwer."
+    },
+    {
+      "el": "Το **προηγούμενο** βράδυ δεν κοιμήθηκα.",
+      "de": "Am Abend **zuvor** habe ich nicht geschlafen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏮️"
+}

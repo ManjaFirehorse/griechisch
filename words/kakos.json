@@ -2,6 +2,41 @@
   "id": "kakos",
   "greek": "κακός",
   "article": "",
-  "german": "schlecht, böse",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schlecht, böse (κακός, κακή, κακό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "aschimos"
+    },
+    {
+      "id": "apaisios"
+    },
+    {
+      "id": "kalos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν είναι **κακός** άνθρωπος.",
+      "de": "Er ist kein **schlechter** Mensch."
+    },
+    {
+      "el": "Έχω μια **κακή** είδηση.",
+      "de": "Ich habe eine **schlechte** Nachricht."
+    },
+    {
+      "el": "Είχα **κακή** μέρα.",
+      "de": "Ich hatte einen **schlechten** Tag."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "κακός + φωνή (Stimme) = **Kako**phonie, der Missklang."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👿"
 }

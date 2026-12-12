@@ -1,0 +1,111 @@
+{
+  "id": "frontizo",
+  "greek": "φροντίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich kümmern um, pflegen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "prosecho"
+    },
+    {
+      "id": "frontida"
+    },
+    {
+      "id": "voithao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Φροντίζω** τη γιαγιά μου.",
+      "de": "Ich **kümmere** mich um meine Oma."
+    },
+    {
+      "el": "Ποιος **φροντίζει** τα λουλούδια;",
+      "de": "Wer **kümmert** sich um die Blumen?"
+    },
+    {
+      "el": "**Φρόντισε** τον εαυτό σου!",
+      "de": "**Pass** gut auf dich **auf**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φροντιζ-",
+      "einmal": "φροντισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: φροντίζω → φρ**ό**ντισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φροντίζω",
+          "φροντίζεις",
+          "φροντίζει",
+          "φροντίζουμε",
+          "φροντίζετε",
+          "φροντίζουν"
+        ],
+        "ich": "ich kümmere mich",
+        "el": "**Φροντίζω** τη γιαγιά μου.",
+        "de": "Ich **kümmere** mich um meine Oma."
+      },
+      "imperfekt": {
+        "forms": [
+          "φρόντιζα",
+          "φρόντιζες",
+          "φρόντιζε",
+          "φροντίζαμε",
+          "φροντίζατε",
+          "φρόντιζαν"
+        ],
+        "ich": "ich kümmerte mich (gerade / oft)",
+        "el": "**Φρόντιζα** τη γάτα των γειτόνων.",
+        "de": "Ich **kümmerte** mich um die Katze der Nachbarn."
+      },
+      "aorist": {
+        "forms": [
+          "φρόντισα",
+          "φρόντισες",
+          "φρόντισε",
+          "φροντίσαμε",
+          "φροντίσατε",
+          "φρόντισαν"
+        ],
+        "ich": "ich kümmerte mich (einmal)",
+        "el": "**Φρόντισα** για το φαγητό.",
+        "de": "Ich **habe** mich um das Essen **gekümmert**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φροντίζω",
+          "θα φροντίζεις",
+          "θα φροντίζει",
+          "θα φροντίζουμε",
+          "θα φροντίζετε",
+          "θα φροντίζουν"
+        ],
+        "ich": "ich werde mich (oft) kümmern",
+        "el": "**Θα φροντίζω** τον κήπο.",
+        "de": "Ich **werde** mich um den Garten **kümmern**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φροντίσω",
+          "θα φροντίσεις",
+          "θα φροντίσει",
+          "θα φροντίσουμε",
+          "θα φροντίσετε",
+          "θα φροντίσουν"
+        ],
+        "ich": "ich werde mich kümmern",
+        "el": "**Θα φροντίσω** για τα εισιτήρια.",
+        "de": "Ich **werde** mich um die Tickets **kümmern**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🪴"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dekaetia",
+  "greek": "δεκαετία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Jahrzehnt",
+  "gender_note": "Achtung: im Deutschen „das Jahrzehnt“.",
+  "parts": [
+    {
+      "id": "deka"
+    },
+    {
+      "id": "etos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "deka"
+    },
+    {
+      "id": "chronos"
+    },
+    {
+      "id": "aionas"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου αρέσει η μουσική της **δεκαετίας** του ογδόντα.",
+      "de": "Ich mag die Musik der **Achtziger**."
+    },
+    {
+      "el": "Μια **δεκαετία** έχει δέκα χρόνια.",
+      "de": "Ein **Jahrzehnt** hat zehn Jahre."
+    },
+    {
+      "el": "Μένω εδώ μια **δεκαετία**.",
+      "de": "Ich wohne seit einem **Jahrzehnt** hier."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔟"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "kallitechnis",
+  "greek": "καλλιτέχνης",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Künstler",
+  "parts": [
+    {
+      "id": "techni"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "zografos"
+    },
+    {
+      "id": "mousikos"
+    },
+    {
+      "id": "techni"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **καλλιτέχνης** δουλεύει όλη τη νύχτα.",
+      "de": "Der **Künstler** arbeitet die ganze Nacht."
+    },
+    {
+      "el": "Είναι διάσημος **καλλιτέχνης**.",
+      "de": "Er ist ein berühmter **Künstler**."
+    },
+    {
+      "el": "Στη γιορτή ήρθαν πολλοί **καλλιτέχνες**.",
+      "de": "Zum Fest kamen viele **Künstler**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎨"
+}

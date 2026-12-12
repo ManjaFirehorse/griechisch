@@ -1,0 +1,48 @@
+{
+  "id": "psychiatros",
+  "greek": "ψυχίατρος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Psychiater, die Psychiaterin (ο/η ψυχίατρος)",
+  "parts": [
+    {
+      "id": "psychi"
+    },
+    {
+      "id": "giatros"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "giatros"
+    },
+    {
+      "id": "psychologos"
+    },
+    {
+      "id": "psychi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **ψυχίατρος** είναι γιατρός.",
+      "de": "Der **Psychiater** ist Arzt."
+    },
+    {
+      "el": "Έχω ραντεβού με τον **ψυχίατρο**.",
+      "de": "Ich habe einen Termin beim **Psychiater**."
+    },
+    {
+      "el": "Η αδελφή μου είναι **ψυχίατρος**.",
+      "de": "Meine Schwester ist **Psychiaterin**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "ψυχή (Seele) + ιατρός (Arzt) = **Psychiater**, der „Seelenarzt“."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🛋️"
+}

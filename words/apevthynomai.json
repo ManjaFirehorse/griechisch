@@ -1,0 +1,111 @@
+{
+  "id": "apevthynomai",
+  "greek": "απευθύνομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich wenden an",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "rotao"
+    },
+    {
+      "id": "milao"
+    },
+    {
+      "id": "zitao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Απευθύνομαι** σε σας για μια πληροφορία.",
+      "de": "Ich **wende** mich für eine Information an Sie."
+    },
+    {
+      "el": "Πού μπορώ να **απευθυνθώ**;",
+      "de": "An wen kann ich mich **wenden**?"
+    },
+    {
+      "el": "Η διαφήμιση **απευθύνεται** σε νέους.",
+      "de": "Die Werbung **richtet** sich an junge Leute."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "απευθυν-",
+      "einmal": "απευθυνθ-"
+    },
+    "tip": "Endet auf **-ομαι**, der Aorist auf **-θηκα**: απευθύνομαι → απευθ**ύνθηκα**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "απευθύνομαι",
+          "απευθύνεσαι",
+          "απευθύνεται",
+          "απευθυνόμαστε",
+          "απευθύνεστε",
+          "απευθύνονται"
+        ],
+        "ich": "ich wende mich",
+        "el": "**Απευθύνομαι** σε σας για μια πληροφορία.",
+        "de": "Ich **wende** mich für eine Information an Sie."
+      },
+      "imperfekt": {
+        "forms": [
+          "απευθυνόμουν",
+          "απευθυνόσουν",
+          "απευθυνόταν",
+          "απευθυνόμασταν",
+          "απευθυνόσασταν",
+          "απευθύνονταν"
+        ],
+        "ich": "ich wandte mich (gerade / oft)",
+        "el": "Πάντα **απευθυνόμουν** στον καθηγητή μου.",
+        "de": "Ich **wandte** mich immer an meinen Lehrer."
+      },
+      "aorist": {
+        "forms": [
+          "απευθύνθηκα",
+          "απευθύνθηκες",
+          "απευθύνθηκε",
+          "απευθυνθήκαμε",
+          "απευθυνθήκατε",
+          "απευθύνθηκαν"
+        ],
+        "ich": "ich wandte mich (einmal)",
+        "el": "**Απευθύνθηκα** στην αστυνομία.",
+        "de": "Ich **habe** mich an die Polizei **gewandt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα απευθύνομαι",
+          "θα απευθύνεσαι",
+          "θα απευθύνεται",
+          "θα απευθυνόμαστε",
+          "θα απευθύνεστε",
+          "θα απευθύνονται"
+        ],
+        "ich": "ich werde mich (oft) wenden",
+        "el": "**Θα απευθύνομαι** πάντα σε σένα.",
+        "de": "Ich **werde** mich immer an dich **wenden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα απευθυνθώ",
+          "θα απευθυνθείς",
+          "θα απευθυνθεί",
+          "θα απευθυνθούμε",
+          "θα απευθυνθείτε",
+          "θα απευθυνθούν"
+        ],
+        "ich": "ich werde mich wenden",
+        "el": "**Θα απευθυνθώ** σε έναν δικηγόρο.",
+        "de": "Ich **werde** mich an einen Anwalt **wenden**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📨"
+}

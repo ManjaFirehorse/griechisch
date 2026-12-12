@@ -1,0 +1,115 @@
+{
+  "id": "antecho",
+  "greek": "αντέχω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "aushalten, ertragen",
+  "parts": [
+    {
+      "id": "echo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "mporo"
+    },
+    {
+      "id": "dynatos"
+    },
+    {
+      "id": "ypomoni"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **αντέχω** τη ζέστη.",
+      "de": "Ich **halte** die Hitze nicht **aus**."
+    },
+    {
+      "el": "Δεν **αντέχω** άλλο!",
+      "de": "Ich **kann** nicht mehr!"
+    },
+    {
+      "el": "Αυτά τα παπούτσια **αντέχουν** πολύ.",
+      "de": "Diese Schuhe **halten** viel **aus**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αντεχ-",
+      "einmal": "αντεξ-"
+    },
+    "tip": "**-χ-** wird **-ξ-**: αντέχω → **ά**ντεξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αντέχω",
+          "αντέχεις",
+          "αντέχει",
+          "αντέχουμε",
+          "αντέχετε",
+          "αντέχουν"
+        ],
+        "ich": "ich halte aus",
+        "el": "Δεν **αντέχω** τη ζέστη.",
+        "de": "Ich **halte** die Hitze nicht **aus**."
+      },
+      "imperfekt": {
+        "forms": [
+          "άντεχα",
+          "άντεχες",
+          "άντεχε",
+          "αντέχαμε",
+          "αντέχατε",
+          "άντεχαν"
+        ],
+        "ich": "ich hielt aus (gerade / oft)",
+        "el": "Δεν **άντεχα** τον θόρυβο.",
+        "de": "Ich **hielt** den Lärm nicht **aus**."
+      },
+      "aorist": {
+        "forms": [
+          "άντεξα",
+          "άντεξες",
+          "άντεξε",
+          "αντέξαμε",
+          "αντέξατε",
+          "άντεξαν"
+        ],
+        "ich": "ich hielt aus (einmal)",
+        "el": "**Άντεξα** τρεις ώρες στον ήλιο.",
+        "de": "Ich **habe** drei Stunden in der Sonne **ausgehalten**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αντέχω",
+          "θα αντέχεις",
+          "θα αντέχει",
+          "θα αντέχουμε",
+          "θα αντέχετε",
+          "θα αντέχουν"
+        ],
+        "ich": "ich werde (oft) aushalten",
+        "el": "**Θα αντέχω** το κρύο με αυτό το μπουφάν.",
+        "de": "Mit dieser Jacke **werde** ich die Kälte **aushalten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αντέξω",
+          "θα αντέξεις",
+          "θα αντέξει",
+          "θα αντέξουμε",
+          "θα αντέξετε",
+          "θα αντέξουν"
+        ],
+        "ich": "ich werde aushalten",
+        "el": "**Θα αντέξω** μέχρι το βράδυ.",
+        "de": "Ich **werde** bis zum Abend **durchhalten**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💪"
+}

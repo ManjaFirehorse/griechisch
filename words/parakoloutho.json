@@ -1,0 +1,115 @@
+{
+  "id": "parakoloutho",
+  "greek": "παρακολουθώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "verfolgen, zuschauen; (einen Kurs) besuchen",
+  "parts": [
+    {
+      "id": "akoloutho"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "vlepo"
+    },
+    {
+      "id": "koitazo"
+    },
+    {
+      "id": "prosecho"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Παρακολουθώ** μαθήματα ελληνικών.",
+      "de": "Ich **besuche** einen Griechischkurs."
+    },
+    {
+      "el": "**Παρακολουθείς** τις ειδήσεις;",
+      "de": "**Verfolgst** du die Nachrichten?"
+    },
+    {
+      "el": "Κάποιος μας **παρακολουθεί**.",
+      "de": "Jemand **beobachtet** uns."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "παρακολουθ-",
+      "einmal": "παρακολουθησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: παρακολουθώ → παρακολ**ού**θησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "παρακολουθώ",
+          "παρακολουθείς",
+          "παρακολουθεί",
+          "παρακολουθούμε",
+          "παρακολουθείτε",
+          "παρακολουθούν"
+        ],
+        "ich": "ich verfolge",
+        "el": "**Παρακολουθώ** μαθήματα ελληνικών.",
+        "de": "Ich **besuche** einen Griechischkurs."
+      },
+      "imperfekt": {
+        "forms": [
+          "παρακολουθούσα",
+          "παρακολουθούσες",
+          "παρακολουθούσε",
+          "παρακολουθούσαμε",
+          "παρακολουθούσατε",
+          "παρακολουθούσαν"
+        ],
+        "ich": "ich verfolgte (gerade / oft)",
+        "el": "Κάθε βράδυ **παρακολουθούσα** μια σειρά.",
+        "de": "Jeden Abend **schaute** ich eine Serie."
+      },
+      "aorist": {
+        "forms": [
+          "παρακολούθησα",
+          "παρακολούθησες",
+          "παρακολούθησε",
+          "παρακολουθήσαμε",
+          "παρακολουθήσατε",
+          "παρακολούθησαν"
+        ],
+        "ich": "ich verfolgte (einmal)",
+        "el": "Χθες **παρακολούθησα** τον αγώνα.",
+        "de": "Gestern **habe** ich das Spiel **verfolgt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα παρακολουθώ",
+          "θα παρακολουθείς",
+          "θα παρακολουθεί",
+          "θα παρακολουθούμε",
+          "θα παρακολουθείτε",
+          "θα παρακολουθούν"
+        ],
+        "ich": "ich werde (oft) verfolgen",
+        "el": "**Θα παρακολουθώ** το μάθημα κάθε Τρίτη.",
+        "de": "Ich **werde** den Kurs jeden Dienstag **besuchen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα παρακολουθήσω",
+          "θα παρακολουθήσεις",
+          "θα παρακολουθήσει",
+          "θα παρακολουθήσουμε",
+          "θα παρακολουθήσετε",
+          "θα παρακολουθήσουν"
+        ],
+        "ich": "ich werde verfolgen",
+        "el": "**Θα παρακολουθήσω** την παράσταση.",
+        "de": "Ich **werde** mir die Vorstellung **ansehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👀"
+}

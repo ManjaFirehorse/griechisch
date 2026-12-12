@@ -1,0 +1,42 @@
+{
+  "id": "klama",
+  "greek": "κλάμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Weinen",
+  "parts": [
+    {
+      "id": "klaio"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "klaio"
+    },
+    {
+      "id": "dakry"
+    },
+    {
+      "id": "gelio",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ακούω ένα **κλάμα**.",
+      "de": "Ich höre ein **Weinen**."
+    },
+    {
+      "el": "Έβαλε τα **κλάματα**.",
+      "de": "Sie fing an zu **weinen**."
+    },
+    {
+      "el": "Το **κλάμα** του μωρού με ξύπνησε.",
+      "de": "Das **Weinen** des Babys hat mich geweckt."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😭"
+}

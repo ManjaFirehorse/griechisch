@@ -295,8 +295,16 @@
   }
   function loadEntries() {
     if (!CFG.github_repo) return;
-    fetch("https://api.github.com/repos/" + CFG.github_repo + "/issues?state=open&per_page=100", { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    // GitHub gives at most 100 per page
+    function load(page, got) {
+      return fetch("https://api.github.com/repos/" + CFG.github_repo + "/issues?state=open&per_page=100&page=" + page, { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (issues) {
+          got = got.concat(issues);
+          return issues.length < 100 ? got : load(page + 1, got);
+        });
+    }
+    load(1, [])
       .then(function (issues) {
         pending = issues.filter(function (i) { return !i.pull_request; })
           .map(function (i) { return formWord(i.body); })

@@ -1,0 +1,112 @@
+{
+  "id": "enochlo",
+  "greek": "ενοχλώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "stören, belästigen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kourazo"
+    },
+    {
+      "id": "fasaria"
+    },
+    {
+      "id": "voithao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ενοχλώ**;",
+      "de": "**Störe** ich?"
+    },
+    {
+      "el": "Μην **ενοχλείτε**, παρακαλώ.",
+      "de": "Bitte nicht **stören**."
+    },
+    {
+      "el": "Με **ενοχλεί** ο θόρυβος.",
+      "de": "Der Lärm **stört** mich."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ενοχλ-",
+      "einmal": "ενοχλησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: ενοχλώ → εν**ό**χλησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ενοχλώ",
+          "ενοχλείς",
+          "ενοχλεί",
+          "ενοχλούμε",
+          "ενοχλείτε",
+          "ενοχλούν"
+        ],
+        "ich": "ich störe",
+        "el": "**Ενοχλώ**;",
+        "de": "**Störe** ich?"
+      },
+      "imperfekt": {
+        "forms": [
+          "ενοχλούσα",
+          "ενοχλούσες",
+          "ενοχλούσε",
+          "ενοχλούσαμε",
+          "ενοχλούσατε",
+          "ενοχλούσαν"
+        ],
+        "ich": "ich störte (gerade / oft)",
+        "el": "Δεν ήξερα ότι **ενοχλούσα**.",
+        "de": "Ich wusste nicht, dass ich **störte**."
+      },
+      "aorist": {
+        "forms": [
+          "ενόχλησα",
+          "ενόχλησες",
+          "ενόχλησε",
+          "ενοχλήσαμε",
+          "ενοχλήσατε",
+          "ενόχλησαν"
+        ],
+        "ich": "ich störte (einmal)",
+        "el": "Συγγνώμη που σε **ενόχλησα**.",
+        "de": "Entschuldige, dass ich dich **gestört habe**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ενοχλώ",
+          "θα ενοχλείς",
+          "θα ενοχλεί",
+          "θα ενοχλούμε",
+          "θα ενοχλείτε",
+          "θα ενοχλούν"
+        ],
+        "ich": "ich werde (oft) stören",
+        "el": "Δεν **θα** σε **ενοχλώ** πια.",
+        "de": "Ich **werde** dich nicht mehr **stören**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ενοχλήσω",
+          "θα ενοχλήσεις",
+          "θα ενοχλήσει",
+          "θα ενοχλήσουμε",
+          "θα ενοχλήσετε",
+          "θα ενοχλήσουν"
+        ],
+        "ich": "ich werde stören",
+        "el": "Δεν **θα** σας **ενοχλήσω** πολύ.",
+        "de": "Ich **werde** Sie nicht lange **stören**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🙉"
+}

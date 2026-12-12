@@ -1,0 +1,38 @@
+{
+  "id": "iremos",
+  "greek": "ήρεμος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "ruhig, gelassen (ήρεμος, ήρεμη, ήρεμο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "isychos"
+    },
+    {
+      "id": "siopilos"
+    },
+    {
+      "id": "nevrikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η θάλασσα είναι **ήρεμη** σήμερα.",
+      "de": "Das Meer ist heute **ruhig**."
+    },
+    {
+      "el": "Μείνε **ήρεμος**!",
+      "de": "Bleib **ruhig**!"
+    },
+    {
+      "el": "Είναι ένας **ήρεμος** άνθρωπος.",
+      "de": "Er ist ein **ruhiger** Mensch."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😌"
+}

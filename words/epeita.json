@@ -1,0 +1,38 @@
+{
+  "id": "epeita",
+  "greek": "έπειτα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "dann, danach",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ystera"
+    },
+    {
+      "id": "meta"
+    },
+    {
+      "id": "prota",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πρώτα τρώμε και **έπειτα** πίνουμε καφέ.",
+      "de": "Erst essen wir und **dann** trinken wir Kaffee."
+    },
+    {
+      "el": "**Έπειτα** πήγαμε στο σπίτι.",
+      "de": "**Danach** gingen wir nach Hause."
+    },
+    {
+      "el": "Και **έπειτα** τι έγινε;",
+      "de": "Und was ist **dann** passiert?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏭️"
+}

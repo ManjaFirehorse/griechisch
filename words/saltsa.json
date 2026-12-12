@@ -1,0 +1,41 @@
+{
+  "id": "saltsa",
+  "greek": "σάλτσα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Soße",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ntomata"
+    },
+    {
+      "id": "kokkinisto"
+    },
+    {
+      "id": "fagito"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **σάλτσα** είναι πολύ νόστιμη.",
+      "de": "Die **Soße** ist sehr lecker."
+    },
+    {
+      "el": "Θέλω μακαρόνια με **σάλτσα**.",
+      "de": "Ich möchte Nudeln mit **Soße**."
+    },
+    {
+      "el": "Φτιάχνω **σάλτσα** ντομάτας.",
+      "de": "Ich mache Tomaten**soße**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "klingt wie",
+    "text": "Salsa! Beide Wörter heißen „Soße“."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥫"
+}

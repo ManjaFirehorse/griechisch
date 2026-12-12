@@ -1,0 +1,41 @@
+{
+  "id": "enosi",
+  "greek": "ένωση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Vereinigung, die Union",
+  "parts": [
+    {
+      "id": "ena"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "syllogos"
+    },
+    {
+      "id": "omada"
+    },
+    {
+      "id": "mazi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η Ελλάδα είναι στην Ευρωπαϊκή **Ένωση**.",
+      "de": "Griechenland ist in der Europäischen **Union**."
+    },
+    {
+      "el": "Η **ένωση** έχει πολλά μέλη.",
+      "de": "Die **Vereinigung** hat viele Mitglieder."
+    },
+    {
+      "el": "Είναι μια **ένωση** καλλιτεχνών.",
+      "de": "Es ist eine **Vereinigung** von Künstlern."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🇪🇺"
+}

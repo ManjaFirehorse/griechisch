@@ -1,0 +1,38 @@
+{
+  "id": "aschimos",
+  "greek": "άσχημος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "hässlich, schlimm (άσχημος, άσχημη, άσχημο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kakos"
+    },
+    {
+      "id": "apaisios"
+    },
+    {
+      "id": "omorfos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το κτίριο είναι **άσχημο**.",
+      "de": "Das Gebäude ist **hässlich**."
+    },
+    {
+      "el": "Έχω **άσχημα** νέα.",
+      "de": "Ich habe **schlimme** Neuigkeiten."
+    },
+    {
+      "el": "Τι **άσχημος** καιρός!",
+      "de": "Was für ein **hässliches** Wetter!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👹"
+}

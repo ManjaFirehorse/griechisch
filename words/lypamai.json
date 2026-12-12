@@ -1,0 +1,116 @@
+{
+  "id": "lypamai",
+  "greek": "λυπάμαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "leidtun, traurig sein",
+  "parts": [
+    {
+      "id": "lypi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "syngnomi"
+    },
+    {
+      "id": "lypimenos"
+    },
+    {
+      "id": "chairomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Λυπάμαι** πολύ.",
+      "de": "Es **tut** mir sehr **leid**."
+    },
+    {
+      "el": "**Λυπάμαι**, δεν έχω χρόνο.",
+      "de": "**Tut** mir **leid**, ich habe keine Zeit."
+    },
+    {
+      "el": "**Λυπάται** για το λάθος της.",
+      "de": "Ihr Fehler **tut** ihr **leid**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "λυπ-",
+      "einmal": "λυπηθ-"
+    },
+    "tip": "Besondere Gruppe auf **-άμαι** (wie θυμάμαι). Aorist mit **-ηθηκα**: λυπ**ή**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "λυπάμαι",
+          "λυπάσαι",
+          "λυπάται",
+          "λυπόμαστε",
+          "λυπάστε",
+          "λυπούνται"
+        ],
+        "ich": "ich bin traurig",
+        "el": "**Λυπάμαι** πολύ.",
+        "de": "Es **tut** mir sehr **leid**."
+      },
+      "imperfekt": {
+        "forms": [
+          "λυπόμουν",
+          "λυπόσουν",
+          "λυπόταν",
+          "λυπόμασταν",
+          "λυπόσασταν",
+          "λυπούνταν"
+        ],
+        "ich": "ich war traurig (gerade / oft)",
+        "el": "**Λυπόμουν** που έφευγες.",
+        "de": "Ich **war traurig**, dass du gingst."
+      },
+      "aorist": {
+        "forms": [
+          "λυπήθηκα",
+          "λυπήθηκες",
+          "λυπήθηκε",
+          "λυπηθήκαμε",
+          "λυπηθήκατε",
+          "λυπήθηκαν"
+        ],
+        "ich": "ich war traurig (einmal)",
+        "el": "**Λυπήθηκα** όταν το άκουσα.",
+        "de": "Ich **war traurig**, als ich es hörte."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα λυπάμαι",
+          "θα λυπάσαι",
+          "θα λυπάται",
+          "θα λυπόμαστε",
+          "θα λυπάστε",
+          "θα λυπούνται"
+        ],
+        "ich": "ich werde (oft) traurig sein",
+        "el": "Δεν **θα λυπάμαι** γι' αυτό.",
+        "de": "Ich **werde** darüber nicht **traurig sein**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα λυπηθώ",
+          "θα λυπηθείς",
+          "θα λυπηθεί",
+          "θα λυπηθούμε",
+          "θα λυπηθείτε",
+          "θα λυπηθούν"
+        ],
+        "ich": "ich werde traurig sein",
+        "el": "**Θα λυπηθώ** αν δεν έρθεις.",
+        "de": "Ich **werde traurig sein**, wenn du nicht kommst."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🙏"
+}

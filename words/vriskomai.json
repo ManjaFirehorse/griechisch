@@ -1,0 +1,115 @@
+{
+  "id": "vriskomai",
+  "greek": "βρίσκομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich befinden, sein",
+  "parts": [
+    {
+      "id": "vrisko"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "eimai"
+    },
+    {
+      "id": "meno"
+    },
+    {
+      "id": "stekomai"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βρίσκομαι** στην Αθήνα.",
+      "de": "Ich **bin** in Athen."
+    },
+    {
+      "el": "Πού **βρίσκεται** το μουσείο;",
+      "de": "Wo **befindet** sich das Museum?"
+    },
+    {
+      "el": "Το ξενοδοχείο **βρίσκεται** στην παραλία.",
+      "de": "Das Hotel **liegt** am Strand."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βρισκ-",
+      "einmal": "βρεθ-"
+    },
+    "tip": "Unregelmäßig: **βρισκ-** wird **βρεθ-**: βρίσκομαι → βρ**έ**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βρίσκομαι",
+          "βρίσκεσαι",
+          "βρίσκεται",
+          "βρισκόμαστε",
+          "βρίσκεστε",
+          "βρίσκονται"
+        ],
+        "ich": "ich befinde mich",
+        "el": "**Βρίσκομαι** στην Αθήνα.",
+        "de": "Ich **bin** in Athen."
+      },
+      "imperfekt": {
+        "forms": [
+          "βρισκόμουν",
+          "βρισκόσουν",
+          "βρισκόταν",
+          "βρισκόμασταν",
+          "βρισκόσασταν",
+          "βρίσκονταν"
+        ],
+        "ich": "ich befand mich (gerade / oft)",
+        "el": "Τότε **βρισκόμουν** στο νησί.",
+        "de": "Damals **befand** ich mich auf der Insel."
+      },
+      "aorist": {
+        "forms": [
+          "βρέθηκα",
+          "βρέθηκες",
+          "βρέθηκε",
+          "βρεθήκαμε",
+          "βρεθήκατε",
+          "βρέθηκαν"
+        ],
+        "ich": "ich befand mich (einmal)",
+        "el": "Ξαφνικά **βρέθηκα** μόνη στον δρόμο.",
+        "de": "Plötzlich **fand** ich mich allein auf der Straße wieder."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βρίσκομαι",
+          "θα βρίσκεσαι",
+          "θα βρίσκεται",
+          "θα βρισκόμαστε",
+          "θα βρίσκεστε",
+          "θα βρίσκονται"
+        ],
+        "ich": "ich werde mich (oft) befinden",
+        "el": "Κάθε Αύγουστο **θα βρίσκομαι** στην Κρήτη.",
+        "de": "Jeden August **werde** ich auf Kreta **sein**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βρεθώ",
+          "θα βρεθείς",
+          "θα βρεθεί",
+          "θα βρεθούμε",
+          "θα βρεθείτε",
+          "θα βρεθούν"
+        ],
+        "ich": "ich werde mich befinden",
+        "el": "Αύριο **θα βρεθώ** με τη Μαρία.",
+        "de": "Morgen **werde** ich mich mit Maria **treffen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧭"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "merikoi",
+  "greek": "μερικοί",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "einige, ein paar (μερικοί, μερικές, μερικά)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kapoios"
+    },
+    {
+      "id": "ligos"
+    },
+    {
+      "id": "oloi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω **μερικά** μήλα.",
+      "de": "Ich möchte **ein paar** Äpfel."
+    },
+    {
+      "el": "**Μερικοί** φίλοι μου μένουν εδώ.",
+      "de": "**Einige** meiner Freunde wohnen hier."
+    },
+    {
+      "el": "Έμεινα **μερικές** μέρες στην Κρήτη.",
+      "de": "Ich blieb **ein paar** Tage auf Kreta."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🫐"
+}

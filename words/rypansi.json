@@ -1,0 +1,37 @@
+{
+  "id": "rypansi",
+  "greek": "ρύπανση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Verschmutzung",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "nefos"
+    },
+    {
+      "id": "skoupidia"
+    },
+    {
+      "id": "vromikos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **ρύπανση** είναι μεγάλο πρόβλημα.",
+      "de": "Die **Verschmutzung** ist ein großes Problem."
+    },
+    {
+      "el": "Στην πόλη υπάρχει πολλή **ρύπανση**.",
+      "de": "In der Stadt gibt es viel **Verschmutzung**."
+    },
+    {
+      "el": "Η **ρύπανση** της θάλασσας είναι κακή για τα ψάρια.",
+      "de": "Die **Verschmutzung** des Meeres ist schlecht für die Fische."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏭"
+}

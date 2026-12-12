@@ -2,6 +2,111 @@
   "id": "epistrefo",
   "greek": "επιστρέφω",
   "article": "",
-  "german": "zurückkehren",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "zurückkehren; zurückgeben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gyrizo"
+    },
+    {
+      "id": "erchomai"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Επιστρέφω** σπίτι στις έξι.",
+      "de": "Ich **komme** um sechs nach Hause **zurück**."
+    },
+    {
+      "el": "Πότε **επιστρέφεις** από τις διακοπές;",
+      "de": "Wann **kommst** du aus dem Urlaub **zurück**?"
+    },
+    {
+      "el": "Πρέπει να **επιστρέψω** το βιβλίο.",
+      "de": "Ich muss das Buch **zurückgeben**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "επιστρεφ-",
+      "einmal": "επιστρεψ-"
+    },
+    "tip": "**-φ-** wird **-ψ-**. In der Vergangenheit: επ**έ**στρεφα, επ**έ**στρεψα, aber επιστρέψαμε.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "επιστρέφω",
+          "επιστρέφεις",
+          "επιστρέφει",
+          "επιστρέφουμε",
+          "επιστρέφετε",
+          "επιστρέφουν"
+        ],
+        "ich": "ich kehre zurück",
+        "el": "**Επιστρέφω** σπίτι στις έξι.",
+        "de": "Ich **komme** um sechs nach Hause **zurück**."
+      },
+      "imperfekt": {
+        "forms": [
+          "επέστρεφα",
+          "επέστρεφες",
+          "επέστρεφε",
+          "επιστρέφαμε",
+          "επιστρέφατε",
+          "επέστρεφαν"
+        ],
+        "ich": "ich kehrte zurück (gerade / oft)",
+        "el": "**Επέστρεφα** πάντα αργά.",
+        "de": "Ich **kam** immer spät **zurück**."
+      },
+      "aorist": {
+        "forms": [
+          "επέστρεψα",
+          "επέστρεψες",
+          "επέστρεψε",
+          "επιστρέψαμε",
+          "επιστρέψατε",
+          "επέστρεψαν"
+        ],
+        "ich": "ich kehrte zurück (einmal)",
+        "el": "**Επέστρεψα** χθες από την Αθήνα.",
+        "de": "Ich **bin** gestern aus Athen **zurückgekommen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα επιστρέφω",
+          "θα επιστρέφεις",
+          "θα επιστρέφει",
+          "θα επιστρέφουμε",
+          "θα επιστρέφετε",
+          "θα επιστρέφουν"
+        ],
+        "ich": "ich werde (oft) zurückkehren",
+        "el": "**Θα επιστρέφω** κάθε Παρασκευή.",
+        "de": "Ich **werde** jeden Freitag **zurückkommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα επιστρέψω",
+          "θα επιστρέψεις",
+          "θα επιστρέψει",
+          "θα επιστρέψουμε",
+          "θα επιστρέψετε",
+          "θα επιστρέψουν"
+        ],
+        "ich": "ich werde zurückkehren",
+        "el": "**Θα επιστρέψω** αύριο.",
+        "de": "Ich **werde** morgen **zurückkommen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "↩️"
 }

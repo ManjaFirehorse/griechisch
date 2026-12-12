@@ -1,0 +1,41 @@
+{
+  "id": "koino",
+  "greek": "κοινό",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Publikum",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "akroatis"
+    },
+    {
+      "id": "theatis"
+    },
+    {
+      "id": "kosmos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **κοινό** χειροκροτεί.",
+      "de": "Das **Publikum** klatscht."
+    },
+    {
+      "el": "Ο τραγουδιστής μιλάει στο **κοινό**.",
+      "de": "Der Sänger spricht zum **Publikum**."
+    },
+    {
+      "el": "Η συναυλία είχε πολύ **κοινό**.",
+      "de": "Das Konzert hatte viel **Publikum**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "κοινός heißt „gemeinsam“: Das **κοινό** sind alle, die gemeinsam zuschauen. Auch: **κοινοί** φίλοι = gemeinsame Freunde."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👏"
+}

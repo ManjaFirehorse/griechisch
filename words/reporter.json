@@ -1,0 +1,37 @@
+{
+  "id": "reporter",
+  "greek": "ρεπόρτερ",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Reporter, die Reporterin (ο/η ρεπόρτερ)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dimosiografos"
+    },
+    {
+      "id": "synentevxi"
+    },
+    {
+      "id": "eidisi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **ρεπόρτερ** κάνει μια ερώτηση.",
+      "de": "Der **Reporter** stellt eine Frage."
+    },
+    {
+      "el": "Η **ρεπόρτερ** μιλάει με τον τραγουδιστή.",
+      "de": "Die **Reporterin** spricht mit dem Sänger."
+    },
+    {
+      "el": "Θέλω να γίνω **ρεπόρτερ**.",
+      "de": "Ich möchte **Reporterin** werden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎤"
+}

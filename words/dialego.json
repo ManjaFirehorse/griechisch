@@ -1,0 +1,111 @@
+{
+  "id": "dialego",
+  "greek": "διαλέγω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "auswählen, aussuchen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "apofasizo"
+    },
+    {
+      "id": "pairno"
+    },
+    {
+      "id": "epilogi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Διαλέγω** το κόκκινο.",
+      "de": "Ich **nehme** das rote."
+    },
+    {
+      "el": "Ποιο **διαλέγεις**;",
+      "de": "Welches **wählst** du?"
+    },
+    {
+      "el": "**Διάλεξε** ένα χρώμα!",
+      "de": "**Such** dir eine Farbe **aus**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "διαλεγ-",
+      "einmal": "διαλεξ-"
+    },
+    "tip": "**-γ-** wird **-ξ-**: διαλέγω → δι**ά**λεξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "διαλέγω",
+          "διαλέγεις",
+          "διαλέγει",
+          "διαλέγουμε",
+          "διαλέγετε",
+          "διαλέγουν"
+        ],
+        "ich": "ich wähle aus",
+        "el": "**Διαλέγω** το κόκκινο.",
+        "de": "Ich **nehme** das rote."
+      },
+      "imperfekt": {
+        "forms": [
+          "διάλεγα",
+          "διάλεγες",
+          "διάλεγε",
+          "διαλέγαμε",
+          "διαλέγατε",
+          "διάλεγαν"
+        ],
+        "ich": "ich wählte aus (gerade / oft)",
+        "el": "Πάντα **διάλεγα** την ίδια πίτσα.",
+        "de": "Ich **wählte** immer dieselbe Pizza."
+      },
+      "aorist": {
+        "forms": [
+          "διάλεξα",
+          "διάλεξες",
+          "διάλεξε",
+          "διαλέξαμε",
+          "διαλέξατε",
+          "διάλεξαν"
+        ],
+        "ich": "ich wählte aus (einmal)",
+        "el": "**Διάλεξα** ένα δώρο για σένα.",
+        "de": "Ich **habe** ein Geschenk für dich **ausgesucht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα διαλέγω",
+          "θα διαλέγεις",
+          "θα διαλέγει",
+          "θα διαλέγουμε",
+          "θα διαλέγετε",
+          "θα διαλέγουν"
+        ],
+        "ich": "ich werde (oft) auswählen",
+        "el": "Εγώ **θα διαλέγω** τη μουσική.",
+        "de": "Ich **werde** immer die Musik **aussuchen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα διαλέξω",
+          "θα διαλέξεις",
+          "θα διαλέξει",
+          "θα διαλέξουμε",
+          "θα διαλέξετε",
+          "θα διαλέξουν"
+        ],
+        "ich": "ich werde auswählen",
+        "el": "**Θα διαλέξω** ένα ωραίο ρούχο.",
+        "de": "Ich **werde** ein schönes Kleidungsstück **aussuchen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👉"
+}

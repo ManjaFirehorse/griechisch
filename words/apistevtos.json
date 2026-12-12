@@ -1,0 +1,41 @@
+{
+  "id": "apistevtos",
+  "greek": "απίστευτος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "unglaublich (απίστευτος, απίστευτη, απίστευτο)",
+  "parts": [
+    {
+      "id": "pistevo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "katapliktikos"
+    },
+    {
+      "id": "tromeros"
+    },
+    {
+      "id": "periergos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **απίστευτο**!",
+      "de": "Es ist **unglaublich**!"
+    },
+    {
+      "el": "Μου είπε μια **απίστευτη** ιστορία.",
+      "de": "Er hat mir eine **unglaubliche** Geschichte erzählt."
+    },
+    {
+      "el": "Έχεις **απίστευτη** τύχη.",
+      "de": "Du hast **unglaubliches** Glück."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤯"
+}

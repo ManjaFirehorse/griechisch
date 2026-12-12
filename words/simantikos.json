@@ -1,0 +1,42 @@
+{
+  "id": "simantikos",
+  "greek": "σημαντικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "wichtig, bedeutend (σημαντικός, σημαντική, σημαντικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "simainei"
+    },
+    {
+      "id": "aparaititos"
+    },
+    {
+      "id": "asimantos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτό είναι πολύ **σημαντικό**.",
+      "de": "Das ist sehr **wichtig**."
+    },
+    {
+      "el": "Έχω μια **σημαντική** ερώτηση.",
+      "de": "Ich habe eine **wichtige** Frage."
+    },
+    {
+      "el": "Είναι **σημαντικός** καλλιτέχνης.",
+      "de": "Er ist ein **bedeutender** Künstler."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "σήμα (Zeichen) steckt in **Semant**ik, der Lehre von der Bedeutung."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "❗"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "monacha",
+  "greek": "μονάχα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "nur, bloß",
+  "parts": [
+    {
+      "id": "mono"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "mono"
+    },
+    {
+      "id": "schedon"
+    },
+    {
+      "id": "episis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **μονάχα** πέντε ευρώ.",
+      "de": "Ich habe **nur** fünf Euro."
+    },
+    {
+      "el": "**Μονάχα** εσύ με καταλαβαίνεις.",
+      "de": "**Nur** du verstehst mich."
+    },
+    {
+      "el": "Θέλω **μονάχα** λίγο νερό.",
+      "de": "Ich möchte **bloß** ein bisschen Wasser."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "☝️"
+}

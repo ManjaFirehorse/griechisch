@@ -1,0 +1,112 @@
+{
+  "id": "trecho",
+  "greek": "τρέχω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "laufen, rennen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "perpatao"
+    },
+    {
+      "id": "athlitis"
+    },
+    {
+      "id": "stekomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Τρέχω** κάθε πρωί.",
+      "de": "Ich **laufe** jeden Morgen."
+    },
+    {
+      "el": "Γιατί **τρέχεις**; Έχουμε ώρα.",
+      "de": "Warum **rennst** du? Wir haben Zeit."
+    },
+    {
+      "el": "Ο σκύλος **τρέχει** στην παραλία.",
+      "de": "Der Hund **rennt** am Strand."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "τρεχ-",
+      "einmal": "τρεξ-"
+    },
+    "tip": "**-χ-** wird **-ξ-**: τρέχω → **έ**τρεξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "τρέχω",
+          "τρέχεις",
+          "τρέχει",
+          "τρέχουμε",
+          "τρέχετε",
+          "τρέχουν"
+        ],
+        "ich": "ich laufe",
+        "el": "**Τρέχω** κάθε πρωί.",
+        "de": "Ich **laufe** jeden Morgen."
+      },
+      "imperfekt": {
+        "forms": [
+          "έτρεχα",
+          "έτρεχες",
+          "έτρεχε",
+          "τρέχαμε",
+          "τρέχατε",
+          "έτρεχαν"
+        ],
+        "ich": "ich lief (gerade / oft)",
+        "el": "Παλιά **έτρεχα** πολύ γρήγορα.",
+        "de": "Früher **lief** ich sehr schnell."
+      },
+      "aorist": {
+        "forms": [
+          "έτρεξα",
+          "έτρεξες",
+          "έτρεξε",
+          "τρέξαμε",
+          "τρέξατε",
+          "έτρεξαν"
+        ],
+        "ich": "ich lief (einmal)",
+        "el": "Χθες **έτρεξα** δέκα χιλιόμετρα.",
+        "de": "Gestern **bin** ich zehn Kilometer **gelaufen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα τρέχω",
+          "θα τρέχεις",
+          "θα τρέχει",
+          "θα τρέχουμε",
+          "θα τρέχετε",
+          "θα τρέχουν"
+        ],
+        "ich": "ich werde (oft) laufen",
+        "el": "**Θα τρέχω** δύο φορές την εβδομάδα.",
+        "de": "Ich **werde** zweimal pro Woche **laufen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα τρέξω",
+          "θα τρέξεις",
+          "θα τρέξει",
+          "θα τρέξουμε",
+          "θα τρέξετε",
+          "θα τρέξουν"
+        ],
+        "ich": "ich werde laufen",
+        "el": "**Θα τρέξω** για το λεωφορείο.",
+        "de": "Ich **werde** zum Bus **rennen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏃"
+}

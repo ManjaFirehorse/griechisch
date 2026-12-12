@@ -1,0 +1,111 @@
+{
+  "id": "kylao",
+  "greek": "κυλάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "rollen; fließen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "trecho"
+    },
+    {
+      "id": "pefto"
+    },
+    {
+      "id": "kyklos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κυλάω** την μπάλα στο παιδί.",
+      "de": "Ich **rolle** den Ball zum Kind."
+    },
+    {
+      "el": "Η μπάλα **κυλάει** στον δρόμο.",
+      "de": "Der Ball **rollt** auf die Straße."
+    },
+    {
+      "el": "Το νερό **κυλάει** στο ποτάμι.",
+      "de": "Das Wasser **fließt** im Fluss."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κυλα-",
+      "einmal": "κυλησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): κυλάω → κ**ύ**λησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κυλάω",
+          "κυλάς",
+          "κυλάει",
+          "κυλάμε",
+          "κυλάτε",
+          "κυλάνε"
+        ],
+        "ich": "ich rolle",
+        "el": "**Κυλάω** την μπάλα στο παιδί.",
+        "de": "Ich **rolle** den Ball zum Kind."
+      },
+      "imperfekt": {
+        "forms": [
+          "κυλούσα",
+          "κυλούσες",
+          "κυλούσε",
+          "κυλούσαμε",
+          "κυλούσατε",
+          "κυλούσαν"
+        ],
+        "ich": "ich rollte (gerade / oft)",
+        "el": "**Κυλούσα** το βαρέλι αργά.",
+        "de": "Ich **rollte** das Fass langsam."
+      },
+      "aorist": {
+        "forms": [
+          "κύλησα",
+          "κύλησες",
+          "κύλησε",
+          "κυλήσαμε",
+          "κυλήσατε",
+          "κύλησαν"
+        ],
+        "ich": "ich rollte (einmal)",
+        "el": "**Κύλησα** από το κρεβάτι!",
+        "de": "Ich **bin** aus dem Bett **gerollt**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κυλάω",
+          "θα κυλάς",
+          "θα κυλάει",
+          "θα κυλάμε",
+          "θα κυλάτε",
+          "θα κυλάνε"
+        ],
+        "ich": "ich werde (oft) rollen",
+        "el": "**Θα κυλάω** τη βαλίτσα μέχρι το αεροδρόμιο.",
+        "de": "Ich **werde** den Koffer bis zum Flughafen **rollen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κυλήσω",
+          "θα κυλήσεις",
+          "θα κυλήσει",
+          "θα κυλήσουμε",
+          "θα κυλήσετε",
+          "θα κυλήσουν"
+        ],
+        "ich": "ich werde rollen",
+        "el": "**Θα κυλήσω** την μπάλα σε σένα.",
+        "de": "Ich **werde** den Ball zu dir **rollen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🛞"
+}

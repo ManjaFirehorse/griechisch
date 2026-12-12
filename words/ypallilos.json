@@ -1,0 +1,38 @@
+{
+  "id": "ypallilos",
+  "greek": "υπάλληλος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Angestellte, die Angestellte (ο/η υπάλληλος)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "etaireia"
+    },
+    {
+      "id": "grafeio"
+    },
+    {
+      "id": "afentiko",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι **υπάλληλος** σε μια τράπεζα.",
+      "de": "Ich bin **Angestellte** bei einer Bank."
+    },
+    {
+      "el": "Ο **υπάλληλος** είναι πολύ ευγενικός.",
+      "de": "Der **Angestellte** ist sehr höflich."
+    },
+    {
+      "el": "Η εταιρεία έχει πενήντα **υπαλλήλους**.",
+      "de": "Die Firma hat fünfzig **Angestellte**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧑‍💼"
+}

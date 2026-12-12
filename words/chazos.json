@@ -1,0 +1,38 @@
+{
+  "id": "chazos",
+  "greek": "χαζός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "dumm, doof (χαζός, χαζή, χαζό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ilithios"
+    },
+    {
+      "id": "trelos"
+    },
+    {
+      "id": "exypnos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν είμαι **χαζός**!",
+      "de": "Ich bin nicht **dumm**!"
+    },
+    {
+      "el": "Τι **χαζή** ερώτηση!",
+      "de": "Was für eine **dumme** Frage!"
+    },
+    {
+      "el": "Είδαμε μια **χαζή** ταινία.",
+      "de": "Wir haben einen **doofen** Film gesehen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🙃"
+}

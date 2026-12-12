@@ -1,0 +1,44 @@
+{
+  "id": "alli-fora",
+  "greek": "άλλη φορά",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "ein andermal; beim nächsten Mal",
+  "parts": [
+    {
+      "id": "allos"
+    },
+    {
+      "id": "fora"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "argotera"
+    },
+    {
+      "id": "avrio"
+    },
+    {
+      "id": "kathe-fora"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Όχι σήμερα, **άλλη φορά**.",
+      "de": "Nicht heute, **ein andermal**."
+    },
+    {
+      "el": "Την **άλλη φορά** θα έρθω μαζί σας.",
+      "de": "**Nächstes Mal** komme ich mit euch."
+    },
+    {
+      "el": "**Άλλη φορά** να προσέχεις!",
+      "de": "Pass **das nächste Mal** auf!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗓️"
+}

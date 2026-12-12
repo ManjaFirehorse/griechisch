@@ -1,0 +1,112 @@
+{
+  "id": "thymamai",
+  "greek": "θυμάμαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich erinnern",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mnimi"
+    },
+    {
+      "id": "xero"
+    },
+    {
+      "id": "xechnao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **θυμάμαι** το όνομά του.",
+      "de": "Ich **erinnere** mich nicht an seinen Namen."
+    },
+    {
+      "el": "Με **θυμάσαι**;",
+      "de": "**Erinnerst** du dich an mich?"
+    },
+    {
+      "el": "**Θυμάμαι** εκείνο το καλοκαίρι.",
+      "de": "Ich **erinnere** mich an jenen Sommer."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "θυμ-",
+      "einmal": "θυμηθ-"
+    },
+    "tip": "Besondere Gruppe auf **-άμαι** (wie κοιμάμαι, λυπάμαι). Aorist mit **-ηθηκα**: θυμ**ή**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "θυμάμαι",
+          "θυμάσαι",
+          "θυμάται",
+          "θυμόμαστε",
+          "θυμάστε",
+          "θυμούνται"
+        ],
+        "ich": "ich erinnere mich",
+        "el": "Δεν **θυμάμαι** το όνομά του.",
+        "de": "Ich **erinnere** mich nicht an seinen Namen."
+      },
+      "imperfekt": {
+        "forms": [
+          "θυμόμουν",
+          "θυμόσουν",
+          "θυμόταν",
+          "θυμόμασταν",
+          "θυμόσασταν",
+          "θυμούνταν"
+        ],
+        "ich": "ich erinnerte mich (gerade / oft)",
+        "el": "Δεν **θυμόμουν** τίποτα.",
+        "de": "Ich **erinnerte** mich an nichts."
+      },
+      "aorist": {
+        "forms": [
+          "θυμήθηκα",
+          "θυμήθηκες",
+          "θυμήθηκε",
+          "θυμηθήκαμε",
+          "θυμηθήκατε",
+          "θυμήθηκαν"
+        ],
+        "ich": "ich erinnerte mich (einmal)",
+        "el": "Τώρα το **θυμήθηκα**!",
+        "de": "Jetzt ist es mir wieder **eingefallen**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα θυμάμαι",
+          "θα θυμάσαι",
+          "θα θυμάται",
+          "θα θυμόμαστε",
+          "θα θυμάστε",
+          "θα θυμούνται"
+        ],
+        "ich": "ich werde mich (oft) erinnern",
+        "el": "**Θα** σε **θυμάμαι** πάντα.",
+        "de": "Ich **werde** mich immer an dich **erinnern**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα θυμηθώ",
+          "θα θυμηθείς",
+          "θα θυμηθεί",
+          "θα θυμηθούμε",
+          "θα θυμηθείτε",
+          "θα θυμηθούν"
+        ],
+        "ich": "ich werde mich erinnern",
+        "el": "**Θα** το **θυμηθώ** αύριο.",
+        "de": "Morgen **wird** es mir **einfallen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💭"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ystera",
+  "greek": "ύστερα",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "danach, dann",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "meta"
+    },
+    {
+      "id": "epeita"
+    },
+    {
+      "id": "prota",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τρώω και **ύστερα** φεύγω.",
+      "de": "Ich esse und **danach** gehe ich."
+    },
+    {
+      "el": "Πρώτα η δουλειά, **ύστερα** ο καφές.",
+      "de": "Erst die Arbeit, **dann** der Kaffee."
+    },
+    {
+      "el": "**Ύστερα** από δύο μέρες γύρισε.",
+      "de": "**Nach** zwei Tagen kam er zurück."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "➡️"
+}

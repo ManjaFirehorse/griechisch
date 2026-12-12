@@ -1,0 +1,37 @@
+{
+  "id": "foititis",
+  "greek": "φοιτητής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Student",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mathitis"
+    },
+    {
+      "id": "spoudazo"
+    },
+    {
+      "id": "kathigitis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι **φοιτητής** στην Αθήνα.",
+      "de": "Ich bin **Student** in Athen."
+    },
+    {
+      "el": "Οι **φοιτητές** έχουν σήμερα μάθημα.",
+      "de": "Die **Studenten** haben heute Unterricht."
+    },
+    {
+      "el": "Ο **φοιτητής** διαβάζει στη βιβλιοθήκη.",
+      "de": "Der **Student** lernt in der Bibliothek."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎒"
+}

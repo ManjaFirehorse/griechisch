@@ -1,0 +1,38 @@
+{
+  "id": "chora",
+  "greek": "χώρα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Land",
+  "gender_note": "Achtung: im Deutschen „das Land“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "topos"
+    },
+    {
+      "id": "poli"
+    },
+    {
+      "id": "sto-exoteriko"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Από ποια **χώρα** είσαι;",
+      "de": "Aus welchem **Land** kommst du?"
+    },
+    {
+      "el": "Η Ελλάδα είναι μια όμορφη **χώρα**.",
+      "de": "Griechenland ist ein schönes **Land**."
+    },
+    {
+      "el": "Θέλω να δω πολλές **χώρες**.",
+      "de": "Ich möchte viele **Länder** sehen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌐"
+}

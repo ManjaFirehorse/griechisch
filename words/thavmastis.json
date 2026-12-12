@@ -1,0 +1,41 @@
+{
+  "id": "thavmastis",
+  "greek": "θαυμαστής",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Fan, der Bewunderer",
+  "parts": [
+    {
+      "id": "thavma"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "koino"
+    },
+    {
+      "id": "diasimos"
+    },
+    {
+      "id": "agapao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι μεγάλος **θαυμαστής** σου!",
+      "de": "Ich bin ein großer **Fan** von dir!"
+    },
+    {
+      "el": "Οι **θαυμαστές** περιμένουν έξω.",
+      "de": "Die **Fans** warten draußen."
+    },
+    {
+      "el": "Η τραγουδίστρια έχει πολλούς **θαυμαστές**.",
+      "de": "Die Sängerin hat viele **Fans**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤩"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "diskadiko",
+  "greek": "δισκάδικο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Plattenladen",
+  "gender_note": "Achtung: im Deutschen „der Plattenladen“.",
+  "parts": [
+    {
+      "id": "diskos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "magazi"
+    },
+    {
+      "id": "mousiki"
+    },
+    {
+      "id": "diskos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **δισκάδικο** έχει παλιούς δίσκους.",
+      "de": "Der **Plattenladen** hat alte Platten."
+    },
+    {
+      "el": "Δουλεύω σε ένα **δισκάδικο**.",
+      "de": "Ich arbeite in einem **Plattenladen**."
+    },
+    {
+      "el": "Πάμε στο **δισκάδικο**;",
+      "de": "Gehen wir in den **Plattenladen**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "**-άδικο** macht aus einer Ware ein Geschäft: ψαράδικο = Fischladen, σουβλατζίδικο = Souvlakibude."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💿"
+}

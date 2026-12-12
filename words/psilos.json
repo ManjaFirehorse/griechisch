@@ -1,0 +1,38 @@
+{
+  "id": "psilos",
+  "greek": "ψηλός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "groß (Menschen), hoch (ψηλός, ψηλή, ψηλό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "megalos"
+    },
+    {
+      "id": "vouno"
+    },
+    {
+      "id": "kontos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο αδελφός μου είναι **ψηλός**.",
+      "de": "Mein Bruder ist **groß**."
+    },
+    {
+      "el": "Είναι ένα **ψηλό** κτίριο.",
+      "de": "Es ist ein **hohes** Gebäude."
+    },
+    {
+      "el": "Είσαι πιο **ψηλή** από μένα.",
+      "de": "Du bist **größer** als ich."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🦒"
+}

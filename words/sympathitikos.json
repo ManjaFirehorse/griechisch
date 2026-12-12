@@ -1,0 +1,42 @@
+{
+  "id": "sympathitikos",
+  "greek": "συμπαθητικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "sympathisch, nett (συμπαθητικός, συμπαθητική, συμπαθητικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "filikos"
+    },
+    {
+      "id": "evgenikos"
+    },
+    {
+      "id": "antipathitikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο νέος γείτονας είναι **συμπαθητικός**.",
+      "de": "Der neue Nachbar ist **sympathisch**."
+    },
+    {
+      "el": "Έχει μια **συμπαθητική** φίλη.",
+      "de": "Er hat eine **nette** Freundin."
+    },
+    {
+      "el": "Είναι ένα **συμπαθητικό** μαγαζί.",
+      "de": "Es ist ein **netter** Laden."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**sympath**isch: συν (mit) + πάθος (Gefühl), also „mitfühlend“."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😊"
+}

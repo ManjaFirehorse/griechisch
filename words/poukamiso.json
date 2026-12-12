@@ -1,0 +1,37 @@
+{
+  "id": "poukamiso",
+  "greek": "πουκάμισο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Hemd",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "roucho"
+    },
+    {
+      "id": "mplouza"
+    },
+    {
+      "id": "forao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Φοράει άσπρο **πουκάμισο**.",
+      "de": "Er trägt ein weißes **Hemd**."
+    },
+    {
+      "el": "Αυτό το **πουκάμισο** μου αρέσει.",
+      "de": "Dieses **Hemd** gefällt mir."
+    },
+    {
+      "el": "Το **πουκάμισο** είναι μικρό.",
+      "de": "Das **Hemd** ist zu klein."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👔"
+}

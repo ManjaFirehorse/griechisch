@@ -1,0 +1,37 @@
+{
+  "id": "roucho",
+  "greek": "ρούχο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Kleidungsstück (meist Mehrzahl: τα ρούχα = die Kleidung)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "poukamiso"
+    },
+    {
+      "id": "ntynomai"
+    },
+    {
+      "id": "forao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πλένω τα **ρούχα**.",
+      "de": "Ich wasche die **Wäsche**."
+    },
+    {
+      "el": "Αγόρασα καινούργια **ρούχα**.",
+      "de": "Ich habe neue **Kleidung** gekauft."
+    },
+    {
+      "el": "Αυτό το **ρούχο** είναι ακριβό.",
+      "de": "Dieses **Kleidungsstück** ist teuer."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👗"
+}

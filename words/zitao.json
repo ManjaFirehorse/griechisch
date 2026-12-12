@@ -1,0 +1,112 @@
+{
+  "id": "zitao",
+  "greek": "ζητάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "verlangen, bitten um; suchen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "rotao"
+    },
+    {
+      "id": "thelo"
+    },
+    {
+      "id": "dino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ζητάω** τον λογαριασμό.",
+      "de": "Ich **bitte** um die Rechnung."
+    },
+    {
+      "el": "Μου **ζήτησε** βοήθεια.",
+      "de": "Sie hat mich um Hilfe **gebeten**."
+    },
+    {
+      "el": "Τι **ζητάτε**, παρακαλώ;",
+      "de": "Was **möchten** Sie, bitte?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ζητα-",
+      "einmal": "ζητησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): ζητάω → ζ**ή**τησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ζητάω",
+          "ζητάς",
+          "ζητάει",
+          "ζητάμε",
+          "ζητάτε",
+          "ζητάνε"
+        ],
+        "ich": "ich bitte",
+        "el": "**Ζητάω** τον λογαριασμό.",
+        "de": "Ich **bitte** um die Rechnung."
+      },
+      "imperfekt": {
+        "forms": [
+          "ζητούσα",
+          "ζητούσες",
+          "ζητούσε",
+          "ζητούσαμε",
+          "ζητούσατε",
+          "ζητούσαν"
+        ],
+        "ich": "ich bat (gerade / oft)",
+        "el": "Μικρός **ζητούσα** πάντα παγωτό.",
+        "de": "Als Kind **bat** ich immer um Eis."
+      },
+      "aorist": {
+        "forms": [
+          "ζήτησα",
+          "ζήτησες",
+          "ζήτησε",
+          "ζητήσαμε",
+          "ζητήσατε",
+          "ζήτησαν"
+        ],
+        "ich": "ich bat (einmal)",
+        "el": "**Ζήτησα** συγγνώμη.",
+        "de": "Ich **habe** um Entschuldigung **gebeten**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ζητάω",
+          "θα ζητάς",
+          "θα ζητάει",
+          "θα ζητάμε",
+          "θα ζητάτε",
+          "θα ζητάνε"
+        ],
+        "ich": "ich werde (oft) bitten",
+        "el": "Δεν **θα** σου **ζητάω** χρήματα.",
+        "de": "Ich **werde** dich nicht mehr um Geld **bitten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ζητήσω",
+          "θα ζητήσεις",
+          "θα ζητήσει",
+          "θα ζητήσουμε",
+          "θα ζητήσετε",
+          "θα ζητήσουν"
+        ],
+        "ich": "ich werde bitten",
+        "el": "**Θα ζητήσω** έναν χάρτη.",
+        "de": "Ich **werde** um eine Karte **bitten**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🙋"
+}

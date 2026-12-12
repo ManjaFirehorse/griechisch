@@ -1,0 +1,38 @@
+{
+  "id": "vathmos",
+  "greek": "βαθμός",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Note; der Grad",
+  "gender_note": "Achtung: im Deutschen „die Note“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "scholeio"
+    },
+    {
+      "id": "exetasi"
+    },
+    {
+      "id": "thermokrasia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πήρα καλό **βαθμό** στα ελληνικά.",
+      "de": "Ich habe eine gute **Note** in Griechisch bekommen."
+    },
+    {
+      "el": "Έχει τριάντα **βαθμούς** σήμερα.",
+      "de": "Heute sind es dreißig **Grad**."
+    },
+    {
+      "el": "Ο **βαθμός** μου είναι δέκα.",
+      "de": "Meine **Note** ist eine Zehn."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌡️"
+}

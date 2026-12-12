@@ -1,0 +1,116 @@
+{
+  "id": "tromazo",
+  "greek": "τρομάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "erschrecken",
+  "parts": [
+    {
+      "id": "tromos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "fovamai"
+    },
+    {
+      "id": "fovos"
+    },
+    {
+      "id": "iremo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Τρομάζω** εύκολα.",
+      "de": "Ich **erschrecke** leicht."
+    },
+    {
+      "el": "Με **τρόμαξες**!",
+      "de": "Du hast mich **erschreckt**!"
+    },
+    {
+      "el": "Ο θόρυβος **τρομάζει** τη γάτα.",
+      "de": "Der Lärm **erschreckt** die Katze."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "τρομαζ-",
+      "einmal": "τρομαξ-"
+    },
+    "tip": "Achtung: **-ζ-** wird hier **-ξ-**: τρομάζω → τρ**ό**μαξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "τρομάζω",
+          "τρομάζεις",
+          "τρομάζει",
+          "τρομάζουμε",
+          "τρομάζετε",
+          "τρομάζουν"
+        ],
+        "ich": "ich erschrecke",
+        "el": "**Τρομάζω** εύκολα.",
+        "de": "Ich **erschrecke** leicht."
+      },
+      "imperfekt": {
+        "forms": [
+          "τρόμαζα",
+          "τρόμαζες",
+          "τρόμαζε",
+          "τρομάζαμε",
+          "τρομάζατε",
+          "τρόμαζαν"
+        ],
+        "ich": "ich erschrak (gerade / oft)",
+        "el": "Μικρή **τρόμαζα** με τους σκύλους.",
+        "de": "Als Kind **erschrak** ich vor Hunden."
+      },
+      "aorist": {
+        "forms": [
+          "τρόμαξα",
+          "τρόμαξες",
+          "τρόμαξε",
+          "τρομάξαμε",
+          "τρομάξατε",
+          "τρόμαξαν"
+        ],
+        "ich": "ich erschrak (einmal)",
+        "el": "**Τρόμαξα** πολύ!",
+        "de": "Ich **bin** sehr **erschrocken**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα τρομάζω",
+          "θα τρομάζεις",
+          "θα τρομάζει",
+          "θα τρομάζουμε",
+          "θα τρομάζετε",
+          "θα τρομάζουν"
+        ],
+        "ich": "ich werde (oft) erschrecken",
+        "el": "Δεν **θα τρομάζω** πια.",
+        "de": "Ich **werde** nicht mehr **erschrecken**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα τρομάξω",
+          "θα τρομάξεις",
+          "θα τρομάξει",
+          "θα τρομάξουμε",
+          "θα τρομάξετε",
+          "θα τρομάξουν"
+        ],
+        "ich": "ich werde erschrecken",
+        "el": "**Θα τρομάξω** τον αδελφό μου.",
+        "de": "Ich **werde** meinen Bruder **erschrecken**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😱"
+}

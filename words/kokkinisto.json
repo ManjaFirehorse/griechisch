@@ -1,0 +1,45 @@
+{
+  "id": "kokkinisto",
+  "greek": "κοκκινιστό",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Schmorfleisch in Tomatensoße",
+  "parts": [
+    {
+      "id": "kokkinos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "saltsa"
+    },
+    {
+      "id": "kreas"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η γιαγιά φτιάχνει **κοκκινιστό**.",
+      "de": "Oma macht **Schmorfleisch**."
+    },
+    {
+      "el": "Το **κοκκινιστό** έχει σάλτσα ντομάτας.",
+      "de": "Das **Schmorfleisch** hat Tomatensoße."
+    },
+    {
+      "el": "Ένα **κοκκινιστό** με ρύζι, παρακαλώ.",
+      "de": "Ein **Kokkinisto** mit Reis, bitte."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "κόκκινο heißt „rot“: das „rot gemachte“ Fleisch."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🍲"
+}

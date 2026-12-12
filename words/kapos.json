@@ -1,0 +1,41 @@
+{
+  "id": "kapos",
+  "greek": "κάπως",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "irgendwie; ein bisschen",
+  "parts": [
+    {
+      "id": "pos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "ligo"
+    },
+    {
+      "id": "peripou"
+    },
+    {
+      "id": "kapou"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι **κάπως** κουρασμένη.",
+      "de": "Ich bin **irgendwie** müde."
+    },
+    {
+      "el": "**Κάπως** θα τα καταφέρουμε.",
+      "de": "**Irgendwie** werden wir es schaffen."
+    },
+    {
+      "el": "Το φαγητό είναι **κάπως** αλμυρό.",
+      "de": "Das Essen ist **ein bisschen** salzig."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤷"
+}

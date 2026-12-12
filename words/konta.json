@@ -1,0 +1,38 @@
+{
+  "id": "konta",
+  "greek": "κοντά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "nah, in der Nähe",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dipla"
+    },
+    {
+      "id": "edo"
+    },
+    {
+      "id": "makria",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω **κοντά** στη θάλασσα.",
+      "de": "Ich wohne **nah** am Meer."
+    },
+    {
+      "el": "Είναι **κοντά** το φαρμακείο;",
+      "de": "Ist die Apotheke **in der Nähe**?"
+    },
+    {
+      "el": "Έλα πιο **κοντά**!",
+      "de": "Komm **näher**!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📏"
+}

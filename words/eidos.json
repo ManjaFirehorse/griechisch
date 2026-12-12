@@ -1,0 +1,38 @@
+{
+  "id": "eidos",
+  "greek": "είδος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Art, die Sorte",
+  "gender_note": "Achtung: im Deutschen „die Art“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "omada"
+    },
+    {
+      "id": "tetoios"
+    },
+    {
+      "id": "diaforetikos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **είδος** μουσικής σου αρέσει;",
+      "de": "Welche **Art** von Musik magst du?"
+    },
+    {
+      "el": "Υπάρχουν πολλά **είδη** τυριού.",
+      "de": "Es gibt viele Käse**sorten**."
+    },
+    {
+      "el": "Αυτό το **είδος** δεν το ξέρω.",
+      "de": "Diese **Art** kenne ich nicht."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗂️"
+}

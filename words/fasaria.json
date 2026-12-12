@@ -1,0 +1,39 @@
+{
+  "id": "fasaria",
+  "greek": "φασαρία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Krach; der Stress, der Ärger",
+  "gender_note": "Achtung: im Deutschen „der Krach“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thoryvos"
+    },
+    {
+      "id": "kavgas"
+    },
+    {
+      "id": "isychia",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μην κάνετε **φασαρία**!",
+      "de": "Macht keinen **Krach**!"
+    },
+    {
+      "el": "Έχει πολλή **φασαρία** εδώ.",
+      "de": "Hier ist viel **Lärm**."
+    },
+    {
+      "el": "Τα παιδιά κάνουν **φασαρία**.",
+      "de": "Die Kinder machen **Krach**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📢"
+}

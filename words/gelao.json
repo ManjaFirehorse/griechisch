@@ -1,0 +1,112 @@
+{
+  "id": "gelao",
+  "greek": "γελάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "lachen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chamogelao"
+    },
+    {
+      "id": "gelio"
+    },
+    {
+      "id": "klaio",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Γελάω** με τα αστεία σου.",
+      "de": "Ich **lache** über deine Witze."
+    },
+    {
+      "el": "Γιατί **γελάς**;",
+      "de": "Warum **lachst** du?"
+    },
+    {
+      "el": "Μη **γελάτε**!",
+      "de": "**Lacht** nicht!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "γελα-",
+      "einmal": "γελασ-"
+    },
+    "tip": "Das **-α-** bleibt: **-ασ-** statt -ησ-: γελάω → γ**έ**λασα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "γελάω",
+          "γελάς",
+          "γελάει",
+          "γελάμε",
+          "γελάτε",
+          "γελάνε"
+        ],
+        "ich": "ich lache",
+        "el": "**Γελάω** με τα αστεία σου.",
+        "de": "Ich **lache** über deine Witze."
+      },
+      "imperfekt": {
+        "forms": [
+          "γελούσα",
+          "γελούσες",
+          "γελούσε",
+          "γελούσαμε",
+          "γελούσατε",
+          "γελούσαν"
+        ],
+        "ich": "ich lachte (gerade / oft)",
+        "el": "Στο σχολείο **γελούσα** συνέχεια.",
+        "de": "In der Schule **lachte** ich ständig."
+      },
+      "aorist": {
+        "forms": [
+          "γέλασα",
+          "γέλασες",
+          "γέλασε",
+          "γελάσαμε",
+          "γελάσατε",
+          "γέλασαν"
+        ],
+        "ich": "ich lachte (einmal)",
+        "el": "Χθες **γέλασα** πάρα πολύ.",
+        "de": "Gestern **habe** ich sehr viel **gelacht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα γελάω",
+          "θα γελάς",
+          "θα γελάει",
+          "θα γελάμε",
+          "θα γελάτε",
+          "θα γελάνε"
+        ],
+        "ich": "ich werde (oft) lachen",
+        "el": "Μαζί σου **θα γελάω** πάντα.",
+        "de": "Mit dir **werde** ich immer **lachen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα γελάσω",
+          "θα γελάσεις",
+          "θα γελάσει",
+          "θα γελάσουμε",
+          "θα γελάσετε",
+          "θα γελάσουν"
+        ],
+        "ich": "ich werde lachen",
+        "el": "Δεν **θα γελάσω**, το υπόσχομαι.",
+        "de": "Ich **werde** nicht **lachen**, versprochen."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😂"
+}

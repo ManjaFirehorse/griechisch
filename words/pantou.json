@@ -1,0 +1,42 @@
+{
+  "id": "pantou",
+  "greek": "παντού",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "überall",
+  "parts": [
+    {
+      "id": "panta"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kapou"
+    },
+    {
+      "id": "edo"
+    },
+    {
+      "id": "pouthena",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε ψάχνω **παντού**!",
+      "de": "Ich suche dich **überall**!"
+    },
+    {
+      "el": "Στην Ελλάδα **παντού** έχει θάλασσα.",
+      "de": "In Griechenland gibt es **überall** Meer."
+    },
+    {
+      "el": "Έχει **παντού** νερά.",
+      "de": "**Überall** ist Wasser."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌍"
+}

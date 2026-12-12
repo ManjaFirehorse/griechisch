@@ -1,0 +1,43 @@
+{
+  "id": "liakada",
+  "greek": "λιακάδα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sonnenschein",
+  "gender_note": "Achtung: im Deutschen „der Sonnenschein“.",
+  "parts": [
+    {
+      "id": "ilios"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "ilios"
+    },
+    {
+      "id": "zesti"
+    },
+    {
+      "id": "vrochi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα έχει **λιακάδα**.",
+      "de": "Heute ist **Sonnenschein**."
+    },
+    {
+      "el": "Τι ωραία **λιακάδα**!",
+      "de": "Was für ein schöner **Sonnenschein**!"
+    },
+    {
+      "el": "Πάμε βόλτα στη **λιακάδα**;",
+      "de": "Gehen wir im **Sonnenschein** spazieren?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "☀️"
+}

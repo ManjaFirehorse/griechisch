@@ -1,0 +1,38 @@
+{
+  "id": "kranos",
+  "greek": "κράνος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Helm",
+  "gender_note": "Achtung: im Deutschen „der Helm“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "michani"
+    },
+    {
+      "id": "kefali"
+    },
+    {
+      "id": "podilato"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Φόρα το **κράνος** σου!",
+      "de": "Setz deinen **Helm** auf!"
+    },
+    {
+      "el": "Χωρίς **κράνος** δεν οδηγώ.",
+      "de": "Ohne **Helm** fahre ich nicht."
+    },
+    {
+      "el": "Το **κράνος** είναι πολύ μεγάλο.",
+      "de": "Der **Helm** ist zu groß."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⛑️"
+}

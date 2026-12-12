@@ -1,0 +1,37 @@
+{
+  "id": "schesi",
+  "greek": "σχέση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Beziehung, das Verhältnis",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "filia"
+    },
+    {
+      "id": "agapi"
+    },
+    {
+      "id": "gamos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχουμε καλή **σχέση**.",
+      "de": "Wir haben eine gute **Beziehung**."
+    },
+    {
+      "el": "Είσαι σε **σχέση**;",
+      "de": "Bist du in einer **Beziehung**?"
+    },
+    {
+      "el": "Δεν έχει καμία **σχέση**!",
+      "de": "Das hat überhaupt nichts damit **zu tun**!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤝"
+}

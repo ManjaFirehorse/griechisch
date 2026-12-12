@@ -1,0 +1,38 @@
+{
+  "id": "diaforetikos",
+  "greek": "διαφορετικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "anders, verschieden, unterschiedlich (διαφορετικός, διαφορετική, διαφορετικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "allos"
+    },
+    {
+      "id": "idiaiteros"
+    },
+    {
+      "id": "idios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαστε πολύ **διαφορετικοί**.",
+      "de": "Wir sind sehr **verschieden**."
+    },
+    {
+      "el": "Θέλω κάτι **διαφορετικό**.",
+      "de": "Ich möchte etwas **anderes**."
+    },
+    {
+      "el": "Σήμερα είσαι **διαφορετική**.",
+      "de": "Heute bist du **anders**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🦄"
+}

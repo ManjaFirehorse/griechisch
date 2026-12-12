@@ -1,0 +1,37 @@
+{
+  "id": "mati",
+  "greek": "μάτι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Auge",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vlepo"
+    },
+    {
+      "id": "prosopo"
+    },
+    {
+      "id": "gyalia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει πράσινα **μάτια**.",
+      "de": "Er hat grüne **Augen**."
+    },
+    {
+      "el": "Με πονάει το **μάτι** μου.",
+      "de": "Mir tut das **Auge** weh."
+    },
+    {
+      "el": "Κλείσε τα **μάτια** σου!",
+      "de": "Mach die **Augen** zu!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👁️"
+}

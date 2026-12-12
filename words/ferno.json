@@ -1,0 +1,111 @@
+{
+  "id": "ferno",
+  "greek": "φέρνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "bringen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pairno"
+    },
+    {
+      "id": "dino"
+    },
+    {
+      "id": "stelno"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου **φέρνω** έναν καφέ.",
+      "de": "Ich **bringe** dir einen Kaffee."
+    },
+    {
+      "el": "Μου **φέρνετε** τον λογαριασμό;",
+      "de": "**Bringen** Sie mir die Rechnung?"
+    },
+    {
+      "el": "Τι να **φέρω** στο πάρτι;",
+      "de": "Was soll ich zur Party **mitbringen**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φερν-",
+      "einmal": "φερ-"
+    },
+    "tip": "Das **-ν-** fällt einfach weg: φέρνω → **έ**φερα, θα φ**έ**ρω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φέρνω",
+          "φέρνεις",
+          "φέρνει",
+          "φέρνουμε",
+          "φέρνετε",
+          "φέρνουν"
+        ],
+        "ich": "ich bringe",
+        "el": "Σου **φέρνω** έναν καφέ.",
+        "de": "Ich **bringe** dir einen Kaffee."
+      },
+      "imperfekt": {
+        "forms": [
+          "έφερνα",
+          "έφερνες",
+          "έφερνε",
+          "φέρναμε",
+          "φέρνατε",
+          "έφερναν"
+        ],
+        "ich": "ich brachte (gerade / oft)",
+        "el": "**Έφερνα** πάντα ένα γλυκό.",
+        "de": "Ich **brachte** immer etwas Süßes **mit**."
+      },
+      "aorist": {
+        "forms": [
+          "έφερα",
+          "έφερες",
+          "έφερε",
+          "φέραμε",
+          "φέρατε",
+          "έφεραν"
+        ],
+        "ich": "ich brachte (einmal)",
+        "el": "Σου **έφερα** ένα δώρο.",
+        "de": "Ich **habe** dir ein Geschenk **mitgebracht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φέρνω",
+          "θα φέρνεις",
+          "θα φέρνει",
+          "θα φέρνουμε",
+          "θα φέρνετε",
+          "θα φέρνουν"
+        ],
+        "ich": "ich werde (oft) bringen",
+        "el": "**Θα** σου **φέρνω** λουλούδια κάθε μέρα.",
+        "de": "Ich **werde** dir jeden Tag Blumen **bringen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φέρω",
+          "θα φέρεις",
+          "θα φέρει",
+          "θα φέρουμε",
+          "θα φέρετε",
+          "θα φέρουν"
+        ],
+        "ich": "ich werde bringen",
+        "el": "**Θα φέρω** ψωμί.",
+        "de": "Ich **werde** Brot **mitbringen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🛍️"
+}

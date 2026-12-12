@@ -1,0 +1,115 @@
+{
+  "id": "etoimazo",
+  "greek": "ετοιμάζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "vorbereiten, fertig machen",
+  "parts": [
+    {
+      "id": "etoimos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "organono"
+    },
+    {
+      "id": "etoimos"
+    },
+    {
+      "id": "mageirevo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ετοιμάζω** το πρωινό.",
+      "de": "Ich **bereite** das Frühstück **vor**."
+    },
+    {
+      "el": "**Ετοίμασες** τη βαλίτσα σου;",
+      "de": "Hast du deinen Koffer **gepackt**?"
+    },
+    {
+      "el": "Η μαμά **ετοιμάζει** το φαγητό.",
+      "de": "Mama **macht** das Essen **fertig**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ετοιμαζ-",
+      "einmal": "ετοιμασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: ετοιμάζω → ετ**οί**μασα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ετοιμάζω",
+          "ετοιμάζεις",
+          "ετοιμάζει",
+          "ετοιμάζουμε",
+          "ετοιμάζετε",
+          "ετοιμάζουν"
+        ],
+        "ich": "ich bereite vor",
+        "el": "**Ετοιμάζω** το πρωινό.",
+        "de": "Ich **bereite** das Frühstück **vor**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ετοίμαζα",
+          "ετοίμαζες",
+          "ετοίμαζε",
+          "ετοιμάζαμε",
+          "ετοιμάζατε",
+          "ετοίμαζαν"
+        ],
+        "ich": "ich bereitete vor (gerade / oft)",
+        "el": "**Ετοίμαζα** το δείπνο όταν ήρθες.",
+        "de": "Ich **bereitete** gerade das Abendessen **vor**, als du kamst."
+      },
+      "aorist": {
+        "forms": [
+          "ετοίμασα",
+          "ετοίμασες",
+          "ετοίμασε",
+          "ετοιμάσαμε",
+          "ετοιμάσατε",
+          "ετοίμασαν"
+        ],
+        "ich": "ich bereitete vor (einmal)",
+        "el": "**Ετοίμασα** τα πάντα.",
+        "de": "Ich **habe** alles **vorbereitet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ετοιμάζω",
+          "θα ετοιμάζεις",
+          "θα ετοιμάζει",
+          "θα ετοιμάζουμε",
+          "θα ετοιμάζετε",
+          "θα ετοιμάζουν"
+        ],
+        "ich": "ich werde (oft) vorbereiten",
+        "el": "**Θα ετοιμάζω** καφέ κάθε πρωί.",
+        "de": "Ich **werde** jeden Morgen Kaffee **machen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ετοιμάσω",
+          "θα ετοιμάσεις",
+          "θα ετοιμάσει",
+          "θα ετοιμάσουμε",
+          "θα ετοιμάσετε",
+          "θα ετοιμάσουν"
+        ],
+        "ich": "ich werde vorbereiten",
+        "el": "**Θα ετοιμάσω** μια έκπληξη.",
+        "de": "Ich **werde** eine Überraschung **vorbereiten**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🍳"
+}

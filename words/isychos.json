@@ -1,0 +1,38 @@
+{
+  "id": "isychos",
+  "greek": "ήσυχος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "ruhig, still (ήσυχος, ήσυχη, ήσυχο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "iremos"
+    },
+    {
+      "id": "siopilos"
+    },
+    {
+      "id": "thoryvos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι ένα **ήσυχο** χωριό.",
+      "de": "Es ist ein **ruhiges** Dorf."
+    },
+    {
+      "el": "Μείνε **ήσυχη**, όλα είναι καλά.",
+      "de": "Bleib **ruhig**, alles ist gut."
+    },
+    {
+      "el": "Τα παιδιά είναι **ήσυχα** σήμερα.",
+      "de": "Die Kinder sind heute **ruhig**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤫"
+}

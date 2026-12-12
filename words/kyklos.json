@@ -1,0 +1,42 @@
+{
+  "id": "kyklos",
+  "greek": "κύκλος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Kreis",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mpala"
+    },
+    {
+      "id": "grammi"
+    },
+    {
+      "id": "tetragono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάνω έναν **κύκλο**.",
+      "de": "Ich mache einen **Kreis**."
+    },
+    {
+      "el": "Τα παιδιά κάθονται σε **κύκλο**.",
+      "de": "Die Kinder sitzen im **Kreis**."
+    },
+    {
+      "el": "Έχει μεγάλο **κύκλο** φίλων.",
+      "de": "Sie hat einen großen Freundes**kreis**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "κύκλος steckt in **Zyklus** und Motor**cycle**."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⭕"
+}

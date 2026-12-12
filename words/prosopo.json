@@ -2,6 +2,36 @@
   "id": "prosopo",
   "greek": "πρόσωπο",
   "article": "το",
-  "german": "das Gesicht",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Gesicht; die Person",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kefali"
+    },
+    {
+      "id": "mati"
+    },
+    {
+      "id": "ekfrasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει ωραίο **πρόσωπο**.",
+      "de": "Sie hat ein schönes **Gesicht**."
+    },
+    {
+      "el": "Πλένω το **πρόσωπό** μου.",
+      "de": "Ich wasche mir das **Gesicht**."
+    },
+    {
+      "el": "Ένα τραπέζι για δύο **πρόσωπα**.",
+      "de": "Ein Tisch für zwei **Personen**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🙂"
 }

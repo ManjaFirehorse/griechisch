@@ -1,0 +1,37 @@
+{
+  "id": "diadilosi",
+  "greek": "διαδήλωση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Demonstration",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ekdilosi"
+    },
+    {
+      "id": "apergia"
+    },
+    {
+      "id": "fonazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα έχει **διαδήλωση** στο κέντρο.",
+      "de": "Heute gibt es eine **Demonstration** im Zentrum."
+    },
+    {
+      "el": "Πολλοί φοιτητές πάνε στη **διαδήλωση**.",
+      "de": "Viele Studenten gehen zur **Demonstration**."
+    },
+    {
+      "el": "Ο δρόμος είναι κλειστός λόγω **διαδήλωσης**.",
+      "de": "Die Straße ist wegen einer **Demonstration** gesperrt."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✊"
+}

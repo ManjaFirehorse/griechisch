@@ -2,6 +2,36 @@
   "id": "eidisi",
   "greek": "είδηση",
   "article": "η",
-  "german": "die Neuigkeit, die Nachricht",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Nachricht",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pliroforia"
+    },
+    {
+      "id": "efimerida"
+    },
+    {
+      "id": "minyma"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω μια καλή **είδηση**!",
+      "de": "Ich habe eine gute **Nachricht**!"
+    },
+    {
+      "el": "Βλέπω τις **ειδήσεις** στις οκτώ.",
+      "de": "Ich sehe um acht die **Nachrichten**."
+    },
+    {
+      "el": "Διάβασα την **είδηση** στην εφημερίδα.",
+      "de": "Ich habe die **Nachricht** in der Zeitung gelesen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📰"
 }

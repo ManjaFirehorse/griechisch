@@ -1,0 +1,112 @@
+{
+  "id": "vgaino",
+  "greek": "βγαίνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "hinausgehen, ausgehen, herauskommen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fevgo"
+    },
+    {
+      "id": "pao-volta"
+    },
+    {
+      "id": "mpaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βγαίνω** απόψε με φίλους.",
+      "de": "Ich **gehe** heute Abend mit Freunden **aus**."
+    },
+    {
+      "el": "Ο ήλιος **βγαίνει**.",
+      "de": "Die Sonne **kommt heraus**."
+    },
+    {
+      "el": "**Βγες** έξω!",
+      "de": "**Geh** raus!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βγαιν-",
+      "einmal": "βγηκ- / βγ-"
+    },
+    "tip": "Unregelmäßig! βγαίνω → **βγήκα**, θα **βγω** (genau wie μπαίνω → μπήκα).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βγαίνω",
+          "βγαίνεις",
+          "βγαίνει",
+          "βγαίνουμε",
+          "βγαίνετε",
+          "βγαίνουν"
+        ],
+        "ich": "ich gehe aus",
+        "el": "**Βγαίνω** απόψε με φίλους.",
+        "de": "Ich **gehe** heute Abend mit Freunden **aus**."
+      },
+      "imperfekt": {
+        "forms": [
+          "έβγαινα",
+          "έβγαινες",
+          "έβγαινε",
+          "βγαίναμε",
+          "βγαίνατε",
+          "έβγαιναν"
+        ],
+        "ich": "ich ging aus (gerade / oft)",
+        "el": "Παλιά **έβγαινα** κάθε Σάββατο.",
+        "de": "Früher **ging** ich jeden Samstag **aus**."
+      },
+      "aorist": {
+        "forms": [
+          "βγήκα",
+          "βγήκες",
+          "βγήκε",
+          "βγήκαμε",
+          "βγήκατε",
+          "βγήκαν"
+        ],
+        "ich": "ich ging aus (einmal)",
+        "el": "Χθες **βγήκα** με τη φίλη μου.",
+        "de": "Gestern **bin** ich mit meiner Freundin **ausgegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βγαίνω",
+          "θα βγαίνεις",
+          "θα βγαίνει",
+          "θα βγαίνουμε",
+          "θα βγαίνετε",
+          "θα βγαίνουν"
+        ],
+        "ich": "ich werde (oft) ausgehen",
+        "el": "Το καλοκαίρι **θα βγαίνω** πιο συχνά.",
+        "de": "Im Sommer **werde** ich öfter **ausgehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βγω",
+          "θα βγεις",
+          "θα βγει",
+          "θα βγούμε",
+          "θα βγείτε",
+          "θα βγουν"
+        ],
+        "ich": "ich werde ausgehen",
+        "el": "**Θα βγω** στο μπαλκόνι.",
+        "de": "Ich **werde** auf den Balkon **hinausgehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌃"
+}

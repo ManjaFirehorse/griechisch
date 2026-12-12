@@ -1,0 +1,46 @@
+{
+  "id": "sto-exoteriko",
+  "greek": "στο εξωτερικό",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "im Ausland, ins Ausland",
+  "parts": [
+    {
+      "id": "exo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "chora"
+    },
+    {
+      "id": "taxidevo"
+    },
+    {
+      "id": "sto-esoteriko",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ζει **στο εξωτερικό**.",
+      "de": "Sie lebt **im Ausland**."
+    },
+    {
+      "el": "Σπούδασα **στο εξωτερικό**.",
+      "de": "Ich habe **im Ausland** studiert."
+    },
+    {
+      "el": "Θέλω να πάω **στο εξωτερικό**.",
+      "de": "Ich möchte **ins Ausland** gehen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "έξω (draußen) steckt in **exo**tisch: was von draußen kommt."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✈️"
+}

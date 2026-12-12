@@ -1,7 +1,42 @@
 {
   "id": "synecheia",
   "greek": "συνέχεια",
-  "article": "",
-  "german": "ständig",
-  "full": false
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Fortsetzung; (als Adverb) ständig",
+  "parts": [
+    {
+      "id": "synechizo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "synechizo"
+    },
+    {
+      "id": "panta"
+    },
+    {
+      "id": "telos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **συνέχεια** αύριο!",
+      "de": "**Fortsetzung** folgt morgen!"
+    },
+    {
+      "el": "Περιμένω τη **συνέχεια** της ιστορίας.",
+      "de": "Ich warte auf die **Fortsetzung** der Geschichte."
+    },
+    {
+      "el": "Μιλάει **συνέχεια**!",
+      "de": "Er redet **ständig**!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔁"
 }

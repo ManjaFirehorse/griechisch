@@ -1,0 +1,38 @@
+{
+  "id": "ektos",
+  "greek": "εκτός",
+  "article": "",
+  "full": true,
+  "pos": "Präposition",
+  "german": "außer, außerhalb",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "exo"
+    },
+    {
+      "id": "choris"
+    },
+    {
+      "id": "mesa",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήρθαν όλοι **εκτός** από τον Γιάννη.",
+      "de": "Alle kamen **außer** Giannis."
+    },
+    {
+      "el": "Είμαι **εκτός** Αθηνών.",
+      "de": "Ich bin **außerhalb** von Athen."
+    },
+    {
+      "el": "Το ασανσέρ είναι **εκτός** λειτουργίας.",
+      "de": "Der Aufzug ist **außer** Betrieb."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚷"
+}

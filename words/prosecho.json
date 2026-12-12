@@ -1,0 +1,115 @@
+{
+  "id": "prosecho",
+  "greek": "προσέχω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "aufpassen, achten auf",
+  "parts": [
+    {
+      "id": "echo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "frontizo"
+    },
+    {
+      "id": "prosochi"
+    },
+    {
+      "id": "prosektika"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Προσέχω** τα παιδιά.",
+      "de": "Ich **passe** auf die Kinder **auf**."
+    },
+    {
+      "el": "**Πρόσεχε**!",
+      "de": "**Pass auf**!"
+    },
+    {
+      "el": "Δεν **πρόσεξες** το μάθημα.",
+      "de": "Du hast im Unterricht nicht **aufgepasst**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "προσεχ-",
+      "einmal": "προσεξ-"
+    },
+    "tip": "**-χ-** wird **-ξ-**: προσέχω → πρ**ό**σεξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "προσέχω",
+          "προσέχεις",
+          "προσέχει",
+          "προσέχουμε",
+          "προσέχετε",
+          "προσέχουν"
+        ],
+        "ich": "ich passe auf",
+        "el": "**Προσέχω** τα παιδιά.",
+        "de": "Ich **passe** auf die Kinder **auf**."
+      },
+      "imperfekt": {
+        "forms": [
+          "πρόσεχα",
+          "πρόσεχες",
+          "πρόσεχε",
+          "προσέχαμε",
+          "προσέχατε",
+          "πρόσεχαν"
+        ],
+        "ich": "ich passte auf (gerade / oft)",
+        "el": "Στο σχολείο δεν **πρόσεχα**.",
+        "de": "In der Schule **passte** ich nicht **auf**."
+      },
+      "aorist": {
+        "forms": [
+          "πρόσεξα",
+          "πρόσεξες",
+          "πρόσεξε",
+          "προσέξαμε",
+          "προσέξατε",
+          "πρόσεξαν"
+        ],
+        "ich": "ich passte auf (einmal)",
+        "el": "Δεν **πρόσεξα** το λάθος.",
+        "de": "Ich **habe** den Fehler nicht **bemerkt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα προσέχω",
+          "θα προσέχεις",
+          "θα προσέχει",
+          "θα προσέχουμε",
+          "θα προσέχετε",
+          "θα προσέχουν"
+        ],
+        "ich": "ich werde (oft) aufpassen",
+        "el": "**Θα προσέχω** τη γάτα σου.",
+        "de": "Ich **werde** auf deine Katze **aufpassen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα προσέξω",
+          "θα προσέξεις",
+          "θα προσέξει",
+          "θα προσέξουμε",
+          "θα προσέξετε",
+          "θα προσέξουν"
+        ],
+        "ich": "ich werde aufpassen",
+        "el": "Αύριο **θα προσέξω** περισσότερο.",
+        "de": "Morgen **werde** ich besser **aufpassen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👁️"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "magazi",
+  "greek": "μαγαζί",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Laden, das Geschäft",
+  "gender_note": "Achtung: im Deutschen „der Laden“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katastima"
+    },
+    {
+      "id": "diskadiko"
+    },
+    {
+      "id": "agorazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **μαγαζί** ανοίγει στις εννιά.",
+      "de": "Der **Laden** öffnet um neun."
+    },
+    {
+      "el": "Σε ποιο **μαγαζί** το αγόρασες;",
+      "de": "In welchem **Laden** hast du das gekauft?"
+    },
+    {
+      "el": "Τα **μαγαζιά** είναι κλειστά σήμερα.",
+      "de": "Die **Geschäfte** sind heute geschlossen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Verwandt mit **Magazin** (Lager, Laden); beide kommen aus dem Arabischen."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏪"
+}

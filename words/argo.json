@@ -1,0 +1,116 @@
+{
+  "id": "argo",
+  "greek": "αργώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich verspäten, zu spät kommen; lange brauchen",
+  "parts": [
+    {
+      "id": "arga"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "arga"
+    },
+    {
+      "id": "perimeno"
+    },
+    {
+      "id": "prolavaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Συγγνώμη, **αργώ** λίγο!",
+      "de": "Entschuldigung, ich **komme** etwas **später**!"
+    },
+    {
+      "el": "Γιατί **άργησες**;",
+      "de": "Warum **bist** du **zu spät gekommen**?"
+    },
+    {
+      "el": "Το τρένο **αργεί** πάλι.",
+      "de": "Der Zug **hat** wieder **Verspätung**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αργ-",
+      "einmal": "αργησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: αργώ → **ά**ργησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αργώ",
+          "αργείς",
+          "αργεί",
+          "αργούμε",
+          "αργείτε",
+          "αργούν"
+        ],
+        "ich": "ich verspäte mich",
+        "el": "Συγγνώμη, **αργώ** λίγο!",
+        "de": "Entschuldigung, ich **komme** etwas **später**!"
+      },
+      "imperfekt": {
+        "forms": [
+          "αργούσα",
+          "αργούσες",
+          "αργούσε",
+          "αργούσαμε",
+          "αργούσατε",
+          "αργούσαν"
+        ],
+        "ich": "ich verspätete mich (gerade / oft)",
+        "el": "Στο σχολείο **αργούσα** κάθε μέρα.",
+        "de": "In der Schule **kam** ich jeden Tag **zu spät**."
+      },
+      "aorist": {
+        "forms": [
+          "άργησα",
+          "άργησες",
+          "άργησε",
+          "αργήσαμε",
+          "αργήσατε",
+          "άργησαν"
+        ],
+        "ich": "ich verspätete mich (einmal)",
+        "el": "**Άργησα** στο ραντεβού.",
+        "de": "Ich **bin zu spät** zum Treffen **gekommen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αργώ",
+          "θα αργείς",
+          "θα αργεί",
+          "θα αργούμε",
+          "θα αργείτε",
+          "θα αργούν"
+        ],
+        "ich": "ich werde mich (oft) verspäten",
+        "el": "Δεν **θα αργώ** πια.",
+        "de": "Ich **werde** nicht mehr **zu spät kommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αργήσω",
+          "θα αργήσεις",
+          "θα αργήσει",
+          "θα αργήσουμε",
+          "θα αργήσετε",
+          "θα αργήσουν"
+        ],
+        "ich": "ich werde mich verspäten",
+        "el": "**Θα αργήσω** δέκα λεπτά.",
+        "de": "Ich **werde** mich zehn Minuten **verspäten**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏰"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "giorti",
+  "greek": "γιορτή",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Fest, der Feiertag; der Namenstag",
+  "gender_note": "Achtung: im Deutschen „das Fest“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ekdilosi"
+    },
+    {
+      "id": "parti"
+    },
+    {
+      "id": "genethlia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα έχω τη **γιορτή** μου.",
+      "de": "Heute habe ich **Namenstag**."
+    },
+    {
+      "el": "Το Πάσχα είναι μεγάλη **γιορτή**.",
+      "de": "Ostern ist ein großes **Fest**."
+    },
+    {
+      "el": "Κάνουμε μια **γιορτή** στο σπίτι.",
+      "de": "Wir machen ein **Fest** zu Hause."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎉"
+}

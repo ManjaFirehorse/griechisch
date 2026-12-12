@@ -1,0 +1,37 @@
+{
+  "id": "ekdilosi",
+  "greek": "εκδήλωση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Veranstaltung",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "giorti"
+    },
+    {
+      "id": "parastasi"
+    },
+    {
+      "id": "synavlia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το σχολείο κάνει μια **εκδήλωση**.",
+      "de": "Die Schule macht eine **Veranstaltung**."
+    },
+    {
+      "el": "Η **εκδήλωση** αρχίζει στις οκτώ.",
+      "de": "Die **Veranstaltung** beginnt um acht."
+    },
+    {
+      "el": "Θα έρθεις στην **εκδήλωση**;",
+      "de": "Kommst du zur **Veranstaltung**?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎪"
+}

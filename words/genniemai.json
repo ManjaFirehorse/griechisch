@@ -1,0 +1,112 @@
+{
+  "id": "genniemai",
+  "greek": "γεννιέμαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "geboren werden",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gennithika"
+    },
+    {
+      "id": "gennisi"
+    },
+    {
+      "id": "pethaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Γεννιέμαι** ξανά εδώ στη θάλασσα!",
+      "de": "Hier am Meer **werde** ich neu **geboren**!"
+    },
+    {
+      "el": "Κάθε μέρα **γεννιούνται** πολλά παιδιά.",
+      "de": "Jeden Tag **werden** viele Kinder **geboren**."
+    },
+    {
+      "el": "Πού **γεννήθηκες**;",
+      "de": "Wo bist du **geboren**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "γενν-",
+      "einmal": "γεννηθ-"
+    },
+    "tip": "Du brauchst fast nur den Aorist: **γεννήθηκα** = ich bin geboren.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "γεννιέμαι",
+          "γεννιέσαι",
+          "γεννιέται",
+          "γεννιόμαστε",
+          "γεννιέστε",
+          "γεννιούνται"
+        ],
+        "ich": "ich werde geboren",
+        "el": "**Γεννιέμαι** ξανά εδώ στη θάλασσα!",
+        "de": "Hier am Meer **werde** ich neu **geboren**!"
+      },
+      "imperfekt": {
+        "forms": [
+          "γεννιόμουν",
+          "γεννιόσουν",
+          "γεννιόταν",
+          "γεννιόμασταν",
+          "γεννιόσασταν",
+          "γεννιούνταν"
+        ],
+        "ich": "ich wurde geboren (gerade / oft)",
+        "el": "Τότε **γεννιόμουν** εγώ.",
+        "de": "Da **wurde** ich gerade **geboren**."
+      },
+      "aorist": {
+        "forms": [
+          "γεννήθηκα",
+          "γεννήθηκες",
+          "γεννήθηκε",
+          "γεννηθήκαμε",
+          "γεννηθήκατε",
+          "γεννήθηκαν"
+        ],
+        "ich": "ich wurde geboren (einmal)",
+        "el": "**Γεννήθηκα** στη Γερμανία.",
+        "de": "Ich **bin** in Deutschland **geboren**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα γεννιέμαι",
+          "θα γεννιέσαι",
+          "θα γεννιέται",
+          "θα γεννιόμαστε",
+          "θα γεννιέστε",
+          "θα γεννιούνται"
+        ],
+        "ich": "ich werde (oft) geboren werden",
+        "el": "Στη σκηνή **θα γεννιέμαι** κάθε βράδυ ξανά.",
+        "de": "Auf der Bühne **werde** ich jeden Abend neu **geboren werden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα γεννηθώ",
+          "θα γεννηθείς",
+          "θα γεννηθεί",
+          "θα γεννηθούμε",
+          "θα γεννηθείτε",
+          "θα γεννηθούν"
+        ],
+        "ich": "ich werde geboren werden",
+        "el": "Το μωρό **θα γεννηθεί** τον Μάιο.",
+        "de": "Das Baby **wird** im Mai **geboren werden**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👶"
+}

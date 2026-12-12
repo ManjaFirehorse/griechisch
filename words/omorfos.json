@@ -2,6 +2,41 @@
   "id": "omorfos",
   "greek": "όμορφος",
   "article": "",
-  "german": "schön, hübsch",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schön, hübsch (όμορφος, όμορφη, όμορφο)",
+  "parts": [
+    {
+      "id": "morfi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "oraios"
+    },
+    {
+      "id": "omorfia"
+    },
+    {
+      "id": "aschimos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **όμορφη** μέρα!",
+      "de": "Was für ein **schöner** Tag!"
+    },
+    {
+      "el": "Το νησί είναι πολύ **όμορφο**.",
+      "de": "Die Insel ist sehr **schön**."
+    },
+    {
+      "el": "Έχεις **όμορφα** μάτια.",
+      "de": "Du hast **schöne** Augen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌺"
 }

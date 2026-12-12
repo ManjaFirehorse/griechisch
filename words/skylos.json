@@ -1,0 +1,37 @@
+{
+  "id": "skylos",
+  "greek": "σκύλος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Hund",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zoo"
+    },
+    {
+      "id": "koutavi"
+    },
+    {
+      "id": "gata"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **σκύλος** μου λέγεται Μπρούνο.",
+      "de": "Mein **Hund** heißt Bruno."
+    },
+    {
+      "el": "Έχεις **σκύλο**;",
+      "de": "Hast du einen **Hund**?"
+    },
+    {
+      "el": "Πάω βόλτα τον **σκύλο**.",
+      "de": "Ich gehe mit dem **Hund** spazieren."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🐕"
+}

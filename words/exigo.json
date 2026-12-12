@@ -2,6 +2,111 @@
   "id": "exigo",
   "greek": "εξηγώ",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "erklären",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "leo"
+    },
+    {
+      "id": "didasko"
+    },
+    {
+      "id": "katalavaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου **εξηγώ** τώρα.",
+      "de": "Ich **erkläre** es dir jetzt."
+    },
+    {
+      "el": "Μπορείς να μου το **εξηγήσεις**;",
+      "de": "Kannst du es mir **erklären**?"
+    },
+    {
+      "el": "Ο δάσκαλος **εξηγεί** τη λέξη.",
+      "de": "Der Lehrer **erklärt** das Wort."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "εξηγ-",
+      "einmal": "εξηγησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: εξηγώ → εξ**ή**γησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "εξηγώ",
+          "εξηγείς",
+          "εξηγεί",
+          "εξηγούμε",
+          "εξηγείτε",
+          "εξηγούν"
+        ],
+        "ich": "ich erkläre",
+        "el": "Σου **εξηγώ** τώρα.",
+        "de": "Ich **erkläre** es dir jetzt."
+      },
+      "imperfekt": {
+        "forms": [
+          "εξηγούσα",
+          "εξηγούσες",
+          "εξηγούσε",
+          "εξηγούσαμε",
+          "εξηγούσατε",
+          "εξηγούσαν"
+        ],
+        "ich": "ich erklärte (gerade / oft)",
+        "el": "Του **εξηγούσα** την άσκηση.",
+        "de": "Ich **erklärte** ihm gerade die Übung."
+      },
+      "aorist": {
+        "forms": [
+          "εξήγησα",
+          "εξήγησες",
+          "εξήγησε",
+          "εξηγήσαμε",
+          "εξηγήσατε",
+          "εξήγησαν"
+        ],
+        "ich": "ich erklärte (einmal)",
+        "el": "Σου το **εξήγησα** χθες.",
+        "de": "Ich **habe** es dir gestern **erklärt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα εξηγώ",
+          "θα εξηγείς",
+          "θα εξηγεί",
+          "θα εξηγούμε",
+          "θα εξηγείτε",
+          "θα εξηγούν"
+        ],
+        "ich": "ich werde (oft) erklären",
+        "el": "**Θα** σου **εξηγώ** κάθε λέξη.",
+        "de": "Ich **werde** dir jedes Wort **erklären**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα εξηγήσω",
+          "θα εξηγήσεις",
+          "θα εξηγήσει",
+          "θα εξηγήσουμε",
+          "θα εξηγήσετε",
+          "θα εξηγήσουν"
+        ],
+        "ich": "ich werde erklären",
+        "el": "**Θα** σου **εξηγήσω** αργότερα.",
+        "de": "Ich **werde** es dir später **erklären**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧑‍🏫"
 }

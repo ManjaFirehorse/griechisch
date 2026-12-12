@@ -1,0 +1,116 @@
+{
+  "id": "pethaino",
+  "greek": "πεθαίνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sterben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thanatos"
+    },
+    {
+      "id": "skotono"
+    },
+    {
+      "id": "zo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πεθαίνω** της πείνας!",
+      "de": "Ich **sterbe** vor Hunger!"
+    },
+    {
+      "el": "Ο παππούς **πέθανε** πέρσι.",
+      "de": "Opa ist letztes Jahr **gestorben**."
+    },
+    {
+      "el": "Το λουλούδι **πεθαίνει** χωρίς νερό.",
+      "de": "Die Blume **stirbt** ohne Wasser."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "θάνατος (Tod) steckt in **Eu-thanas**ie."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "πεθαιν-",
+      "einmal": "πεθαν-"
+    },
+    "tip": "Das **-ι-** fällt weg: πεθ**αί**νω → π**έ**θανα, θα πεθ**ά**νω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πεθαίνω",
+          "πεθαίνεις",
+          "πεθαίνει",
+          "πεθαίνουμε",
+          "πεθαίνετε",
+          "πεθαίνουν"
+        ],
+        "ich": "ich sterbe",
+        "el": "**Πεθαίνω** της πείνας!",
+        "de": "Ich **sterbe** vor Hunger!"
+      },
+      "imperfekt": {
+        "forms": [
+          "πέθαινα",
+          "πέθαινες",
+          "πέθαινε",
+          "πεθαίναμε",
+          "πεθαίνατε",
+          "πέθαιναν"
+        ],
+        "ich": "ich starb (gerade / oft)",
+        "el": "**Πέθαινα** από τη ζέστη.",
+        "de": "Ich **starb** fast vor Hitze."
+      },
+      "aorist": {
+        "forms": [
+          "πέθανα",
+          "πέθανες",
+          "πέθανε",
+          "πεθάναμε",
+          "πεθάνατε",
+          "πέθαναν"
+        ],
+        "ich": "ich starb (einmal)",
+        "el": "**Πέθανα** στα γέλια!",
+        "de": "Ich **bin** vor Lachen fast **gestorben**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πεθαίνω",
+          "θα πεθαίνεις",
+          "θα πεθαίνει",
+          "θα πεθαίνουμε",
+          "θα πεθαίνετε",
+          "θα πεθαίνουν"
+        ],
+        "ich": "ich werde (oft) sterben",
+        "el": "Κάθε φορά **θα πεθαίνω** από ντροπή.",
+        "de": "Ich **werde** jedes Mal vor Scham **sterben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πεθάνω",
+          "θα πεθάνεις",
+          "θα πεθάνει",
+          "θα πεθάνουμε",
+          "θα πεθάνετε",
+          "θα πεθάνουν"
+        ],
+        "ich": "ich werde sterben",
+        "el": "**Θα πεθάνω** από αγωνία!",
+        "de": "Ich **werde** vor Aufregung **sterben**!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🥀"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "chalao",
+  "greek": "χαλάω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "kaputt machen, kaputtgehen; verderben; (Geld) wechseln",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "spao"
+    },
+    {
+      "id": "chalasmenos"
+    },
+    {
+      "id": "ftiachno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Χαλάω** πάντα τα κινητά μου!",
+      "de": "Ich **mache** immer meine Handys **kaputt**!"
+    },
+    {
+      "el": "**Χάλασε** η τηλεόραση.",
+      "de": "Der Fernseher ist **kaputtgegangen**."
+    },
+    {
+      "el": "Μπορείτε να μου **χαλάσετε** είκοσι ευρώ;",
+      "de": "Können Sie mir zwanzig Euro **wechseln**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "χαλα-",
+      "einmal": "χαλασ-"
+    },
+    "tip": "Das **-α-** bleibt: **-ασ-** statt -ησ-: χαλάω → χ**ά**λασα (wie γελάω).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χαλάω",
+          "χαλάς",
+          "χαλάει",
+          "χαλάμε",
+          "χαλάτε",
+          "χαλάνε"
+        ],
+        "ich": "ich mache kaputt",
+        "el": "**Χαλάω** πάντα τα κινητά μου!",
+        "de": "Ich **mache** immer meine Handys **kaputt**!"
+      },
+      "imperfekt": {
+        "forms": [
+          "χαλούσα",
+          "χαλούσες",
+          "χαλούσε",
+          "χαλούσαμε",
+          "χαλούσατε",
+          "χαλούσαν"
+        ],
+        "ich": "ich machte kaputt (gerade / oft)",
+        "el": "Μικρός **χαλούσα** τα παιχνίδια μου.",
+        "de": "Als Kind **machte** ich meine Spielsachen **kaputt**."
+      },
+      "aorist": {
+        "forms": [
+          "χάλασα",
+          "χάλασες",
+          "χάλασε",
+          "χαλάσαμε",
+          "χαλάσατε",
+          "χάλασαν"
+        ],
+        "ich": "ich machte kaputt (einmal)",
+        "el": "**Χάλασα** τον υπολογιστή.",
+        "de": "Ich **habe** den Computer **kaputt gemacht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χαλάω",
+          "θα χαλάς",
+          "θα χαλάει",
+          "θα χαλάμε",
+          "θα χαλάτε",
+          "θα χαλάνε"
+        ],
+        "ich": "ich werde (oft) kaputt machen",
+        "el": "Δεν **θα χαλάω** λεφτά για ρούχα.",
+        "de": "Ich **werde** kein Geld mehr für Kleidung **ausgeben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χαλάσω",
+          "θα χαλάσεις",
+          "θα χαλάσει",
+          "θα χαλάσουμε",
+          "θα χαλάσετε",
+          "θα χαλάσουν"
+        ],
+        "ich": "ich werde kaputt machen",
+        "el": "Δεν **θα** σου **χαλάσω** την έκπληξη.",
+        "de": "Ich **werde** dir die Überraschung nicht **verderben**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔧"
+}

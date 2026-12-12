@@ -1,0 +1,41 @@
+{
+  "id": "evdomada",
+  "greek": "εβδομάδα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Woche",
+  "parts": [
+    {
+      "id": "epta"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "mera"
+    },
+    {
+      "id": "minas"
+    },
+    {
+      "id": "savvatokyriako"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **εβδομάδα** έχει επτά μέρες.",
+      "de": "Die **Woche** hat sieben Tage."
+    },
+    {
+      "el": "Την άλλη **εβδομάδα** πάω στην Ελλάδα.",
+      "de": "Nächste **Woche** fahre ich nach Griechenland."
+    },
+    {
+      "el": "Καλή **εβδομάδα**!",
+      "de": "Schöne **Woche**!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗓️"
+}

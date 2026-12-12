@@ -1,0 +1,41 @@
+{
+  "id": "evkairia",
+  "greek": "ευκαιρία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Gelegenheit; das Schnäppchen",
+  "parts": [
+    {
+      "id": "kairos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "tychi"
+    },
+    {
+      "id": "dynaton"
+    },
+    {
+      "id": "prosfora"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι μια καλή **ευκαιρία**.",
+      "de": "Das ist eine gute **Gelegenheit**."
+    },
+    {
+      "el": "Μη χάσεις την **ευκαιρία**!",
+      "de": "Verpass die **Gelegenheit** nicht!"
+    },
+    {
+      "el": "Δεν είχα **ευκαιρία** να του μιλήσω.",
+      "de": "Ich hatte keine **Gelegenheit**, mit ihm zu sprechen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🍀"
+}

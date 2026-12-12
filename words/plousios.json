@@ -1,0 +1,38 @@
+{
+  "id": "plousios",
+  "greek": "πλούσιος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "reich (πλούσιος, πλούσια, πλούσιο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chrimata"
+    },
+    {
+      "id": "tycheros"
+    },
+    {
+      "id": "ftochos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν είμαι **πλούσιος**.",
+      "de": "Ich bin nicht **reich**."
+    },
+    {
+      "el": "Έχει έναν **πλούσιο** θείο.",
+      "de": "Sie hat einen **reichen** Onkel."
+    },
+    {
+      "el": "Είναι μια **πλούσια** χώρα.",
+      "de": "Es ist ein **reiches** Land."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤑"
+}

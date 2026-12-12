@@ -1,0 +1,116 @@
+{
+  "id": "katharizo",
+  "greek": "καθαρίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "putzen, sauber machen",
+  "parts": [
+    {
+      "id": "katharos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "pleno"
+    },
+    {
+      "id": "katharos"
+    },
+    {
+      "id": "vromikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Καθαρίζω** το σπίτι το Σάββατο.",
+      "de": "Samstags **putze** ich das Haus."
+    },
+    {
+      "el": "Ποιος θα **καθαρίσει** την κουζίνα;",
+      "de": "Wer **putzt** die Küche?"
+    },
+    {
+      "el": "**Καθαρίζει** τα παράθυρα.",
+      "de": "Sie **putzt** die Fenster."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καθαριζ-",
+      "einmal": "καθαρισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: καθαρίζω → καθ**ά**ρισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "καθαρίζω",
+          "καθαρίζεις",
+          "καθαρίζει",
+          "καθαρίζουμε",
+          "καθαρίζετε",
+          "καθαρίζουν"
+        ],
+        "ich": "ich putze",
+        "el": "**Καθαρίζω** το σπίτι το Σάββατο.",
+        "de": "Samstags **putze** ich das Haus."
+      },
+      "imperfekt": {
+        "forms": [
+          "καθάριζα",
+          "καθάριζες",
+          "καθάριζε",
+          "καθαρίζαμε",
+          "καθαρίζατε",
+          "καθάριζαν"
+        ],
+        "ich": "ich putzte (gerade / oft)",
+        "el": "**Καθάριζα** όταν ήρθες.",
+        "de": "Ich **putzte** gerade, als du kamst."
+      },
+      "aorist": {
+        "forms": [
+          "καθάρισα",
+          "καθάρισες",
+          "καθάρισε",
+          "καθαρίσαμε",
+          "καθαρίσατε",
+          "καθάρισαν"
+        ],
+        "ich": "ich putzte (einmal)",
+        "el": "Χθες **καθάρισα** το μπάνιο.",
+        "de": "Gestern **habe** ich das Bad **geputzt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα καθαρίζω",
+          "θα καθαρίζεις",
+          "θα καθαρίζει",
+          "θα καθαρίζουμε",
+          "θα καθαρίζετε",
+          "θα καθαρίζουν"
+        ],
+        "ich": "ich werde (oft) putzen",
+        "el": "**Θα καθαρίζω** μία φορά την εβδομάδα.",
+        "de": "Ich **werde** einmal pro Woche **putzen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα καθαρίσω",
+          "θα καθαρίσεις",
+          "θα καθαρίσει",
+          "θα καθαρίσουμε",
+          "θα καθαρίσετε",
+          "θα καθαρίσουν"
+        ],
+        "ich": "ich werde putzen",
+        "el": "**Θα καθαρίσω** το δωμάτιό μου.",
+        "de": "Ich **werde** mein Zimmer **putzen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧹"
+}

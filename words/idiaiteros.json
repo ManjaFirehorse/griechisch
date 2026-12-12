@@ -1,0 +1,38 @@
+{
+  "id": "idiaiteros",
+  "greek": "ιδιαίτερος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "besonders, eigen (ιδιαίτερος, ιδιαίτερη, ιδιαίτερο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xechoristos"
+    },
+    {
+      "id": "diaforetikos"
+    },
+    {
+      "id": "synithismenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει μια **ιδιαίτερη** φωνή.",
+      "de": "Sie hat eine **besondere** Stimme."
+    },
+    {
+      "el": "Αυτό το φαγητό έχει **ιδιαίτερη** γεύση.",
+      "de": "Dieses Essen hat einen **besonderen** Geschmack."
+    },
+    {
+      "el": "Είναι ένας **ιδιαίτερος** άνθρωπος.",
+      "de": "Er ist ein **besonderer** Mensch."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "✨"
+}

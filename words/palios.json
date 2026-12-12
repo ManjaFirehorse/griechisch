@@ -2,6 +2,42 @@
   "id": "palios",
   "greek": "παλιός",
   "article": "",
-  "german": "alt",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "alt (Dinge), ehemalig (παλιός, παλιά, παλιό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "archaios"
+    },
+    {
+      "id": "ilikiomenos",
+      "note": "nur für Menschen"
+    },
+    {
+      "id": "kainourgios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω σε ένα **παλιό** σπίτι.",
+      "de": "Ich wohne in einem **alten** Haus."
+    },
+    {
+      "el": "Είναι ένας **παλιός** φίλος.",
+      "de": "Er ist ein **alter** Freund."
+    },
+    {
+      "el": "Η **παλιά** πόλη είναι πολύ όμορφη.",
+      "de": "Die **Alt**stadt ist sehr schön."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Verwandt mit παλαιός wie in **Paläo**ntologie."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏚️"
 }

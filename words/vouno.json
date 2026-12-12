@@ -1,0 +1,39 @@
+{
+  "id": "vouno",
+  "greek": "βουνό",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Berg",
+  "gender_note": "Achtung: im Deutschen „der Berg“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lofos"
+    },
+    {
+      "id": "anevaino"
+    },
+    {
+      "id": "thalassa",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο Όλυμπος είναι ψηλό **βουνό**.",
+      "de": "Der Olymp ist ein hoher **Berg**."
+    },
+    {
+      "el": "Τον χειμώνα πάμε στο **βουνό**.",
+      "de": "Im Winter fahren wir in die **Berge**."
+    },
+    {
+      "el": "Θάλασσα ή **βουνό**;",
+      "de": "Meer oder **Berge**?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⛰️"
+}

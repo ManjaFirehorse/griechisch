@@ -1,0 +1,41 @@
+{
+  "id": "nostimos",
+  "greek": "νόστιμος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "lecker (νόστιμος, νόστιμη, νόστιμο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "kalos"
+    },
+    {
+      "id": "glykos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το φαγητό είναι πολύ **νόστιμο**.",
+      "de": "Das Essen ist sehr **lecker**."
+    },
+    {
+      "el": "Τι **νόστιμη** σάλτσα!",
+      "de": "Was für eine **leckere** Soße!"
+    },
+    {
+      "el": "Εδώ έχει **νόστιμες** πίτες.",
+      "de": "Hier gibt es **leckere** Pitas."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Von **νόστος** (Heimkehr) wie in **Nost**algie: lecker ist, was nach Zuhause schmeckt."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😋"
+}

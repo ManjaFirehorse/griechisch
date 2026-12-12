@@ -1,0 +1,45 @@
+{
+  "id": "konta-mallia",
+  "greek": "κοντά μαλλιά",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "kurze Haare",
+  "parts": [
+    {
+      "id": "kontos"
+    },
+    {
+      "id": "mallia"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kommotirio"
+    },
+    {
+      "id": "kourema"
+    },
+    {
+      "id": "makria-mallia",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η Άννα έχει **κοντά μαλλιά**.",
+      "de": "Anna hat **kurze Haare**."
+    },
+    {
+      "el": "Θέλω **κοντά μαλλιά**.",
+      "de": "Ich möchte **kurze Haare**."
+    },
+    {
+      "el": "Σου πάνε τα **κοντά μαλλιά**!",
+      "de": "**Kurze Haare** stehen dir!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💇‍♀️"
+}

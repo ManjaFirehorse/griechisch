@@ -1,0 +1,45 @@
+{
+  "id": "politis",
+  "greek": "πολίτης",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Bürger",
+  "parts": [
+    {
+      "id": "poli"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "anthropos"
+    },
+    {
+      "id": "katoikos"
+    },
+    {
+      "id": "poli"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι Έλληνας **πολίτης**.",
+      "de": "Er ist griechischer **Staatsbürger**."
+    },
+    {
+      "el": "Οι **πολίτες** είναι στον δρόμο.",
+      "de": "Die **Bürger** sind auf der Straße."
+    },
+    {
+      "el": "Κάθε **πολίτης** μπορεί να μιλήσει.",
+      "de": "Jeder **Bürger** kann sprechen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Poli**tik ist das, was die πολίτες (Bürger) angeht."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🪪"
+}

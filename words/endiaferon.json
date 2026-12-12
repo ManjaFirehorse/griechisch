@@ -1,0 +1,38 @@
+{
+  "id": "endiaferon",
+  "greek": "ενδιαφέρον",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Interesse; (als Adjektiv) interessant",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "erotisi"
+    },
+    {
+      "id": "prosochi"
+    },
+    {
+      "id": "varetos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **ενδιαφέρον** για τη μουσική.",
+      "de": "Ich habe **Interesse** an Musik."
+    },
+    {
+      "el": "Το βιβλίο έχει **ενδιαφέρον**.",
+      "de": "Das Buch ist **interessant**."
+    },
+    {
+      "el": "Είναι ένα **ενδιαφέρον** θέμα.",
+      "de": "Es ist ein **interessantes** Thema."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧐"
+}

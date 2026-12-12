@@ -1,0 +1,37 @@
+{
+  "id": "etaireia",
+  "greek": "εταιρεία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Firma (auch: εταιρία)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "douleia"
+    },
+    {
+      "id": "grafeio"
+    },
+    {
+      "id": "ypallilos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δουλεύω σε μια μεγάλη **εταιρεία**.",
+      "de": "Ich arbeite in einer großen **Firma**."
+    },
+    {
+      "el": "Η **εταιρεία** είναι στο κέντρο.",
+      "de": "Die **Firma** ist im Zentrum."
+    },
+    {
+      "el": "Πώς λέγεται η **εταιρεία** σου;",
+      "de": "Wie heißt deine **Firma**?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏢"
+}

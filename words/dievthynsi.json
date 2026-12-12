@@ -1,0 +1,37 @@
+{
+  "id": "dievthynsi",
+  "greek": "διεύθυνση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Adresse; die Leitung",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dromos"
+    },
+    {
+      "id": "arithmos"
+    },
+    {
+      "id": "spiti"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ποια είναι η **διεύθυνσή** σας;",
+      "de": "Wie ist Ihre **Adresse**?"
+    },
+    {
+      "el": "Γράψε μου τη **διεύθυνση**.",
+      "de": "Schreib mir die **Adresse** auf."
+    },
+    {
+      "el": "Έχω καινούργια **διεύθυνση**.",
+      "de": "Ich habe eine neue **Adresse**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📍"
+}

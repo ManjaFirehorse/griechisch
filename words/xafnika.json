@@ -1,0 +1,38 @@
+{
+  "id": "xafnika",
+  "greek": "ξαφνικά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "plötzlich",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "amesos"
+    },
+    {
+      "id": "grigora"
+    },
+    {
+      "id": "arga",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ξαφνικά** άρχισε να βρέχει.",
+      "de": "**Plötzlich** fing es an zu regnen."
+    },
+    {
+      "el": "Έφυγε **ξαφνικά**.",
+      "de": "Er ist **plötzlich** gegangen."
+    },
+    {
+      "el": "**Ξαφνικά** χτύπησε το τηλέφωνο.",
+      "de": "**Plötzlich** klingelte das Telefon."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⚡"
+}

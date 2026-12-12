@@ -1,0 +1,37 @@
+{
+  "id": "manatzer",
+  "greek": "μάνατζερ",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Manager, die Managerin (ο/η μάνατζερ)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dievthyntis"
+    },
+    {
+      "id": "afentiko"
+    },
+    {
+      "id": "etaireia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **μάνατζερ** του συγκροτήματος είναι εδώ.",
+      "de": "Der **Manager** der Band ist hier."
+    },
+    {
+      "el": "Μιλάω με τον **μάνατζερ**.",
+      "de": "Ich spreche mit dem **Manager**."
+    },
+    {
+      "el": "Είναι **μάνατζερ** σε μια εταιρεία.",
+      "de": "Sie ist **Managerin** in einer Firma."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💼"
+}

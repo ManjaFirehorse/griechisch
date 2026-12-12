@@ -1,0 +1,116 @@
+{
+  "id": "pistevo",
+  "greek": "πιστεύω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "glauben",
+  "parts": [
+    {
+      "id": "pisti"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "nomizo"
+    },
+    {
+      "id": "alitheia"
+    },
+    {
+      "id": "amfivallo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε **πιστεύω**.",
+      "de": "Ich **glaube** dir."
+    },
+    {
+      "el": "Δεν το **πιστεύω**!",
+      "de": "Ich **glaube** es nicht!"
+    },
+    {
+      "el": "**Πιστεύεις** στην αγάπη;",
+      "de": "**Glaubst** du an die Liebe?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "πιστευ-",
+      "einmal": "πιστεψ-"
+    },
+    "tip": "**-ευ-** wird **-εψ-**: πιστεύω → π**ί**στεψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πιστεύω",
+          "πιστεύεις",
+          "πιστεύει",
+          "πιστεύουμε",
+          "πιστεύετε",
+          "πιστεύουν"
+        ],
+        "ich": "ich glaube",
+        "el": "Σε **πιστεύω**.",
+        "de": "Ich **glaube** dir."
+      },
+      "imperfekt": {
+        "forms": [
+          "πίστευα",
+          "πίστευες",
+          "πίστευε",
+          "πιστεύαμε",
+          "πιστεύατε",
+          "πίστευαν"
+        ],
+        "ich": "ich glaubte (gerade / oft)",
+        "el": "Μικρός **πίστευα** στα παραμύθια.",
+        "de": "Als Kind **glaubte** ich an Märchen."
+      },
+      "aorist": {
+        "forms": [
+          "πίστεψα",
+          "πίστεψες",
+          "πίστεψε",
+          "πιστέψαμε",
+          "πιστέψατε",
+          "πίστεψαν"
+        ],
+        "ich": "ich glaubte (einmal)",
+        "el": "Δεν τον **πίστεψα**.",
+        "de": "Ich **habe** ihm nicht **geglaubt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πιστεύω",
+          "θα πιστεύεις",
+          "θα πιστεύει",
+          "θα πιστεύουμε",
+          "θα πιστεύετε",
+          "θα πιστεύουν"
+        ],
+        "ich": "ich werde (oft) glauben",
+        "el": "Πάντα **θα πιστεύω** σε σένα.",
+        "de": "Ich **werde** immer an dich **glauben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πιστέψω",
+          "θα πιστέψεις",
+          "θα πιστέψει",
+          "θα πιστέψουμε",
+          "θα πιστέψετε",
+          "θα πιστέψουν"
+        ],
+        "ich": "ich werde glauben",
+        "el": "Δεν **θα** το **πιστέψω** ποτέ.",
+        "de": "Das **werde** ich nie **glauben**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🕊️"
+}

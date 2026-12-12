@@ -1,0 +1,41 @@
+{
+  "id": "scholi",
+  "greek": "σχολή",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Fachschule, die Fakultät",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "scholeio"
+    },
+    {
+      "id": "panepistimio"
+    },
+    {
+      "id": "foititis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πηγαίνω σε μια **σχολή** χορού.",
+      "de": "Ich gehe auf eine Tanz**schule**."
+    },
+    {
+      "el": "Η **σχολή** μου είναι στο κέντρο.",
+      "de": "Meine **Fakultät** ist im Zentrum."
+    },
+    {
+      "el": "Τελείωσε τη **σχολή** πέρσι.",
+      "de": "Sie hat die **Fachschule** letztes Jahr beendet."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Von σχολή kommt das deutsche Wort **Schule**."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎓"
+}

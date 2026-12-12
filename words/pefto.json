@@ -1,0 +1,112 @@
+{
+  "id": "pefto",
+  "greek": "πέφτω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "fallen, hinfallen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "richno"
+    },
+    {
+      "id": "kylao"
+    },
+    {
+      "id": "sikonomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πέφτω** συχνά από το ποδήλατο.",
+      "de": "Ich **falle** oft vom Fahrrad."
+    },
+    {
+      "el": "**Έπεσε** το ποτήρι!",
+      "de": "Das Glas ist **heruntergefallen**!"
+    },
+    {
+      "el": "Πρόσεχε, θα **πέσεις**!",
+      "de": "Pass auf, du **fällst** gleich!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "πεφτ-",
+      "einmal": "πεσ-"
+    },
+    "tip": "Unregelmäßig: **-φτ-** wird **-σ-**: πέφτω → **έ**πεσα, θα π**έ**σω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πέφτω",
+          "πέφτεις",
+          "πέφτει",
+          "πέφτουμε",
+          "πέφτετε",
+          "πέφτουν"
+        ],
+        "ich": "ich falle",
+        "el": "**Πέφτω** συχνά από το ποδήλατο.",
+        "de": "Ich **falle** oft vom Fahrrad."
+      },
+      "imperfekt": {
+        "forms": [
+          "έπεφτα",
+          "έπεφτες",
+          "έπεφτε",
+          "πέφταμε",
+          "πέφτατε",
+          "έπεφταν"
+        ],
+        "ich": "ich fiel (gerade / oft)",
+        "el": "Στο σκι **έπεφτα** συνέχεια.",
+        "de": "Beim Skifahren **fiel** ich ständig **hin**."
+      },
+      "aorist": {
+        "forms": [
+          "έπεσα",
+          "έπεσες",
+          "έπεσε",
+          "πέσαμε",
+          "πέσατε",
+          "έπεσαν"
+        ],
+        "ich": "ich fiel (einmal)",
+        "el": "**Έπεσα** στις σκάλες.",
+        "de": "Ich **bin** auf der Treppe **hingefallen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πέφτω",
+          "θα πέφτεις",
+          "θα πέφτει",
+          "θα πέφτουμε",
+          "θα πέφτετε",
+          "θα πέφτουν"
+        ],
+        "ich": "ich werde (oft) fallen",
+        "el": "Στην αρχή **θα πέφτω** συχνά.",
+        "de": "Am Anfang **werde** ich oft **hinfallen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πέσω",
+          "θα πέσεις",
+          "θα πέσει",
+          "θα πέσουμε",
+          "θα πέσετε",
+          "θα πέσουν"
+        ],
+        "ich": "ich werde fallen",
+        "el": "Βοήθεια, **θα πέσω**!",
+        "de": "Hilfe, ich **falle** gleich!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🍂"
+}

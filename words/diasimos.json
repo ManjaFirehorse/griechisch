@@ -1,0 +1,38 @@
+{
+  "id": "diasimos",
+  "greek": "διάσημος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "berühmt (διάσημος, διάσημη, διάσημο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gnostos"
+    },
+    {
+      "id": "thavmastis"
+    },
+    {
+      "id": "agnostos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **διάσημος** τραγουδιστής.",
+      "de": "Er ist ein **berühmter** Sänger."
+    },
+    {
+      "el": "Θέλει να γίνει **διάσημη**.",
+      "de": "Sie möchte **berühmt** werden."
+    },
+    {
+      "el": "Η Ακρόπολη είναι **διάσημη**.",
+      "de": "Die Akropolis ist **berühmt**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌟"
+}

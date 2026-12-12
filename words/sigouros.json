@@ -1,0 +1,38 @@
+{
+  "id": "sigouros",
+  "greek": "σίγουρος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "sicher, gewiss (σίγουρος, σίγουρη, σίγουρο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vevaios"
+    },
+    {
+      "id": "xekatharos"
+    },
+    {
+      "id": "isos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είσαι **σίγουρη**;",
+      "de": "Bist du **sicher**?"
+    },
+    {
+      "el": "Δεν είμαι **σίγουρος**.",
+      "de": "Ich bin nicht **sicher**."
+    },
+    {
+      "el": "Ένα είναι **σίγουρο**.",
+      "de": "Eins ist **sicher**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👍"
+}

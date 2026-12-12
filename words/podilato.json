@@ -1,0 +1,45 @@
+{
+  "id": "podilato",
+  "greek": "ποδήλατο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Fahrrad",
+  "parts": [
+    {
+      "id": "podi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "avtokinito"
+    },
+    {
+      "id": "michani"
+    },
+    {
+      "id": "kranos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πηγαίνω στη δουλειά με το **ποδήλατο**.",
+      "de": "Ich fahre mit dem **Fahrrad** zur Arbeit."
+    },
+    {
+      "el": "Το **ποδήλατό** μου είναι κόκκινο.",
+      "de": "Mein **Fahrrad** ist rot."
+    },
+    {
+      "el": "Κάνεις **ποδήλατο**;",
+      "de": "Fährst du **Fahrrad**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "πόδι (Fuß) wie in **Pod**est und **Pod**ologe: das Rad, das man mit den Füßen antreibt."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚲"
+}

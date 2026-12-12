@@ -1,0 +1,115 @@
+{
+  "id": "aisthanomai",
+  "greek": "αισθάνομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "(sich) fühlen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "niotho"
+    },
+    {
+      "id": "synaisthima"
+    },
+    {
+      "id": "lypamai"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αισθάνομαι** πολύ καλά.",
+      "de": "Ich **fühle** mich sehr gut."
+    },
+    {
+      "el": "Πώς **αισθάνεσαι**;",
+      "de": "Wie **fühlst** du dich?"
+    },
+    {
+      "el": "Δεν **αισθάνεται** καλά σήμερα.",
+      "de": "Sie **fühlt** sich heute nicht gut."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Davon kommt **Ästhet**ik: was man mit den Sinnen fühlt. Und **An-ästhes**ie: ohne Gefühl."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "αισθαν-",
+      "einmal": "αισθανθ-"
+    },
+    "tip": "Endet auf **-ομαι**, der Aorist auf **-θηκα**: αισθάνομαι → αισθ**άνθηκα**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αισθάνομαι",
+          "αισθάνεσαι",
+          "αισθάνεται",
+          "αισθανόμαστε",
+          "αισθάνεστε",
+          "αισθάνονται"
+        ],
+        "ich": "ich fühle mich",
+        "el": "**Αισθάνομαι** πολύ καλά.",
+        "de": "Ich **fühle** mich sehr gut."
+      },
+      "imperfekt": {
+        "forms": [
+          "αισθανόμουν",
+          "αισθανόσουν",
+          "αισθανόταν",
+          "αισθανόμασταν",
+          "αισθανόσασταν",
+          "αισθάνονταν"
+        ],
+        "ich": "ich fühlte mich (gerade / oft)",
+        "el": "**Αισθανόμουν** μόνος.",
+        "de": "Ich **fühlte** mich allein."
+      },
+      "aorist": {
+        "forms": [
+          "αισθάνθηκα",
+          "αισθάνθηκες",
+          "αισθάνθηκε",
+          "αισθανθήκαμε",
+          "αισθανθήκατε",
+          "αισθάνθηκαν"
+        ],
+        "ich": "ich fühlte mich (einmal)",
+        "el": "Ξαφνικά **αισθάνθηκα** άσχημα.",
+        "de": "Plötzlich **fühlte** ich mich schlecht."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αισθάνομαι",
+          "θα αισθάνεσαι",
+          "θα αισθάνεται",
+          "θα αισθανόμαστε",
+          "θα αισθάνεστε",
+          "θα αισθάνονται"
+        ],
+        "ich": "ich werde mich (oft) fühlen",
+        "el": "Εδώ **θα αισθάνομαι** σαν στο σπίτι μου.",
+        "de": "Hier **werde** ich mich wie zu Hause **fühlen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αισθανθώ",
+          "θα αισθανθείς",
+          "θα αισθανθεί",
+          "θα αισθανθούμε",
+          "θα αισθανθείτε",
+          "θα αισθανθούν"
+        ],
+        "ich": "ich werde mich fühlen",
+        "el": "Αύριο **θα αισθανθώ** καλύτερα.",
+        "de": "Morgen **werde** ich mich besser **fühlen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💗"
+}

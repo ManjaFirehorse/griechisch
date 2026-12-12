@@ -1,0 +1,37 @@
+{
+  "id": "geitonas",
+  "greek": "γείτονας",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Nachbar",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dipla"
+    },
+    {
+      "id": "geitonia"
+    },
+    {
+      "id": "filos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **γείτονας** έχει σκύλο.",
+      "de": "Der **Nachbar** hat einen Hund."
+    },
+    {
+      "el": "Οι **γείτονες** κάνουν φασαρία.",
+      "de": "Die **Nachbarn** machen Krach."
+    },
+    {
+      "el": "Έχουμε καλούς **γείτονες**.",
+      "de": "Wir haben gute **Nachbarn**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏘️"
+}

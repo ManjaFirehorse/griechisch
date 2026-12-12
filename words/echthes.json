@@ -1,0 +1,39 @@
+{
+  "id": "echthes",
+  "greek": "εχθές",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "gestern",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chthes",
+      "note": "kürzer, genauso häufig"
+    },
+    {
+      "id": "prochthes"
+    },
+    {
+      "id": "avrio",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Εχθές** ήμουν στο σινεμά.",
+      "de": "**Gestern** war ich im Kino."
+    },
+    {
+      "el": "Τι έκανες **εχθές**;",
+      "de": "Was hast du **gestern** gemacht?"
+    },
+    {
+      "el": "**Εχθές** το βράδυ έβρεξε.",
+      "de": "**Gestern** Abend hat es geregnet."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⏪"
+}

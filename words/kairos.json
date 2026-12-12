@@ -1,0 +1,38 @@
+{
+  "id": "kairos",
+  "greek": "καιρός",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Wetter; die Zeit",
+  "gender_note": "Achtung: im Deutschen „das Wetter“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vrechei"
+    },
+    {
+      "id": "liakada"
+    },
+    {
+      "id": "chronos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **καιρό** κάνει σήμερα;",
+      "de": "Wie ist heute das **Wetter**?"
+    },
+    {
+      "el": "Ο **καιρός** είναι καλός.",
+      "de": "Das **Wetter** ist gut."
+    },
+    {
+      "el": "Έχω **καιρό** να σε δω.",
+      "de": "Ich habe dich lange **Zeit** nicht gesehen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌤️"
+}

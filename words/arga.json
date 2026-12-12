@@ -1,0 +1,38 @@
+{
+  "id": "arga",
+  "greek": "αργά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "langsam; spät",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "siga"
+    },
+    {
+      "id": "argotera"
+    },
+    {
+      "id": "grigora",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μιλήστε πιο **αργά**, παρακαλώ.",
+      "de": "Sprechen Sie bitte **langsamer**."
+    },
+    {
+      "el": "Είναι **αργά**, πάω για ύπνο.",
+      "de": "Es ist **spät**, ich gehe schlafen."
+    },
+    {
+      "el": "Περπατάει πολύ **αργά**.",
+      "de": "Er geht sehr **langsam**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🐌"
+}

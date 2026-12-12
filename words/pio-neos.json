@@ -1,0 +1,45 @@
+{
+  "id": "pio-neos",
+  "greek": "πιο νέος",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "jünger; neuer (πιο νέος, πιο νέα, πιο νέο)",
+  "parts": [
+    {
+      "id": "pio"
+    },
+    {
+      "id": "neos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "neos"
+    },
+    {
+      "id": "mikros"
+    },
+    {
+      "id": "palios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η αδελφή μου είναι **πιο νέα** από μένα.",
+      "de": "Meine Schwester ist **jünger** als ich."
+    },
+    {
+      "el": "Θέλω ένα **πιο νέο** κινητό.",
+      "de": "Ich möchte ein **neueres** Handy."
+    },
+    {
+      "el": "Φαίνεσαι **πιο νέος**!",
+      "de": "Du siehst **jünger** aus!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👶"
+}

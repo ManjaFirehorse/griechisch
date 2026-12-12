@@ -1,0 +1,37 @@
+{
+  "id": "pantos",
+  "greek": "πάντως",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "jedenfalls, auf jeden Fall",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "omos"
+    },
+    {
+      "id": "sigoura"
+    },
+    {
+      "id": "telika"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Εγώ **πάντως** δεν πάω.",
+      "de": "Ich gehe **jedenfalls** nicht."
+    },
+    {
+      "el": "**Πάντως**, το φαγητό ήταν καλό.",
+      "de": "Das Essen war **jedenfalls** gut."
+    },
+    {
+      "el": "Δεν ξέρω, **πάντως** ευχαριστώ.",
+      "de": "Ich weiß nicht, **jedenfalls** danke."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤔"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ekfrasi",
+  "greek": "έκφραση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Ausdruck",
+  "gender_note": "Achtung: im Deutschen „der Ausdruck“.",
+  "parts": [
+    {
+      "id": "frasi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "frasi"
+    },
+    {
+      "id": "lexi"
+    },
+    {
+      "id": "prosopo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μαθαίνω μια νέα **έκφραση**.",
+      "de": "Ich lerne einen neuen **Ausdruck**."
+    },
+    {
+      "el": "Τι σημαίνει αυτή η **έκφραση**;",
+      "de": "Was bedeutet dieser **Ausdruck**?"
+    },
+    {
+      "el": "Είχε μια περίεργη **έκφραση** στο πρόσωπο.",
+      "de": "Er hatte einen seltsamen Gesichts**ausdruck**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗣️"
+}

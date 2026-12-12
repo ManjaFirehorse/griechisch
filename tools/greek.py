@@ -280,7 +280,13 @@ def parse_form(body):
 
 
 def open_entries():
-    issues = api("/issues?state=open&per_page=100", token=github_token())
+    token, issues, page = github_token(), [], 1
+    while True:  # GitHub gives at most 100 per page
+        chunk = api(f"/issues?state=open&per_page=100&page={page}", token=token)
+        issues += chunk
+        if len(chunk) < 100:
+            break
+        page += 1
     out = []
     for i in issues:
         if "pull_request" in i:

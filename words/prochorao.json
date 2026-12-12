@@ -1,0 +1,116 @@
+{
+  "id": "prochorao",
+  "greek": "προχωράω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "weitergehen, vorankommen",
+  "parts": [
+    {
+      "id": "chorao"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "synechizo"
+    },
+    {
+      "id": "pigaino"
+    },
+    {
+      "id": "stamatao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Προχωράω** σιγά σιγά.",
+      "de": "Ich **gehe** langsam **weiter**."
+    },
+    {
+      "el": "**Προχωρήστε**, παρακαλώ!",
+      "de": "**Gehen** Sie bitte **weiter**!"
+    },
+    {
+      "el": "Η δουλειά **προχωράει** καλά.",
+      "de": "Die Arbeit **kommt** gut **voran**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "προχωρα-",
+      "einmal": "προχωρησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): προχωράω → προχ**ώ**ρησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "προχωράω",
+          "προχωράς",
+          "προχωράει",
+          "προχωράμε",
+          "προχωράτε",
+          "προχωράνε"
+        ],
+        "ich": "ich gehe weiter",
+        "el": "**Προχωράω** σιγά σιγά.",
+        "de": "Ich **gehe** langsam **weiter**."
+      },
+      "imperfekt": {
+        "forms": [
+          "προχωρούσα",
+          "προχωρούσες",
+          "προχωρούσε",
+          "προχωρούσαμε",
+          "προχωρούσατε",
+          "προχωρούσαν"
+        ],
+        "ich": "ich ging weiter (gerade / oft)",
+        "el": "**Προχωρούσα** μόνη στον δρόμο.",
+        "de": "Ich **ging** allein auf der Straße **weiter**."
+      },
+      "aorist": {
+        "forms": [
+          "προχώρησα",
+          "προχώρησες",
+          "προχώρησε",
+          "προχωρήσαμε",
+          "προχωρήσατε",
+          "προχώρησαν"
+        ],
+        "ich": "ich ging weiter (einmal)",
+        "el": "**Προχώρησα** λίγα μέτρα.",
+        "de": "Ich **bin** ein paar Meter **weitergegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα προχωράω",
+          "θα προχωράς",
+          "θα προχωράει",
+          "θα προχωράμε",
+          "θα προχωράτε",
+          "θα προχωράνε"
+        ],
+        "ich": "ich werde (oft) weitergehen",
+        "el": "**Θα προχωράω** λίγο κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag ein bisschen **vorankommen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα προχωρήσω",
+          "θα προχωρήσεις",
+          "θα προχωρήσει",
+          "θα προχωρήσουμε",
+          "θα προχωρήσετε",
+          "θα προχωρήσουν"
+        ],
+        "ich": "ich werde weitergehen",
+        "el": "**Θα προχωρήσω** μέχρι τη γωνία.",
+        "de": "Ich **werde** bis zur Ecke **weitergehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚶"
+}

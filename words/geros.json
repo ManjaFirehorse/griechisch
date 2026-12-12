@@ -1,7 +1,42 @@
 {
   "id": "geros",
   "greek": "γέρος",
-  "article": "",
-  "german": "alt; der alte Mann",
-  "full": false
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der alte Mann, der Alte",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ilikiomenos"
+    },
+    {
+      "id": "pappous"
+    },
+    {
+      "id": "neos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **γέρος** κάθεται στο καφενείο.",
+      "de": "Der **alte Mann** sitzt im Kafenion."
+    },
+    {
+      "el": "Ένας **γέρος** μου έδειξε τον δρόμο.",
+      "de": "Ein **alter Mann** zeigte mir den Weg."
+    },
+    {
+      "el": "Δεν είμαι **γέρος**!",
+      "de": "Ich bin kein **alter Mann**!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Davon kommt **Ger**ontologie, die Lehre vom Altern. „Der ältere Herr“ klingt höflicher: ο ηλικιωμένος."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👴"
 }

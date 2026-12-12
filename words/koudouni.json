@@ -2,6 +2,37 @@
   "id": "koudouni",
   "greek": "κουδούνι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Klingel, die Glocke",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Klingel“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "koudounizo"
+    },
+    {
+      "id": "chtypao"
+    },
+    {
+      "id": "kampana"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Χτυπάει το **κουδούνι**.",
+      "de": "Es **klingelt**."
+    },
+    {
+      "el": "Ποιο είναι το **κουδούνι** σου;",
+      "de": "Welche ist deine **Klingel**?"
+    },
+    {
+      "el": "Το **κουδούνι** δεν δουλεύει.",
+      "de": "Die **Klingel** funktioniert nicht."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔔"
 }

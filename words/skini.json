@@ -1,0 +1,41 @@
+{
+  "id": "skini",
+  "greek": "σκηνή",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Bühne; die Szene; das Zelt",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "theatro"
+    },
+    {
+      "id": "parastasi"
+    },
+    {
+      "id": "koino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο τραγουδιστής ανεβαίνει στη **σκηνή**.",
+      "de": "Der Sänger geht auf die **Bühne**."
+    },
+    {
+      "el": "Μου αρέσει αυτή η **σκηνή** της ταινίας.",
+      "de": "Mir gefällt diese **Szene** des Films."
+    },
+    {
+      "el": "Κοιμόμαστε σε **σκηνή**.",
+      "de": "Wir schlafen im **Zelt**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "σκηνή = **Szen**e."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🎭"
+}

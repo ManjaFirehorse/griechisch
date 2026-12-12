@@ -1,0 +1,48 @@
+{
+  "id": "ypnodomatio",
+  "greek": "υπνοδωμάτιο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Schlafzimmer",
+  "parts": [
+    {
+      "id": "ypnos"
+    },
+    {
+      "id": "domatio"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "domatio"
+    },
+    {
+      "id": "krevati"
+    },
+    {
+      "id": "saloni"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **υπνοδωμάτιο** είναι μικρό.",
+      "de": "Das **Schlafzimmer** ist klein."
+    },
+    {
+      "el": "Το σπίτι έχει δύο **υπνοδωμάτια**.",
+      "de": "Das Haus hat zwei **Schlafzimmer**."
+    },
+    {
+      "el": "Κοιμάται στο **υπνοδωμάτιο**.",
+      "de": "Er schläft im **Schlafzimmer**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "ύπνος (Schlaf) steckt in **Hypno**se."
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🛏️"
+}

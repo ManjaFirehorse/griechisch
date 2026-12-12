@@ -1,0 +1,38 @@
+{
+  "id": "periergos",
+  "greek": "περίεργος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "neugierig; seltsam (περίεργος, περίεργη, περίεργο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "paraxenos"
+    },
+    {
+      "id": "mystiriodis"
+    },
+    {
+      "id": "synithismenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι πολύ **περίεργη**!",
+      "de": "Ich bin sehr **neugierig**!"
+    },
+    {
+      "el": "Άκουσα έναν **περίεργο** θόρυβο.",
+      "de": "Ich habe ein **seltsames** Geräusch gehört."
+    },
+    {
+      "el": "Είναι λίγο **περίεργος** άνθρωπος.",
+      "de": "Er ist ein etwas **seltsamer** Mensch."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🐱"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lypimenos",
+  "greek": "λυπημένος",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "traurig (λυπημένος, λυπημένη, λυπημένο)",
+  "parts": [
+    {
+      "id": "lypamai"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "dystychismenos"
+    },
+    {
+      "id": "lypamai"
+    },
+    {
+      "id": "charoumenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Γιατί είσαι **λυπημένη**;",
+      "de": "Warum bist du **traurig**?"
+    },
+    {
+      "el": "Είναι ένα **λυπημένο** τραγούδι.",
+      "de": "Es ist ein **trauriges** Lied."
+    },
+    {
+      "el": "Ο σκύλος φαίνεται **λυπημένος**.",
+      "de": "Der Hund sieht **traurig** aus."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "😔"
+}

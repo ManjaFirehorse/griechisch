@@ -1,0 +1,119 @@
+{
+  "id": "epanalamvano",
+  "greek": "επαναλαμβάνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "wiederholen",
+  "parts": [
+    {
+      "id": "xana"
+    },
+    {
+      "id": "pairno",
+      "note": "λαμβάνω = altes Wort für παίρνω"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "leo"
+    },
+    {
+      "id": "xana"
+    },
+    {
+      "id": "epanalipsi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Επαναλαμβάνω** τις λέξεις.",
+      "de": "Ich **wiederhole** die Wörter."
+    },
+    {
+      "el": "Μπορείτε να το **επαναλάβετε**;",
+      "de": "Können Sie das **wiederholen**?"
+    },
+    {
+      "el": "Η δασκάλα **επαναλαμβάνει** την ερώτηση.",
+      "de": "Die Lehrerin **wiederholt** die Frage."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "επαναλαμβαν-",
+      "einmal": "επαναλαβ-"
+    },
+    "tip": "Unregelmäßig: **-λαμβαν-** wird **-λαβ-**: επαν**έ**λαβα, θα επαναλ**ά**βω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "επαναλαμβάνω",
+          "επαναλαμβάνεις",
+          "επαναλαμβάνει",
+          "επαναλαμβάνουμε",
+          "επαναλαμβάνετε",
+          "επαναλαμβάνουν"
+        ],
+        "ich": "ich wiederhole",
+        "el": "**Επαναλαμβάνω** τις λέξεις.",
+        "de": "Ich **wiederhole** die Wörter."
+      },
+      "imperfekt": {
+        "forms": [
+          "επαναλάμβανα",
+          "επαναλάμβανες",
+          "επαναλάμβανε",
+          "επαναλαμβάναμε",
+          "επαναλαμβάνατε",
+          "επαναλάμβαναν"
+        ],
+        "ich": "ich wiederholte (gerade / oft)",
+        "el": "**Επαναλάμβανα** κάθε λέξη τρεις φορές.",
+        "de": "Ich **wiederholte** jedes Wort dreimal."
+      },
+      "aorist": {
+        "forms": [
+          "επανέλαβα",
+          "επανέλαβες",
+          "επανέλαβε",
+          "επαναλάβαμε",
+          "επαναλάβατε",
+          "επανέλαβαν"
+        ],
+        "ich": "ich wiederholte (einmal)",
+        "el": "**Επανέλαβα** την πρόταση.",
+        "de": "Ich **habe** den Satz **wiederholt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα επαναλαμβάνω",
+          "θα επαναλαμβάνεις",
+          "θα επαναλαμβάνει",
+          "θα επαναλαμβάνουμε",
+          "θα επαναλαμβάνετε",
+          "θα επαναλαμβάνουν"
+        ],
+        "ich": "ich werde (oft) wiederholen",
+        "el": "**Θα επαναλαμβάνω** τα ρήματα κάθε μέρα.",
+        "de": "Ich **werde** die Verben jeden Tag **wiederholen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα επαναλάβω",
+          "θα επαναλάβεις",
+          "θα επαναλάβει",
+          "θα επαναλάβουμε",
+          "θα επαναλάβετε",
+          "θα επαναλάβουν"
+        ],
+        "ich": "ich werde wiederholen",
+        "el": "**Θα** το **επαναλάβω** αργά.",
+        "de": "Ich **werde** es langsam **wiederholen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔂"
+}

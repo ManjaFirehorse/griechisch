@@ -1,0 +1,41 @@
+{
+  "id": "dikigoros",
+  "greek": "δικηγόρος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Anwalt, die Anwältin (ο/η δικηγόρος)",
+  "parts": [
+    {
+      "id": "dikio"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "dikastis"
+    },
+    {
+      "id": "ypallilos"
+    },
+    {
+      "id": "symvolaio"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο αδελφός μου είναι **δικηγόρος**.",
+      "de": "Mein Bruder ist **Anwalt**."
+    },
+    {
+      "el": "Χρειάζομαι έναν καλό **δικηγόρο**.",
+      "de": "Ich brauche einen guten **Anwalt**."
+    },
+    {
+      "el": "Η **δικηγόρος** διαβάζει το συμβόλαιο.",
+      "de": "Die **Anwältin** liest den Vertrag."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "⚖️"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "peripeteia",
+  "greek": "περιπέτεια",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Abenteuer",
+  "gender_note": "Achtung: im Deutschen „das Abenteuer“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "taxidi"
+    },
+    {
+      "id": "istoria"
+    },
+    {
+      "id": "epikindynos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το ταξίδι ήταν μια μεγάλη **περιπέτεια**.",
+      "de": "Die Reise war ein großes **Abenteuer**."
+    },
+    {
+      "el": "Μου αρέσουν οι **περιπέτειες**.",
+      "de": "Ich mag **Abenteuer**."
+    },
+    {
+      "el": "Διαβάζω ένα βιβλίο με **περιπέτειες**.",
+      "de": "Ich lese ein **Abenteuer**buch."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🗺️"
+}

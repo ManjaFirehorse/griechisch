@@ -1,0 +1,41 @@
+{
+  "id": "vrechei",
+  "greek": "βρέχει",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "es regnet",
+  "parts": [
+    {
+      "id": "vrochi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "vrochi"
+    },
+    {
+      "id": "kairos"
+    },
+    {
+      "id": "chionizei"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα **βρέχει**.",
+      "de": "Heute **regnet** es."
+    },
+    {
+      "el": "Χθες **έβρεξε** πολύ.",
+      "de": "Gestern hat es viel **geregnet**."
+    },
+    {
+      "el": "Αύριο θα **βρέξει**.",
+      "de": "Morgen wird es **regnen**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌧️"
+}

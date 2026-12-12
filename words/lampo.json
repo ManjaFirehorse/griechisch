@@ -1,0 +1,115 @@
+{
+  "id": "lampo",
+  "greek": "λάμπω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "leuchten, strahlen, glänzen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lampa"
+    },
+    {
+      "id": "fos"
+    },
+    {
+      "id": "ilios"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα **λάμπω** από χαρά!",
+      "de": "Heute **strahle** ich vor Freude!"
+    },
+    {
+      "el": "Ο ήλιος **λάμπει**.",
+      "de": "Die Sonne **scheint**."
+    },
+    {
+      "el": "Τα μάτια της **λάμπουν**.",
+      "de": "Ihre Augen **leuchten**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie die **Lampe**: λάμπω heißt leuchten."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "λαμπ-",
+      "einmal": "λαμψ-"
+    },
+    "tip": "**-π-** wird **-ψ-**: λάμπω → **έ**λαμψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "λάμπω",
+          "λάμπεις",
+          "λάμπει",
+          "λάμπουμε",
+          "λάμπετε",
+          "λάμπουν"
+        ],
+        "ich": "ich strahle",
+        "el": "Σήμερα **λάμπω** από χαρά!",
+        "de": "Heute **strahle** ich vor Freude!"
+      },
+      "imperfekt": {
+        "forms": [
+          "έλαμπα",
+          "έλαμπες",
+          "έλαμπε",
+          "λάμπαμε",
+          "λάμπατε",
+          "έλαμπαν"
+        ],
+        "ich": "ich strahlte (gerade / oft)",
+        "el": "Στον γάμο μου **έλαμπα**.",
+        "de": "Auf meiner Hochzeit **strahlte** ich."
+      },
+      "aorist": {
+        "forms": [
+          "έλαμψα",
+          "έλαμψες",
+          "έλαμψε",
+          "λάμψαμε",
+          "λάμψατε",
+          "έλαμψαν"
+        ],
+        "ich": "ich strahlte (einmal)",
+        "el": "Εκείνο το βράδυ **έλαμψα** στη σκηνή.",
+        "de": "An jenem Abend **strahlte** ich auf der Bühne."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα λάμπω",
+          "θα λάμπεις",
+          "θα λάμπει",
+          "θα λάμπουμε",
+          "θα λάμπετε",
+          "θα λάμπουν"
+        ],
+        "ich": "ich werde (oft) strahlen",
+        "el": "Με αυτό το φόρεμα **θα λάμπω**.",
+        "de": "In diesem Kleid **werde** ich **strahlen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα λάμψω",
+          "θα λάμψεις",
+          "θα λάμψει",
+          "θα λάμψουμε",
+          "θα λάμψετε",
+          "θα λάμψουν"
+        ],
+        "ich": "ich werde strahlen",
+        "el": "**Θα λάμψω** στη συναυλία!",
+        "de": "Ich **werde** beim Konzert **strahlen**!"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌟"
+}

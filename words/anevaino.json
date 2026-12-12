@@ -1,0 +1,112 @@
+{
+  "id": "anevaino",
+  "greek": "ανεβαίνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "hinaufgehen, steigen, einsteigen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mpaino"
+    },
+    {
+      "id": "skala"
+    },
+    {
+      "id": "katevaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ανεβαίνω** τη σκάλα.",
+      "de": "Ich **gehe** die Treppe **hinauf**."
+    },
+    {
+      "el": "Οι τιμές **ανεβαίνουν**.",
+      "de": "Die Preise **steigen**."
+    },
+    {
+      "el": "**Ανέβα** στο λεωφορείο!",
+      "de": "**Steig** in den Bus **ein**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ανεβαιν-",
+      "einmal": "ανεβηκ- / ανεβ-"
+    },
+    "tip": "Unregelmäßig (wie μπαίνω): ανεβαίνω → αν**έ**βηκα, θα αν**έ**βω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ανεβαίνω",
+          "ανεβαίνεις",
+          "ανεβαίνει",
+          "ανεβαίνουμε",
+          "ανεβαίνετε",
+          "ανεβαίνουν"
+        ],
+        "ich": "ich gehe hinauf",
+        "el": "**Ανεβαίνω** τη σκάλα.",
+        "de": "Ich **gehe** die Treppe **hinauf**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ανέβαινα",
+          "ανέβαινες",
+          "ανέβαινε",
+          "ανεβαίναμε",
+          "ανεβαίνατε",
+          "ανέβαιναν"
+        ],
+        "ich": "ich ging hinauf (gerade / oft)",
+        "el": "**Ανέβαινα** στο βουνό κάθε Κυριακή.",
+        "de": "Ich **stieg** jeden Sonntag auf den Berg."
+      },
+      "aorist": {
+        "forms": [
+          "ανέβηκα",
+          "ανέβηκες",
+          "ανέβηκε",
+          "ανεβήκαμε",
+          "ανεβήκατε",
+          "ανέβηκαν"
+        ],
+        "ich": "ich ging hinauf (einmal)",
+        "el": "**Ανέβηκα** στον πέμπτο όροφο.",
+        "de": "Ich **bin** in den fünften Stock **hinaufgegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ανεβαίνω",
+          "θα ανεβαίνεις",
+          "θα ανεβαίνει",
+          "θα ανεβαίνουμε",
+          "θα ανεβαίνετε",
+          "θα ανεβαίνουν"
+        ],
+        "ich": "ich werde (oft) hinaufgehen",
+        "el": "**Θα ανεβαίνω** με τα πόδια.",
+        "de": "Ich **werde** immer zu Fuß **hinaufgehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ανέβω",
+          "θα ανέβεις",
+          "θα ανέβει",
+          "θα ανέβουμε",
+          "θα ανέβετε",
+          "θα ανέβουν"
+        ],
+        "ich": "ich werde hinaufgehen",
+        "el": "**Θα ανέβω** στη σκηνή.",
+        "de": "Ich **werde** auf die Bühne **gehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧗"
+}

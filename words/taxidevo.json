@@ -1,0 +1,116 @@
+{
+  "id": "taxidevo",
+  "greek": "ταξιδεύω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "reisen",
+  "parts": [
+    {
+      "id": "taxidi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "taxidi"
+    },
+    {
+      "id": "pigaino"
+    },
+    {
+      "id": "meno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ταξιδεύω** συχνά στην Ελλάδα.",
+      "de": "Ich **reise** oft nach Griechenland."
+    },
+    {
+      "el": "Με ποιον **ταξιδεύεις**;",
+      "de": "Mit wem **reist** du?"
+    },
+    {
+      "el": "**Ταξιδέψαμε** με το πλοίο.",
+      "de": "Wir sind mit dem Schiff **gereist**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ταξιδευ-",
+      "einmal": "ταξιδεψ-"
+    },
+    "tip": "**-ευ-** wird **-εψ-**: ταξιδεύω → ταξ**ί**δεψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ταξιδεύω",
+          "ταξιδεύεις",
+          "ταξιδεύει",
+          "ταξιδεύουμε",
+          "ταξιδεύετε",
+          "ταξιδεύουν"
+        ],
+        "ich": "ich reise",
+        "el": "**Ταξιδεύω** συχνά στην Ελλάδα.",
+        "de": "Ich **reise** oft nach Griechenland."
+      },
+      "imperfekt": {
+        "forms": [
+          "ταξίδευα",
+          "ταξίδευες",
+          "ταξίδευε",
+          "ταξιδεύαμε",
+          "ταξιδεύατε",
+          "ταξίδευαν"
+        ],
+        "ich": "ich reiste (gerade / oft)",
+        "el": "Παλιά **ταξίδευα** κάθε μήνα.",
+        "de": "Früher **reiste** ich jeden Monat."
+      },
+      "aorist": {
+        "forms": [
+          "ταξίδεψα",
+          "ταξίδεψες",
+          "ταξίδεψε",
+          "ταξιδέψαμε",
+          "ταξιδέψατε",
+          "ταξίδεψαν"
+        ],
+        "ich": "ich reiste (einmal)",
+        "el": "Πέρσι **ταξίδεψα** στην Κρήτη.",
+        "de": "Letztes Jahr **bin** ich nach Kreta **gereist**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ταξιδεύω",
+          "θα ταξιδεύεις",
+          "θα ταξιδεύει",
+          "θα ταξιδεύουμε",
+          "θα ταξιδεύετε",
+          "θα ταξιδεύουν"
+        ],
+        "ich": "ich werde (oft) reisen",
+        "el": "**Θα ταξιδεύω** πιο συχνά.",
+        "de": "Ich **werde** öfter **reisen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ταξιδέψω",
+          "θα ταξιδέψεις",
+          "θα ταξιδέψει",
+          "θα ταξιδέψουμε",
+          "θα ταξιδέψετε",
+          "θα ταξιδέψουν"
+        ],
+        "ich": "ich werde reisen",
+        "el": "Το καλοκαίρι **θα ταξιδέψω** με τρένο.",
+        "de": "Im Sommer **werde** ich mit dem Zug **reisen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧳"
+}

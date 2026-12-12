@@ -1,0 +1,38 @@
+{
+  "id": "anagki",
+  "greek": "ανάγκη",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Bedürfnis, die Not",
+  "gender_note": "Achtung: im Deutschen „das Bedürfnis“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chreiazomai"
+    },
+    {
+      "id": "voitheia"
+    },
+    {
+      "id": "aparaititos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν είναι **ανάγκη**.",
+      "de": "Das ist nicht **nötig**."
+    },
+    {
+      "el": "Έχω **ανάγκη** από διακοπές.",
+      "de": "Ich **brauche** Urlaub."
+    },
+    {
+      "el": "Κάθε άνθρωπος έχει διαφορετικές **ανάγκες**.",
+      "de": "Jeder Mensch hat andere **Bedürfnisse**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🆘"
+}

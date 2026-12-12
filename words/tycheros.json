@@ -1,0 +1,42 @@
+{
+  "id": "tycheros",
+  "greek": "τυχερός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "glücklich (Glück haben) (τυχερός, τυχερή, τυχερό)",
+  "parts": [
+    {
+      "id": "tychi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "tychi"
+    },
+    {
+      "id": "evtychismenos"
+    },
+    {
+      "id": "atychos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είσαι πολύ **τυχερή**!",
+      "de": "Du **hast** wirklich **Glück**!"
+    },
+    {
+      "el": "Σήμερα είναι η **τυχερή** μου μέρα.",
+      "de": "Heute ist mein **Glückstag**."
+    },
+    {
+      "el": "Το επτά είναι ο **τυχερός** μου αριθμός.",
+      "de": "Die Sieben ist meine **Glückszahl**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🍀"
+}

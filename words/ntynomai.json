@@ -1,0 +1,112 @@
+{
+  "id": "ntynomai",
+  "greek": "ντύνομαι",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "sich anziehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "forao"
+    },
+    {
+      "id": "roucho"
+    },
+    {
+      "id": "gdynomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ντύνομαι** γρήγορα.",
+      "de": "Ich **ziehe** mich schnell **an**."
+    },
+    {
+      "el": "Δεν **ντύθηκες** ακόμα;",
+      "de": "Hast du dich noch nicht **angezogen**?"
+    },
+    {
+      "el": "**Ντύνεται** πάντα ωραία.",
+      "de": "Sie **zieht** sich immer schön **an**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ντυν-",
+      "einmal": "ντυθ-"
+    },
+    "tip": "Endet auf **-ομαι** (man macht es mit sich selbst). Aorist mit **-θηκα**: ντύνομαι → ντ**ύ**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ντύνομαι",
+          "ντύνεσαι",
+          "ντύνεται",
+          "ντυνόμαστε",
+          "ντύνεστε",
+          "ντύνονται"
+        ],
+        "ich": "ich ziehe mich an",
+        "el": "**Ντύνομαι** γρήγορα.",
+        "de": "Ich **ziehe** mich schnell **an**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ντυνόμουν",
+          "ντυνόσουν",
+          "ντυνόταν",
+          "ντυνόμασταν",
+          "ντυνόσασταν",
+          "ντύνονταν"
+        ],
+        "ich": "ich zog mich an (gerade / oft)",
+        "el": "**Ντυνόμουν** όταν χτύπησε το κουδούνι.",
+        "de": "Ich **zog** mich gerade **an**, als es klingelte."
+      },
+      "aorist": {
+        "forms": [
+          "ντύθηκα",
+          "ντύθηκες",
+          "ντύθηκε",
+          "ντυθήκαμε",
+          "ντυθήκατε",
+          "ντύθηκαν"
+        ],
+        "ich": "ich zog mich an (einmal)",
+        "el": "**Ντύθηκα** ζεστά.",
+        "de": "Ich **habe** mich warm **angezogen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ντύνομαι",
+          "θα ντύνεσαι",
+          "θα ντύνεται",
+          "θα ντυνόμαστε",
+          "θα ντύνεστε",
+          "θα ντύνονται"
+        ],
+        "ich": "ich werde mich (oft) anziehen",
+        "el": "Στη δουλειά **θα ντύνομαι** απλά.",
+        "de": "Bei der Arbeit **werde** ich mich einfach **anziehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ντυθώ",
+          "θα ντυθείς",
+          "θα ντυθεί",
+          "θα ντυθούμε",
+          "θα ντυθείτε",
+          "θα ντυθούν"
+        ],
+        "ich": "ich werde mich anziehen",
+        "el": "**Θα ντυθώ** σε πέντε λεπτά.",
+        "de": "Ich **werde** mich in fünf Minuten **anziehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👕"
+}

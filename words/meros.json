@@ -1,0 +1,38 @@
+{
+  "id": "meros",
+  "greek": "μέρος",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Ort; der Teil",
+  "gender_note": "Achtung: im Deutschen „der Ort“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "topos"
+    },
+    {
+      "id": "choros-2"
+    },
+    {
+      "id": "thesi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι ένα όμορφο **μέρος**.",
+      "de": "Es ist ein schöner **Ort**."
+    },
+    {
+      "el": "Ξέρω ένα καλό **μέρος** για φαγητό.",
+      "de": "Ich kenne einen guten **Ort** zum Essen."
+    },
+    {
+      "el": "Το πρώτο **μέρος** του βιβλίου είναι εύκολο.",
+      "de": "Der erste **Teil** des Buches ist leicht."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "📌"
+}

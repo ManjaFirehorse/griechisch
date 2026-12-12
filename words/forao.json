@@ -1,0 +1,112 @@
+{
+  "id": "forao",
+  "greek": "φοράω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "tragen, anhaben (Kleidung); anziehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ntynomai"
+    },
+    {
+      "id": "roucho"
+    },
+    {
+      "id": "vgazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Φοράω** γυαλιά.",
+      "de": "Ich **trage** eine Brille."
+    },
+    {
+      "el": "Τι θα **φορέσεις** απόψε;",
+      "de": "Was **ziehst** du heute Abend **an**?"
+    },
+    {
+      "el": "**Φοράει** ένα άσπρο πουκάμισο.",
+      "de": "Er **trägt** ein weißes Hemd."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φορα-",
+      "einmal": "φορεσ-"
+    },
+    "tip": "Nicht -ησ-, sondern **-εσ-**: φοράω → φ**ό**ρεσα, θα φορ**έ**σω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φοράω",
+          "φοράς",
+          "φοράει",
+          "φοράμε",
+          "φοράτε",
+          "φοράνε"
+        ],
+        "ich": "ich trage",
+        "el": "**Φοράω** γυαλιά.",
+        "de": "Ich **trage** eine Brille."
+      },
+      "imperfekt": {
+        "forms": [
+          "φορούσα",
+          "φορούσες",
+          "φορούσε",
+          "φορούσαμε",
+          "φορούσατε",
+          "φορούσαν"
+        ],
+        "ich": "ich trug (gerade / oft)",
+        "el": "Μικρή **φορούσα** πάντα φορέματα.",
+        "de": "Als Kind **trug** ich immer Kleider."
+      },
+      "aorist": {
+        "forms": [
+          "φόρεσα",
+          "φόρεσες",
+          "φόρεσε",
+          "φορέσαμε",
+          "φορέσατε",
+          "φόρεσαν"
+        ],
+        "ich": "ich trug (einmal)",
+        "el": "**Φόρεσα** το παλτό μου.",
+        "de": "Ich **habe** meinen Mantel **angezogen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φοράω",
+          "θα φοράς",
+          "θα φοράει",
+          "θα φοράμε",
+          "θα φοράτε",
+          "θα φοράνε"
+        ],
+        "ich": "ich werde (oft) tragen",
+        "el": "**Θα φοράω** πάντα κράνος.",
+        "de": "Ich **werde** immer einen Helm **tragen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φορέσω",
+          "θα φορέσεις",
+          "θα φορέσει",
+          "θα φορέσουμε",
+          "θα φορέσετε",
+          "θα φορέσουν"
+        ],
+        "ich": "ich werde tragen",
+        "el": "**Θα φορέσω** το μπλε φόρεμα.",
+        "de": "Ich **werde** das blaue Kleid **anziehen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🧢"
+}

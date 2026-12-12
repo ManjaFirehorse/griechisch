@@ -1,0 +1,37 @@
+{
+  "id": "chrimata",
+  "greek": "χρήματα",
+  "article": "τα",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Geld (nur Mehrzahl, locker: τα λεφτά)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lefta"
+    },
+    {
+      "id": "plousios"
+    },
+    {
+      "id": "synallagma"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν έχω **χρήματα** μαζί μου.",
+      "de": "Ich habe kein **Geld** dabei."
+    },
+    {
+      "el": "Πόσα **χρήματα** θέλεις;",
+      "de": "Wie viel **Geld** willst du?"
+    },
+    {
+      "el": "Τα **χρήματα** είναι στο τραπέζι.",
+      "de": "Das **Geld** liegt auf dem Tisch."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💶"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "gemizo",
+  "greek": "γεμίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "füllen, voll machen",
+  "parts": [
+    {
+      "id": "gematos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "gematos"
+    },
+    {
+      "id": "vazo"
+    },
+    {
+      "id": "adeiazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Γεμίζω** το ποτήρι με νερό.",
+      "de": "Ich **fülle** das Glas mit Wasser."
+    },
+    {
+      "el": "Η πλατεία **γεμίζει** κόσμο.",
+      "de": "Der Platz **füllt** sich mit Leuten."
+    },
+    {
+      "el": "**Γέμισέ** το, παρακαλώ.",
+      "de": "**Mach** es bitte **voll**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "γεμιζ-",
+      "einmal": "γεμισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: γεμίζω → γ**έ**μισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "γεμίζω",
+          "γεμίζεις",
+          "γεμίζει",
+          "γεμίζουμε",
+          "γεμίζετε",
+          "γεμίζουν"
+        ],
+        "ich": "ich fülle",
+        "el": "**Γεμίζω** το ποτήρι με νερό.",
+        "de": "Ich **fülle** das Glas mit Wasser."
+      },
+      "imperfekt": {
+        "forms": [
+          "γέμιζα",
+          "γέμιζες",
+          "γέμιζε",
+          "γεμίζαμε",
+          "γεμίζατε",
+          "γέμιζαν"
+        ],
+        "ich": "ich füllte (gerade / oft)",
+        "el": "Κάθε πρωί **γέμιζα** το μπουκάλι.",
+        "de": "Jeden Morgen **füllte** ich die Flasche."
+      },
+      "aorist": {
+        "forms": [
+          "γέμισα",
+          "γέμισες",
+          "γέμισε",
+          "γεμίσαμε",
+          "γεμίσατε",
+          "γέμισαν"
+        ],
+        "ich": "ich füllte (einmal)",
+        "el": "**Γέμισα** τη βαλίτσα.",
+        "de": "Ich **habe** den Koffer **gefüllt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα γεμίζω",
+          "θα γεμίζεις",
+          "θα γεμίζει",
+          "θα γεμίζουμε",
+          "θα γεμίζετε",
+          "θα γεμίζουν"
+        ],
+        "ich": "ich werde (oft) füllen",
+        "el": "**Θα γεμίζω** τα ποτήρια όλο το βράδυ.",
+        "de": "Ich **werde** den ganzen Abend die Gläser **füllen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα γεμίσω",
+          "θα γεμίσεις",
+          "θα γεμίσει",
+          "θα γεμίσουμε",
+          "θα γεμίσετε",
+          "θα γεμίσουν"
+        ],
+        "ich": "ich werde füllen",
+        "el": "**Θα γεμίσω** το ψυγείο.",
+        "de": "Ich **werde** den Kühlschrank **füllen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🫗"
+}

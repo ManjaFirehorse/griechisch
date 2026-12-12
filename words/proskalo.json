@@ -2,6 +2,114 @@
   "id": "proskalo",
   "greek": "προσκαλώ",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "einladen",
-  "full": false
+  "parts": [
+    {
+      "id": "kalo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "prosklisi"
+    },
+    {
+      "id": "kalo"
+    },
+    {
+      "id": "fonazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Προσκαλώ** όλους τους φίλους μου.",
+      "de": "Ich **lade** alle meine Freunde **ein**."
+    },
+    {
+      "el": "Με **προσκάλεσε** στο σπίτι της.",
+      "de": "Sie hat mich zu sich nach Hause **eingeladen**."
+    },
+    {
+      "el": "Ποιον θέλεις να **προσκαλέσεις**;",
+      "de": "Wen möchtest du **einladen**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "προσκαλ-",
+      "einmal": "προσκαλεσ-"
+    },
+    "tip": "Nicht -ησ-, sondern **-εσ-**: προσκαλώ → προσκάλεσα (wie καλώ).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "προσκαλώ",
+          "προσκαλείς",
+          "προσκαλεί",
+          "προσκαλούμε",
+          "προσκαλείτε",
+          "προσκαλούν"
+        ],
+        "ich": "ich lade ein",
+        "el": "**Προσκαλώ** όλους τους φίλους μου.",
+        "de": "Ich **lade** alle meine Freunde **ein**."
+      },
+      "imperfekt": {
+        "forms": [
+          "προσκαλούσα",
+          "προσκαλούσες",
+          "προσκαλούσε",
+          "προσκαλούσαμε",
+          "προσκαλούσατε",
+          "προσκαλούσαν"
+        ],
+        "ich": "ich lud ein (gerade / oft)",
+        "el": "Κάθε χρόνο **προσκαλούσα** δέκα φίλους.",
+        "de": "Jedes Jahr **lud** ich zehn Freunde **ein**."
+      },
+      "aorist": {
+        "forms": [
+          "προσκάλεσα",
+          "προσκάλεσες",
+          "προσκάλεσε",
+          "προσκαλέσαμε",
+          "προσκαλέσατε",
+          "προσκάλεσαν"
+        ],
+        "ich": "ich lud ein (einmal)",
+        "el": "**Προσκάλεσα** τον Γιάννη στο πάρτι.",
+        "de": "Ich **habe** Giannis zur Party **eingeladen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα προσκαλώ",
+          "θα προσκαλείς",
+          "θα προσκαλεί",
+          "θα προσκαλούμε",
+          "θα προσκαλείτε",
+          "θα προσκαλούν"
+        ],
+        "ich": "ich werde (oft) einladen",
+        "el": "**Θα** σας **προσκαλώ** κάθε καλοκαίρι.",
+        "de": "Ich **werde** euch jeden Sommer **einladen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα προσκαλέσω",
+          "θα προσκαλέσεις",
+          "θα προσκαλέσει",
+          "θα προσκαλέσουμε",
+          "θα προσκαλέσετε",
+          "θα προσκαλέσουν"
+        ],
+        "ich": "ich werde einladen",
+        "el": "**Θα προσκαλέσω** και τους γείτονες.",
+        "de": "Ich **werde** auch die Nachbarn **einladen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "💌"
 }

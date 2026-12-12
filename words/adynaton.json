@@ -1,0 +1,42 @@
+{
+  "id": "adynaton",
+  "greek": "αδύνατον",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "unmöglich",
+  "parts": [
+    {
+      "id": "dynaton"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "pote"
+    },
+    {
+      "id": "dyskolos"
+    },
+    {
+      "id": "dynaton",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτό είναι **αδύνατον**!",
+      "de": "Das ist **unmöglich**!"
+    },
+    {
+      "el": "Μου είναι **αδύνατον** να έρθω.",
+      "de": "Es ist mir **unmöglich** zu kommen."
+    },
+    {
+      "el": "Τίποτα δεν είναι **αδύνατον**.",
+      "de": "Nichts ist **unmöglich**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚫"
+}

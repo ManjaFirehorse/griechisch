@@ -2,6 +2,111 @@
   "id": "xekinao",
   "greek": "ξεκινάω",
   "article": "",
-  "german": "losgehen, anfangen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "anfangen, starten, losgehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "archizo"
+    },
+    {
+      "id": "fevgo"
+    },
+    {
+      "id": "stamatao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ξεκινάω** τη δουλειά στις εννιά.",
+      "de": "Ich **fange** um neun mit der Arbeit **an**."
+    },
+    {
+      "el": "Πότε **ξεκινάμε**;",
+      "de": "Wann **geht** es **los**?"
+    },
+    {
+      "el": "Το λεωφορείο **ξεκινάει** από εδώ.",
+      "de": "Der Bus **startet** hier."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξεκινα-",
+      "einmal": "ξεκινησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): ξεκινάω → ξεκ**ί**νησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξεκινάω",
+          "ξεκινάς",
+          "ξεκινάει",
+          "ξεκινάμε",
+          "ξεκινάτε",
+          "ξεκινάνε"
+        ],
+        "ich": "ich fange an",
+        "el": "**Ξεκινάω** τη δουλειά στις εννιά.",
+        "de": "Ich **fange** um neun mit der Arbeit **an**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ξεκινούσα",
+          "ξεκινούσες",
+          "ξεκινούσε",
+          "ξεκινούσαμε",
+          "ξεκινούσατε",
+          "ξεκινούσαν"
+        ],
+        "ich": "ich fing an (gerade / oft)",
+        "el": "Παλιά **ξεκινούσα** πολύ νωρίς.",
+        "de": "Früher **fing** ich sehr früh **an**."
+      },
+      "aorist": {
+        "forms": [
+          "ξεκίνησα",
+          "ξεκίνησες",
+          "ξεκίνησε",
+          "ξεκινήσαμε",
+          "ξεκινήσατε",
+          "ξεκίνησαν"
+        ],
+        "ich": "ich fing an (einmal)",
+        "el": "**Ξεκίνησα** ελληνικά πέρσι.",
+        "de": "Ich **habe** letztes Jahr mit Griechisch **angefangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξεκινάω",
+          "θα ξεκινάς",
+          "θα ξεκινάει",
+          "θα ξεκινάμε",
+          "θα ξεκινάτε",
+          "θα ξεκινάνε"
+        ],
+        "ich": "ich werde (oft) anfangen",
+        "el": "**Θα ξεκινάω** κάθε μέρα στις οκτώ.",
+        "de": "Ich **werde** jeden Tag um acht **anfangen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξεκινήσω",
+          "θα ξεκινήσεις",
+          "θα ξεκινήσει",
+          "θα ξεκινήσουμε",
+          "θα ξεκινήσετε",
+          "θα ξεκινήσουν"
+        ],
+        "ich": "ich werde anfangen",
+        "el": "**Θα ξεκινήσω** αύριο.",
+        "de": "Ich **werde** morgen **anfangen**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚀"
 }

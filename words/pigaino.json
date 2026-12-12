@@ -2,6 +2,111 @@
   "id": "pigaino",
   "greek": "πηγαίνω",
   "article": "",
-  "german": "gehen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "gehen, fahren (auch kurz: πάω)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fevgo"
+    },
+    {
+      "id": "pao-volta"
+    },
+    {
+      "id": "erchomai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πηγαίνω** στη δουλειά με το λεωφορείο.",
+      "de": "Ich **fahre** mit dem Bus zur Arbeit."
+    },
+    {
+      "el": "Πού **πας**;",
+      "de": "Wohin **gehst** du?"
+    },
+    {
+      "el": "**Πάμε**!",
+      "de": "**Gehen** wir!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "πηγαιν-",
+      "einmal": "πηγ- / πα-"
+    },
+    "tip": "Unregelmäßig! πηγαίνω → **πήγα**, θα **πάω**. Im Alltag sagt man auch im Präsens oft πάω. Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πηγαίνω",
+          "πηγαίνεις",
+          "πηγαίνει",
+          "πηγαίνουμε",
+          "πηγαίνετε",
+          "πηγαίνουν"
+        ],
+        "ich": "ich gehe",
+        "el": "**Πηγαίνω** στη δουλειά με το λεωφορείο.",
+        "de": "Ich **fahre** mit dem Bus zur Arbeit."
+      },
+      "imperfekt": {
+        "forms": [
+          "πήγαινα",
+          "πήγαινες",
+          "πήγαινε",
+          "πηγαίναμε",
+          "πηγαίνατε",
+          "πήγαιναν"
+        ],
+        "ich": "ich ging (gerade / oft)",
+        "el": "Παλιά **πήγαινα** συχνά στο θέατρο.",
+        "de": "Früher **ging** ich oft ins Theater."
+      },
+      "aorist": {
+        "forms": [
+          "πήγα",
+          "πήγες",
+          "πήγε",
+          "πήγαμε",
+          "πήγατε",
+          "πήγαν"
+        ],
+        "ich": "ich ging (einmal)",
+        "el": "Χθες **πήγα** στην παραλία.",
+        "de": "Gestern **bin** ich an den Strand **gegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πηγαίνω",
+          "θα πηγαίνεις",
+          "θα πηγαίνει",
+          "θα πηγαίνουμε",
+          "θα πηγαίνετε",
+          "θα πηγαίνουν"
+        ],
+        "ich": "ich werde (oft) gehen",
+        "el": "**Θα πηγαίνω** στο γυμναστήριο κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag ins Fitnessstudio **gehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πάω",
+          "θα πας",
+          "θα πάει",
+          "θα πάμε",
+          "θα πάτε",
+          "θα πάνε"
+        ],
+        "ich": "ich werde gehen",
+        "el": "Αύριο **θα πάω** στην Αθήνα.",
+        "de": "Morgen **werde** ich nach Athen **fahren**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚌"
 }

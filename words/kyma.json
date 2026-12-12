@@ -1,0 +1,38 @@
+{
+  "id": "kyma",
+  "greek": "κύμα",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Welle",
+  "gender_note": "Achtung: im Deutschen „die Welle“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "thalassa"
+    },
+    {
+      "id": "paralia"
+    },
+    {
+      "id": "aeras"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα η θάλασσα έχει **κύμα**.",
+      "de": "Heute hat das Meer **Wellen**."
+    },
+    {
+      "el": "Τα παιδιά παίζουν με τα **κύματα**.",
+      "de": "Die Kinder spielen mit den **Wellen**."
+    },
+    {
+      "el": "Ακούω τα **κύματα** από το δωμάτιό μου.",
+      "de": "Ich höre die **Wellen** von meinem Zimmer aus."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🌊"
+}

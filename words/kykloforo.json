@@ -1,0 +1,115 @@
+{
+  "id": "kykloforo",
+  "greek": "κυκλοφορώ",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "unterwegs sein, sich bewegen; erscheinen (Buch, Album)",
+  "parts": [
+    {
+      "id": "kyklos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kinisi"
+    },
+    {
+      "id": "vgaino"
+    },
+    {
+      "id": "pigaino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κυκλοφορώ** με το ποδήλατο.",
+      "de": "Ich bin mit dem Fahrrad **unterwegs**."
+    },
+    {
+      "el": "Το νέο τραγούδι **κυκλοφορεί** αύριο.",
+      "de": "Das neue Lied **erscheint** morgen."
+    },
+    {
+      "el": "Το βράδυ δεν **κυκλοφορεί** κανείς.",
+      "de": "Abends ist niemand **unterwegs**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κυκλοφορ-",
+      "einmal": "κυκλοφορησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: κυκλοφορώ → κυκλοφ**ό**ρησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κυκλοφορώ",
+          "κυκλοφορείς",
+          "κυκλοφορεί",
+          "κυκλοφορούμε",
+          "κυκλοφορείτε",
+          "κυκλοφορούν"
+        ],
+        "ich": "ich bin unterwegs",
+        "el": "**Κυκλοφορώ** με το ποδήλατο.",
+        "de": "Ich bin mit dem Fahrrad **unterwegs**."
+      },
+      "imperfekt": {
+        "forms": [
+          "κυκλοφορούσα",
+          "κυκλοφορούσες",
+          "κυκλοφορούσε",
+          "κυκλοφορούσαμε",
+          "κυκλοφορούσατε",
+          "κυκλοφορούσαν"
+        ],
+        "ich": "ich war unterwegs (gerade / oft)",
+        "el": "Παλιά **κυκλοφορούσα** με μηχανή.",
+        "de": "Früher **war** ich mit dem Motorrad **unterwegs**."
+      },
+      "aorist": {
+        "forms": [
+          "κυκλοφόρησα",
+          "κυκλοφόρησες",
+          "κυκλοφόρησε",
+          "κυκλοφορήσαμε",
+          "κυκλοφορήσατε",
+          "κυκλοφόρησαν"
+        ],
+        "ich": "ich war unterwegs (einmal)",
+        "el": "**Κυκλοφόρησα** όλη μέρα στο κέντρο.",
+        "de": "Ich **war** den ganzen Tag im Zentrum **unterwegs**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κυκλοφορώ",
+          "θα κυκλοφορείς",
+          "θα κυκλοφορεί",
+          "θα κυκλοφορούμε",
+          "θα κυκλοφορείτε",
+          "θα κυκλοφορούν"
+        ],
+        "ich": "ich werde (oft) unterwegs sein",
+        "el": "**Θα κυκλοφορώ** με τα πόδια.",
+        "de": "Ich **werde** zu Fuß **unterwegs sein**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κυκλοφορήσω",
+          "θα κυκλοφορήσεις",
+          "θα κυκλοφορήσει",
+          "θα κυκλοφορήσουμε",
+          "θα κυκλοφορήσετε",
+          "θα κυκλοφορήσουν"
+        ],
+        "ich": "ich werde unterwegs sein",
+        "el": "Αύριο **θα κυκλοφορήσω** με ταξί.",
+        "de": "Morgen **werde** ich mit dem Taxi **unterwegs sein**."
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🚗"
+}

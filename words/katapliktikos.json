@@ -1,0 +1,37 @@
+{
+  "id": "katapliktikos",
+  "greek": "καταπληκτικός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "großartig, erstaunlich (καταπληκτικός, καταπληκτική, καταπληκτικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "yperochos"
+    },
+    {
+      "id": "apistevtos"
+    },
+    {
+      "id": "tromeros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η παράσταση ήταν **καταπληκτική**!",
+      "de": "Die Vorstellung war **großartig**!"
+    },
+    {
+      "el": "Έχεις μια **καταπληκτική** φωνή.",
+      "de": "Du hast eine **großartige** Stimme."
+    },
+    {
+      "el": "Από εδώ η θάλασσα είναι **καταπληκτική**.",
+      "de": "Von hier ist das Meer **großartig**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🤩"
+}

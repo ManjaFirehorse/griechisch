@@ -1,0 +1,42 @@
+{
+  "id": "telika",
+  "greek": "τελικά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "schließlich, am Ende, letztendlich",
+  "parts": [
+    {
+      "id": "telikos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "epitelous"
+    },
+    {
+      "id": "pantos"
+    },
+    {
+      "id": "archika",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Τελικά** έμεινα στο σπίτι.",
+      "de": "**Am Ende** bin ich zu Hause geblieben."
+    },
+    {
+      "el": "Θα έρθεις **τελικά**;",
+      "de": "Kommst du **nun** doch?"
+    },
+    {
+      "el": "**Τελικά** όλα πήγαν καλά.",
+      "de": "**Schließlich** ging alles gut."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🏁"
+}

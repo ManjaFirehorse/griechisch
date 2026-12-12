@@ -1,0 +1,38 @@
+{
+  "id": "afou",
+  "greek": "αφού",
+  "article": "",
+  "full": true,
+  "pos": "Konjunktion",
+  "german": "nachdem; da, weil",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "epeidi"
+    },
+    {
+      "id": "otan"
+    },
+    {
+      "id": "prin",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αφού** φάμε, πάμε βόλτα.",
+      "de": "**Nachdem** wir gegessen haben, gehen wir spazieren."
+    },
+    {
+      "el": "**Αφού** βρέχει, μένω σπίτι.",
+      "de": "**Da** es regnet, bleibe ich zu Hause."
+    },
+    {
+      "el": "Μα **αφού** σου το είπα!",
+      "de": "Aber ich habe es dir **doch** gesagt!"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "🔗"
+}

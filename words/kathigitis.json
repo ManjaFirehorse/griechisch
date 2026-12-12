@@ -2,6 +2,37 @@
   "id": "kathigitis",
   "greek": "καθηγητής",
   "article": "ο",
-  "german": "der Lehrer (Gymnasium), der Professor",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Lehrer (am Gymnasium), der Professor",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "daskalos"
+    },
+    {
+      "id": "mathima"
+    },
+    {
+      "id": "mathitis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **καθηγητής** εξηγεί την άσκηση.",
+      "de": "Der **Lehrer** erklärt die Übung."
+    },
+    {
+      "el": "Είναι **καθηγητής** στο πανεπιστήμιο.",
+      "de": "Er ist **Professor** an der Universität."
+    },
+    {
+      "el": "Έχουμε καινούργιο **καθηγητή**.",
+      "de": "Wir haben einen neuen **Lehrer**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-12",
+  "emoji": "👨‍🏫"
 }
