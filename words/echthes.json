@@ -4,12 +4,11 @@
   "article": "",
   "full": true,
   "pos": "Adverb",
-  "german": "gestern",
+  "german": "gestern (auch kürzer: χθες)",
   "parts": [],
   "synonyms": [
     {
-      "id": "chthes",
-      "note": "kürzer, genauso häufig"
+      "id": "simera"
     },
     {
       "id": "prochthes"

@@ -1722,6 +1722,13 @@ window.WORDS = [
   "full": false
  },
  {
+  "id": "arketos",
+  "greek": "αρκετός",
+  "article": "",
+  "german": "genug, ziemlich viel",
+  "full": false
+ },
+ {
   "id": "arnoumai",
   "greek": "αρνούμαι",
   "article": "",
@@ -2817,11 +2824,11 @@ window.WORDS = [
  },
  {
   "id": "vrechei",
-  "greek": "βρέχει",
+  "greek": "βρέχω",
   "article": "",
-  "german": "es regnet",
+  "german": "nass machen; meistens: βρέχει = es regnet",
   "full": true,
-  "pos": "Ausdruck",
+  "pos": "Verb",
   "parts": [
    {
     "id": "vrochi"
@@ -2844,14 +2851,88 @@ window.WORDS = [
     "de": "Heute **regnet** es."
    },
    {
-    "el": "Χθες **έβρεξε** πολύ.",
-    "de": "Gestern hat es viel **geregnet**."
+    "el": "**Βρέχω** το πρόσωπό μου με νερό.",
+    "de": "Ich **mache** mein Gesicht mit Wasser **nass**."
    },
    {
-    "el": "Αύριο θα **βρέξει**.",
-    "de": "Morgen wird es **regnen**."
+    "el": "Πάρε ομπρέλα, θα **βρέξει**!",
+    "de": "Nimm einen Schirm mit, es wird **regnen**!"
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "βρεχ-",
+    "einmal": "βρεξ-"
+   },
+   "tip": "Fürs Wetter nur die „er/sie/es“-Form: **βρέχει**, έβρεχε, έβρεξε, θα βρέξει. **-χ-** wird **-ξ-**.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "βρέχω",
+      "βρέχεις",
+      "βρέχει",
+      "βρέχουμε",
+      "βρέχετε",
+      "βρέχουν"
+     ],
+     "ich": "ich mache nass",
+     "el": "Σήμερα **βρέχει**.",
+     "de": "Heute **regnet** es."
+    },
+    "imperfekt": {
+     "forms": [
+      "έβρεχα",
+      "έβρεχες",
+      "έβρεχε",
+      "βρέχαμε",
+      "βρέχατε",
+      "έβρεχαν"
+     ],
+     "ich": "ich machte nass (gerade / oft)",
+     "el": "Όλη μέρα **έβρεχε**.",
+     "de": "Es **regnete** den ganzen Tag."
+    },
+    "aorist": {
+     "forms": [
+      "έβρεξα",
+      "έβρεξες",
+      "έβρεξε",
+      "βρέξαμε",
+      "βρέξατε",
+      "έβρεξαν"
+     ],
+     "ich": "ich machte nass (einmal)",
+     "el": "Χθες **έβρεξε** πολύ.",
+     "de": "Gestern **hat** es viel **geregnet**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα βρέχω",
+      "θα βρέχεις",
+      "θα βρέχει",
+      "θα βρέχουμε",
+      "θα βρέχετε",
+      "θα βρέχουν"
+     ],
+     "ich": "ich werde (oft) nass machen",
+     "el": "Όλη την εβδομάδα **θα βρέχει**.",
+     "de": "Die ganze Woche **wird** es **regnen**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα βρέξω",
+      "θα βρέξεις",
+      "θα βρέξει",
+      "θα βρέξουμε",
+      "θα βρέξετε",
+      "θα βρέξουν"
+     ],
+     "ich": "ich werde nass machen",
+     "el": "Αύριο **θα βρέξει**.",
+     "de": "Morgen **wird** es **regnen**."
+    }
+   }
+  },
   "source": "sie",
   "added": "2026-12-12",
   "emoji": "🌧️",
@@ -3407,48 +3488,6 @@ window.WORDS = [
   "full": false
  },
  {
-  "id": "gennithika",
-  "greek": "γεννήθηκα",
-  "article": "",
-  "german": "ich bin geboren",
-  "full": true,
-  "pos": "Ausdruck",
-  "parts": [
-   {
-    "id": "genniemai",
-    "note": "Aorist davon"
-   }
-  ],
-  "synonyms": [
-   {
-    "id": "genniemai"
-   },
-   {
-    "id": "genethlia"
-   },
-   {
-    "id": "gennisi"
-   }
-  ],
-  "sentences": [
-   {
-    "el": "**Γεννήθηκα** το 1990.",
-    "de": "Ich **bin** 1990 **geboren**."
-   },
-   {
-    "el": "**Γεννήθηκα** στο Βερολίνο.",
-    "de": "Ich **bin** in Berlin **geboren**."
-   },
-   {
-    "el": "Πότε **γεννήθηκες**;",
-    "de": "Wann **bist** du **geboren**?"
-   }
-  ],
-  "source": "sie",
-  "added": "2026-12-12",
-  "emoji": "🎂"
- },
- {
   "id": "gennisi",
   "greek": "γέννηση",
   "article": "η",
@@ -3459,12 +3498,12 @@ window.WORDS = [
   "id": "genniemai",
   "greek": "γεννιέμαι",
   "article": "",
-  "german": "geboren werden",
+  "german": "geboren werden; γεννήθηκα = ich bin geboren",
   "full": true,
   "pos": "Verb",
   "synonyms": [
    {
-    "id": "gennithika"
+    "id": "genethlia"
    },
    {
     "id": "gennisi"
@@ -3480,8 +3519,8 @@ window.WORDS = [
     "de": "Hier am Meer **werde** ich neu **geboren**!"
    },
    {
-    "el": "Κάθε μέρα **γεννιούνται** πολλά παιδιά.",
-    "de": "Jeden Tag **werden** viele Kinder **geboren**."
+    "el": "**Γεννήθηκα** το 1990.",
+    "de": "Ich **bin** 1990 **geboren**."
    },
    {
     "el": "Πού **γεννήθηκες**;",
@@ -6989,13 +7028,12 @@ window.WORDS = [
   "id": "echthes",
   "greek": "εχθές",
   "article": "",
-  "german": "gestern",
+  "german": "gestern (auch kürzer: χθες)",
   "full": true,
   "pos": "Adverb",
   "synonyms": [
    {
-    "id": "chthes",
-    "note": "kürzer, genauso häufig"
+    "id": "simera"
    },
    {
     "id": "prochthes"
@@ -15207,7 +15245,7 @@ window.WORDS = [
   "article": "",
   "german": "spazieren gehen",
   "full": true,
-  "pos": "Ausdruck",
+  "pos": "Verb",
   "parts": [
    {
     "id": "pigaino"
@@ -15237,10 +15275,84 @@ window.WORDS = [
     "de": "**Gehen** wir **spazieren**?"
    },
    {
-    "el": "Το βράδυ **πήγαμε βόλτα**.",
-    "de": "Am Abend sind wir **spazieren gegangen**."
+    "el": "Κάθε βράδυ **πάει βόλτα** με τον σκύλο.",
+    "de": "Jeden Abend **geht** sie mit dem Hund **spazieren**."
    }
   ],
+  "verb": {
+   "stems": {
+    "dauer": "πηγαιν- (πάω)",
+    "einmal": "πηγ- / πα-"
+   },
+   "tip": "Nur **πάω** verändert sich (wie πηγαίνω), **βόλτα** bleibt immer gleich.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "πάω βόλτα",
+      "πας βόλτα",
+      "πάει βόλτα",
+      "πάμε βόλτα",
+      "πάτε βόλτα",
+      "πάνε βόλτα"
+     ],
+     "ich": "ich gehe spazieren",
+     "el": "**Πάω βόλτα** στην παραλία.",
+     "de": "Ich **gehe** am Strand **spazieren**."
+    },
+    "imperfekt": {
+     "forms": [
+      "πήγαινα βόλτα",
+      "πήγαινες βόλτα",
+      "πήγαινε βόλτα",
+      "πηγαίναμε βόλτα",
+      "πηγαίνατε βόλτα",
+      "πήγαιναν βόλτα"
+     ],
+     "ich": "ich ging spazieren (gerade / oft)",
+     "el": "Παλιά **πήγαινα βόλτα** κάθε βράδυ.",
+     "de": "Früher **ging** ich jeden Abend **spazieren**."
+    },
+    "aorist": {
+     "forms": [
+      "πήγα βόλτα",
+      "πήγες βόλτα",
+      "πήγε βόλτα",
+      "πήγαμε βόλτα",
+      "πήγατε βόλτα",
+      "πήγαν βόλτα"
+     ],
+     "ich": "ich ging spazieren (einmal)",
+     "el": "Χθες **πήγα βόλτα** στο κέντρο.",
+     "de": "Gestern **bin** ich im Zentrum **spazieren gegangen**."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα πηγαίνω βόλτα",
+      "θα πηγαίνεις βόλτα",
+      "θα πηγαίνει βόλτα",
+      "θα πηγαίνουμε βόλτα",
+      "θα πηγαίνετε βόλτα",
+      "θα πηγαίνουν βόλτα"
+     ],
+     "ich": "ich werde (oft) spazieren gehen",
+     "el": "Το καλοκαίρι **θα πηγαίνω βόλτα** κάθε μέρα.",
+     "de": "Im Sommer **werde** ich jeden Tag **spazieren gehen**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα πάω βόλτα",
+      "θα πας βόλτα",
+      "θα πάει βόλτα",
+      "θα πάμε βόλτα",
+      "θα πάτε βόλτα",
+      "θα πάνε βόλτα"
+     ],
+     "ich": "ich werde spazieren gehen",
+     "el": "Αύριο **θα πάω βόλτα** με τη Μαρία.",
+     "de": "Morgen **werde** ich mit Maria **spazieren gehen**."
+    }
+   }
+  },
   "source": "sie",
   "added": "2026-12-12",
   "emoji": "🚶‍♀️"
@@ -15542,12 +15654,12 @@ window.WORDS = [
   "id": "perissoteros",
   "greek": "περισσότερος",
   "article": "",
-  "german": "mehr (περισσότερος, περισσότερη, περισσότερο)",
+  "german": "mehr (auch: πιο πολύς) (περισσότερος, περισσότερη, περισσότερο)",
   "full": true,
   "pos": "Adjektiv",
   "synonyms": [
    {
-    "id": "pio-polys"
+    "id": "arketos"
    },
    {
     "id": "polys"
@@ -15914,13 +16026,6 @@ window.WORDS = [
   "source": "sie",
   "added": "2026-12-12",
   "emoji": "👶"
- },
- {
-  "id": "pio-polys",
-  "greek": "πιο πολύς",
-  "article": "",
-  "german": "mehr",
-  "full": false
  },
  {
   "id": "pistevo",
@@ -17876,11 +17981,11 @@ window.WORDS = [
  },
  {
   "id": "simainei",
-  "greek": "σημαίνει",
+  "greek": "σημαίνω",
   "article": "",
-  "german": "das bedeutet, es heißt",
+  "german": "bedeuten; meistens: σημαίνει = das bedeutet, es heißt",
   "full": true,
-  "pos": "Ausdruck",
+  "pos": "Verb",
   "synonyms": [
    {
     "id": "ennoo"
@@ -17898,17 +18003,91 @@ window.WORDS = [
     "de": "Was **bedeutet** dieses Wort?"
    },
    {
-    "el": "Τι **σημαίνει** αυτό;",
-    "de": "Was soll das **heißen**?"
-   },
-   {
     "el": "«Ναι» **σημαίνει** «ja».",
     "de": "„Ναι“ **bedeutet** „ja“."
+   },
+   {
+    "el": "**Σημαίνω** κάτι για σένα;",
+    "de": "**Bedeute** ich dir etwas?"
    }
   ],
   "memory_tip": {
    "kind": "gleiche Wurzel",
-   "text": "σήμα (Zeichen) steckt in **Semant**ik. Grundform: σημαίνω."
+   "text": "σήμα (Zeichen) steckt in **Semant**ik, der Lehre von der Bedeutung."
+  },
+  "verb": {
+   "stems": {
+    "dauer": "σημαιν-",
+    "einmal": "σημαν-"
+   },
+   "tip": "Du brauchst fast nur **σημαίνει** und **σήμαινε** (bedeutete). Der Einmal-Stamm **σημαν-** ist selten.",
+   "tenses": {
+    "praesens": {
+     "forms": [
+      "σημαίνω",
+      "σημαίνεις",
+      "σημαίνει",
+      "σημαίνουμε",
+      "σημαίνετε",
+      "σημαίνουν"
+     ],
+     "ich": "ich bedeute",
+     "el": "Τι **σημαίνει** αυτή η λέξη;",
+     "de": "Was **bedeutet** dieses Wort?"
+    },
+    "imperfekt": {
+     "forms": [
+      "σήμαινα",
+      "σήμαινες",
+      "σήμαινε",
+      "σημαίναμε",
+      "σημαίνατε",
+      "σήμαιναν"
+     ],
+     "ich": "ich bedeutete (gerade / oft)",
+     "el": "Δεν ήξερα τι **σήμαινε** η λέξη.",
+     "de": "Ich wusste nicht, was das Wort **bedeutete**."
+    },
+    "aorist": {
+     "forms": [
+      "σήμανα",
+      "σήμανες",
+      "σήμανε",
+      "σημάναμε",
+      "σημάνατε",
+      "σήμαναν"
+     ],
+     "ich": "ich bedeutete (einmal)",
+     "el": "Αυτό **σήμανε** το τέλος.",
+     "de": "Das **bedeutete** das Ende."
+    },
+    "futur_dauer": {
+     "forms": [
+      "θα σημαίνω",
+      "θα σημαίνεις",
+      "θα σημαίνει",
+      "θα σημαίνουμε",
+      "θα σημαίνετε",
+      "θα σημαίνουν"
+     ],
+     "ich": "ich werde (oft) bedeuten",
+     "el": "Αυτό πάντα **θα σημαίνει** πολλά για μένα.",
+     "de": "Das **wird** mir immer viel **bedeuten**."
+    },
+    "futur_einmal": {
+     "forms": [
+      "θα σημάνω",
+      "θα σημάνεις",
+      "θα σημάνει",
+      "θα σημάνουμε",
+      "θα σημάνετε",
+      "θα σημάνουν"
+     ],
+     "ich": "ich werde bedeuten",
+     "el": "Τι **θα σημάνει** αυτό για μας;",
+     "de": "Was **wird** das für uns **bedeuten**?"
+    }
+   }
   },
   "source": "sie",
   "added": "2026-12-12",
@@ -18007,7 +18186,7 @@ window.WORDS = [
     "id": "avrio"
    },
    {
-    "id": "chthes"
+    "id": "echthes"
    }
   ],
   "sentences": [
@@ -22959,13 +23138,6 @@ window.WORDS = [
   "greek": "χειμώνας",
   "article": "ο",
   "german": "der Winter",
-  "full": false
- },
- {
-  "id": "chthes",
-  "greek": "χθες",
-  "article": "",
-  "german": "gestern",
   "full": false
  },
  {

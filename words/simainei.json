@@ -1,10 +1,10 @@
 {
   "id": "simainei",
-  "greek": "σημαίνει",
+  "greek": "σημαίνω",
   "article": "",
   "full": true,
-  "pos": "Ausdruck",
-  "german": "das bedeutet, es heißt",
+  "pos": "Verb",
+  "german": "bedeuten; meistens: σημαίνει = das bedeutet, es heißt",
   "parts": [],
   "synonyms": [
     {
@@ -23,19 +23,93 @@
       "de": "Was **bedeutet** dieses Wort?"
     },
     {
-      "el": "Τι **σημαίνει** αυτό;",
-      "de": "Was soll das **heißen**?"
-    },
-    {
       "el": "«Ναι» **σημαίνει** «ja».",
       "de": "„Ναι“ **bedeutet** „ja“."
+    },
+    {
+      "el": "**Σημαίνω** κάτι για σένα;",
+      "de": "**Bedeute** ich dir etwas?"
     }
   ],
   "memory_tip": {
     "kind": "gleiche Wurzel",
-    "text": "σήμα (Zeichen) steckt in **Semant**ik. Grundform: σημαίνω."
+    "text": "σήμα (Zeichen) steckt in **Semant**ik, der Lehre von der Bedeutung."
   },
   "source": "sie",
   "added": "2026-12-12",
-  "emoji": "🔤"
+  "emoji": "🔤",
+  "verb": {
+    "stems": {
+      "dauer": "σημαιν-",
+      "einmal": "σημαν-"
+    },
+    "tip": "Du brauchst fast nur **σημαίνει** und **σήμαινε** (bedeutete). Der Einmal-Stamm **σημαν-** ist selten.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σημαίνω",
+          "σημαίνεις",
+          "σημαίνει",
+          "σημαίνουμε",
+          "σημαίνετε",
+          "σημαίνουν"
+        ],
+        "ich": "ich bedeute",
+        "el": "Τι **σημαίνει** αυτή η λέξη;",
+        "de": "Was **bedeutet** dieses Wort?"
+      },
+      "imperfekt": {
+        "forms": [
+          "σήμαινα",
+          "σήμαινες",
+          "σήμαινε",
+          "σημαίναμε",
+          "σημαίνατε",
+          "σήμαιναν"
+        ],
+        "ich": "ich bedeutete (gerade / oft)",
+        "el": "Δεν ήξερα τι **σήμαινε** η λέξη.",
+        "de": "Ich wusste nicht, was das Wort **bedeutete**."
+      },
+      "aorist": {
+        "forms": [
+          "σήμανα",
+          "σήμανες",
+          "σήμανε",
+          "σημάναμε",
+          "σημάνατε",
+          "σήμαναν"
+        ],
+        "ich": "ich bedeutete (einmal)",
+        "el": "Αυτό **σήμανε** το τέλος.",
+        "de": "Das **bedeutete** das Ende."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σημαίνω",
+          "θα σημαίνεις",
+          "θα σημαίνει",
+          "θα σημαίνουμε",
+          "θα σημαίνετε",
+          "θα σημαίνουν"
+        ],
+        "ich": "ich werde (oft) bedeuten",
+        "el": "Αυτό πάντα **θα σημαίνει** πολλά για μένα.",
+        "de": "Das **wird** mir immer viel **bedeuten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σημάνω",
+          "θα σημάνεις",
+          "θα σημάνει",
+          "θα σημάνουμε",
+          "θα σημάνετε",
+          "θα σημάνουν"
+        ],
+        "ich": "ich werde bedeuten",
+        "el": "Τι **θα σημάνει** αυτό για μας;",
+        "de": "Was **wird** das für uns **bedeuten**?"
+      }
+    }
+  }
 }

@@ -3,7 +3,7 @@
   "greek": "πάω βόλτα",
   "article": "",
   "full": true,
-  "pos": "Ausdruck",
+  "pos": "Verb",
   "german": "spazieren gehen",
   "parts": [
     {
@@ -34,11 +34,85 @@
       "de": "**Gehen** wir **spazieren**?"
     },
     {
-      "el": "Το βράδυ **πήγαμε βόλτα**.",
-      "de": "Am Abend sind wir **spazieren gegangen**."
+      "el": "Κάθε βράδυ **πάει βόλτα** με τον σκύλο.",
+      "de": "Jeden Abend **geht** sie mit dem Hund **spazieren**."
     }
   ],
   "source": "sie",
   "added": "2026-12-12",
-  "emoji": "🚶‍♀️"
+  "emoji": "🚶‍♀️",
+  "verb": {
+    "stems": {
+      "dauer": "πηγαιν- (πάω)",
+      "einmal": "πηγ- / πα-"
+    },
+    "tip": "Nur **πάω** verändert sich (wie πηγαίνω), **βόλτα** bleibt immer gleich.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πάω βόλτα",
+          "πας βόλτα",
+          "πάει βόλτα",
+          "πάμε βόλτα",
+          "πάτε βόλτα",
+          "πάνε βόλτα"
+        ],
+        "ich": "ich gehe spazieren",
+        "el": "**Πάω βόλτα** στην παραλία.",
+        "de": "Ich **gehe** am Strand **spazieren**."
+      },
+      "imperfekt": {
+        "forms": [
+          "πήγαινα βόλτα",
+          "πήγαινες βόλτα",
+          "πήγαινε βόλτα",
+          "πηγαίναμε βόλτα",
+          "πηγαίνατε βόλτα",
+          "πήγαιναν βόλτα"
+        ],
+        "ich": "ich ging spazieren (gerade / oft)",
+        "el": "Παλιά **πήγαινα βόλτα** κάθε βράδυ.",
+        "de": "Früher **ging** ich jeden Abend **spazieren**."
+      },
+      "aorist": {
+        "forms": [
+          "πήγα βόλτα",
+          "πήγες βόλτα",
+          "πήγε βόλτα",
+          "πήγαμε βόλτα",
+          "πήγατε βόλτα",
+          "πήγαν βόλτα"
+        ],
+        "ich": "ich ging spazieren (einmal)",
+        "el": "Χθες **πήγα βόλτα** στο κέντρο.",
+        "de": "Gestern **bin** ich im Zentrum **spazieren gegangen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πηγαίνω βόλτα",
+          "θα πηγαίνεις βόλτα",
+          "θα πηγαίνει βόλτα",
+          "θα πηγαίνουμε βόλτα",
+          "θα πηγαίνετε βόλτα",
+          "θα πηγαίνουν βόλτα"
+        ],
+        "ich": "ich werde (oft) spazieren gehen",
+        "el": "Το καλοκαίρι **θα πηγαίνω βόλτα** κάθε μέρα.",
+        "de": "Im Sommer **werde** ich jeden Tag **spazieren gehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πάω βόλτα",
+          "θα πας βόλτα",
+          "θα πάει βόλτα",
+          "θα πάμε βόλτα",
+          "θα πάτε βόλτα",
+          "θα πάνε βόλτα"
+        ],
+        "ich": "ich werde spazieren gehen",
+        "el": "Αύριο **θα πάω βόλτα** με τη Μαρία.",
+        "de": "Morgen **werde** ich mit Maria **spazieren gehen**."
+      }
+    }
+  }
 }

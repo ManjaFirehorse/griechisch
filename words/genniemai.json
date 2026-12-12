@@ -4,11 +4,11 @@
   "article": "",
   "full": true,
   "pos": "Verb",
-  "german": "geboren werden",
+  "german": "geboren werden; γεννήθηκα = ich bin geboren",
   "parts": [],
   "synonyms": [
     {
-      "id": "gennithika"
+      "id": "genethlia"
     },
     {
       "id": "gennisi"
@@ -24,8 +24,8 @@
       "de": "Hier am Meer **werde** ich neu **geboren**!"
     },
     {
-      "el": "Κάθε μέρα **γεννιούνται** πολλά παιδιά.",
-      "de": "Jeden Tag **werden** viele Kinder **geboren**."
+      "el": "**Γεννήθηκα** το 1990.",
+      "de": "Ich **bin** 1990 **geboren**."
     },
     {
       "el": "Πού **γεννήθηκες**;",

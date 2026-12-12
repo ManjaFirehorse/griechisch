@@ -30,7 +30,7 @@ She may type in Latin letters (`kalimera`), with typos, with or without an artic
 
 If she gave a `picture_link`, the picture is `{"url": <link>, "emoji": ...}`.
 
-**Dictionary form (Modern Greek, monotonic accents).** Nouns: nominative singular, the article goes in `article` (ο / η / το), not in `greek`. Verbs: 1st person singular present (`φεύγω`). Adjectives: masculine form, with the three forms in `german` ("gut, schön (καλός, καλή, καλό)"). Fixed phrases (`γεια σου`) are `"pos": "Ausdruck"`.
+**Dictionary form (Modern Greek, monotonic accents).** Nouns: nominative singular, the article goes in `article` (ο / η / το), not in `greek`. Verbs: 1st person singular present (`φεύγω`). This also holds when she enters another form (`βρέχει` → `βρέχω`, `γεννήθηκα` → `γεννιέμαι`) or a verb phrase (`πάω βόλτα`): always `"pos": "Verb"` with the full table, and one board per verb, never a second one for a single form or spelling variant. Adjectives: masculine form, with the three forms in `german` ("gut, schön (καλός, καλή, καλό)"). Fixed phrases (`γεια σου`) are `"pos": "Ausdruck"`.
 
 **Related boards (one level deep).** Every part and synonym of a word she added gets its own full board with `"source": "verwandt"`, unless it already has a board. The parts and synonyms of those related boards only become stubs: `apply` makes stubs automatically from refs, so never go deeper.
 

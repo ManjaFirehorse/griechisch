@@ -1,10 +1,10 @@
 {
   "id": "vrechei",
-  "greek": "βρέχει",
+  "greek": "βρέχω",
   "article": "",
   "full": true,
-  "pos": "Ausdruck",
-  "german": "es regnet",
+  "pos": "Verb",
+  "german": "nass machen; meistens: βρέχει = es regnet",
   "parts": [
     {
       "id": "vrochi"
@@ -27,15 +27,89 @@
       "de": "Heute **regnet** es."
     },
     {
-      "el": "Χθες **έβρεξε** πολύ.",
-      "de": "Gestern hat es viel **geregnet**."
+      "el": "**Βρέχω** το πρόσωπό μου με νερό.",
+      "de": "Ich **mache** mein Gesicht mit Wasser **nass**."
     },
     {
-      "el": "Αύριο θα **βρέξει**.",
-      "de": "Morgen wird es **regnen**."
+      "el": "Πάρε ομπρέλα, θα **βρέξει**!",
+      "de": "Nimm einen Schirm mit, es wird **regnen**!"
     }
   ],
   "source": "sie",
   "added": "2026-12-12",
-  "emoji": "🌧️"
+  "emoji": "🌧️",
+  "verb": {
+    "stems": {
+      "dauer": "βρεχ-",
+      "einmal": "βρεξ-"
+    },
+    "tip": "Fürs Wetter nur die „er/sie/es“-Form: **βρέχει**, έβρεχε, έβρεξε, θα βρέξει. **-χ-** wird **-ξ-**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βρέχω",
+          "βρέχεις",
+          "βρέχει",
+          "βρέχουμε",
+          "βρέχετε",
+          "βρέχουν"
+        ],
+        "ich": "ich mache nass",
+        "el": "Σήμερα **βρέχει**.",
+        "de": "Heute **regnet** es."
+      },
+      "imperfekt": {
+        "forms": [
+          "έβρεχα",
+          "έβρεχες",
+          "έβρεχε",
+          "βρέχαμε",
+          "βρέχατε",
+          "έβρεχαν"
+        ],
+        "ich": "ich machte nass (gerade / oft)",
+        "el": "Όλη μέρα **έβρεχε**.",
+        "de": "Es **regnete** den ganzen Tag."
+      },
+      "aorist": {
+        "forms": [
+          "έβρεξα",
+          "έβρεξες",
+          "έβρεξε",
+          "βρέξαμε",
+          "βρέξατε",
+          "έβρεξαν"
+        ],
+        "ich": "ich machte nass (einmal)",
+        "el": "Χθες **έβρεξε** πολύ.",
+        "de": "Gestern **hat** es viel **geregnet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βρέχω",
+          "θα βρέχεις",
+          "θα βρέχει",
+          "θα βρέχουμε",
+          "θα βρέχετε",
+          "θα βρέχουν"
+        ],
+        "ich": "ich werde (oft) nass machen",
+        "el": "Όλη την εβδομάδα **θα βρέχει**.",
+        "de": "Die ganze Woche **wird** es **regnen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βρέξω",
+          "θα βρέξεις",
+          "θα βρέξει",
+          "θα βρέξουμε",
+          "θα βρέξετε",
+          "θα βρέξουν"
+        ],
+        "ich": "ich werde nass machen",
+        "el": "Αύριο **θα βρέξει**.",
+        "de": "Morgen **wird** es **regnen**."
+      }
+    }
+  }
 }
