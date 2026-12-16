@@ -1,0 +1,46 @@
+{
+  "id": "epomeni-stasi",
+  "greek": "επόμενη στάση",
+  "article": "η",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "die nächste Haltestelle",
+  "parts": [
+    {
+      "id": "epomenos",
+      "note": "hier: επόμενη"
+    },
+    {
+      "id": "stasi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "stathmos"
+    },
+    {
+      "id": "televtaia-stasi"
+    },
+    {
+      "id": "proigoumeni-stasi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Επόμενη στάση**: Σύνταγμα.",
+      "de": "**Nächste Haltestelle**: Syntagma."
+    },
+    {
+      "el": "Κατεβαίνω στην **επόμενη στάση**.",
+      "de": "Ich steige an der **nächsten Haltestelle** aus."
+    },
+    {
+      "el": "Ποια είναι η **επόμενη στάση**;",
+      "de": "Welche ist die **nächste Haltestelle**?"
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🚋"
+}

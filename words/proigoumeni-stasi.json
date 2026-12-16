@@ -1,0 +1,46 @@
+{
+  "id": "proigoumeni-stasi",
+  "greek": "προηγούμενη στάση",
+  "article": "η",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "die vorherige Haltestelle",
+  "parts": [
+    {
+      "id": "proigoumenos",
+      "note": "hier: προηγούμενη"
+    },
+    {
+      "id": "stasi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "epomeni-stasi",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "stasi"
+    },
+    {
+      "id": "televtaia-stasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έπρεπε να κατέβω στην **προηγούμενη στάση**.",
+      "de": "Ich hätte an der **vorherigen Haltestelle** aussteigen müssen."
+    },
+    {
+      "el": "Η **προηγούμενη στάση** ήταν το Σύνταγμα.",
+      "de": "Die **vorherige Haltestelle** war Syntagma."
+    },
+    {
+      "el": "Ανέβηκα στην **προηγούμενη στάση**.",
+      "de": "Ich bin an der **vorherigen Haltestelle** eingestiegen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "⏮️"
+}

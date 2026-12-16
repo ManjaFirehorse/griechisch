@@ -1,0 +1,42 @@
+{
+  "id": "tropaio",
+  "greek": "τρόπαιο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Trophäe",
+  "gender_note": "Achtung: im Deutschen „die Trophäe“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kypello"
+    },
+    {
+      "id": "metallio"
+    },
+    {
+      "id": "vraveio"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **τρόπαιο** είναι στο ράφι.",
+      "de": "Die **Trophäe** steht im Regal."
+    },
+    {
+      "el": "Κερδίσαμε ένα **τρόπαιο**!",
+      "de": "Wir haben eine **Trophäe** gewonnen!"
+    },
+    {
+      "el": "Τι ωραίο **τρόπαιο**!",
+      "de": "Was für eine schöne **Trophäe**!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das deutsche Wort **Trophäe** kommt genau von diesem griechischen Wort."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🏆"
+}

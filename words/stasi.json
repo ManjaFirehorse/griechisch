@@ -1,0 +1,37 @@
+{
+  "id": "stasi",
+  "greek": "στάση",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Haltestelle, der Halt",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "stathmos"
+    },
+    {
+      "id": "epomeni-stasi"
+    },
+    {
+      "id": "televtaia-stasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πού είναι η **στάση** του λεωφορείου;",
+      "de": "Wo ist die **Haltestelle** für den Bus?"
+    },
+    {
+      "el": "Περιμένω στη **στάση**.",
+      "de": "Ich warte an der **Haltestelle**."
+    },
+    {
+      "el": "Η **στάση** είναι κοντά.",
+      "de": "Die **Haltestelle** ist in der Nähe."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚏"
+}

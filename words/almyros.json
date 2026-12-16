@@ -1,0 +1,38 @@
+{
+  "id": "almyros",
+  "greek": "αλμυρός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "salzig (αλμυρός, αλμυρή, αλμυρό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "glykos",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "xinos"
+    },
+    {
+      "id": "pikros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η θάλασσα είναι **αλμυρή**.",
+      "de": "Das Meer ist **salzig**."
+    },
+    {
+      "el": "Η σούπα είναι πολύ **αλμυρή**.",
+      "de": "Die Suppe ist sehr **salzig**."
+    },
+    {
+      "el": "Μου αρέσουν τα **αλμυρά** σνακ.",
+      "de": "Ich mag **salzige** Snacks."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧂"
+}

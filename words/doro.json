@@ -1,0 +1,41 @@
+{
+  "id": "doro",
+  "greek": "δώρο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Geschenk",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ekplixi"
+    },
+    {
+      "id": "paketo"
+    },
+    {
+      "id": "evchi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτό το **δώρο** είναι για σένα.",
+      "de": "Dieses **Geschenk** ist für dich."
+    },
+    {
+      "el": "Ευχαριστώ για το **δώρο**!",
+      "de": "Danke für das **Geschenk**!"
+    },
+    {
+      "el": "Τι **δώρο** θέλεις;",
+      "de": "Was für ein **Geschenk** möchtest du?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Theodor** und **Dorothea** heißen „Geschenk Gottes“: θεός + δώρο."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🎁"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "loipon",
+  "greek": "λοιπόν",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "also, nun",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ara"
+    },
+    {
+      "id": "epomenos-2"
+    },
+    {
+      "id": "telos-panton"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Λοιπόν**, τι κάνουμε;",
+      "de": "**Also**, was machen wir?"
+    },
+    {
+      "el": "Πάμε **λοιπόν**!",
+      "de": "Gehen wir **also**!"
+    },
+    {
+      "el": "**Λοιπόν**, άκου.",
+      "de": "**Also**, hör zu."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🗣️"
+}

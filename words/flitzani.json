@@ -1,0 +1,38 @@
+{
+  "id": "flitzani",
+  "greek": "φλιτζάνι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Tasse",
+  "gender_note": "Achtung: im Deutschen „die Tasse“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "koupa"
+    },
+    {
+      "id": "potiri"
+    },
+    {
+      "id": "kypello"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ένα **φλιτζάνι** καφέ, παρακαλώ.",
+      "de": "Eine **Tasse** Kaffee, bitte."
+    },
+    {
+      "el": "Το **φλιτζάνι** είναι ζεστό.",
+      "de": "Die **Tasse** ist heiß."
+    },
+    {
+      "el": "Πλένω τα **φλιτζάνια**.",
+      "de": "Ich spüle die **Tassen**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "☕"
+}

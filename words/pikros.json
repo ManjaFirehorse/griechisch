@@ -1,0 +1,38 @@
+{
+  "id": "pikros",
+  "greek": "πικρός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "bitter (πικρός, πικρή, πικρό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "glykos",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "xinos"
+    },
+    {
+      "id": "almyros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο καφές είναι πολύ **πικρός**.",
+      "de": "Der Kaffee ist sehr **bitter**."
+    },
+    {
+      "el": "Αυτό το φάρμακο είναι **πικρό**.",
+      "de": "Diese Medizin ist **bitter**."
+    },
+    {
+      "el": "Δεν μου αρέσει η **πικρή** σοκολάτα.",
+      "de": "Ich mag keine **bittere** Schokolade."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "☕"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "stathmos",
+  "greek": "σταθμός",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Bahnhof, die Station",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "stasi"
+    },
+    {
+      "id": "aerodromio"
+    },
+    {
+      "id": "limani"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **σταθμός** είναι εδώ κοντά.",
+      "de": "Der **Bahnhof** ist hier in der Nähe."
+    },
+    {
+      "el": "Πάμε στον **σταθμό** με ταξί.",
+      "de": "Wir fahren mit dem Taxi zum **Bahnhof**."
+    },
+    {
+      "el": "Σε περιμένω στον **σταθμό**.",
+      "de": "Ich warte am **Bahnhof** auf dich."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚉"
+}

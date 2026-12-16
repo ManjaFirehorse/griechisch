@@ -1,0 +1,42 @@
+{
+  "id": "sakoulaki",
+  "greek": "σακουλάκι",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Tütchen",
+  "parts": [
+    {
+      "id": "sakoula",
+      "note": "-άκι = klein"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "sakoula"
+    },
+    {
+      "id": "sakos"
+    },
+    {
+      "id": "kouti"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω ένα **σακουλάκι** για τα κλειδιά.",
+      "de": "Ich möchte ein **Tütchen** für die Schlüssel."
+    },
+    {
+      "el": "Το **σακουλάκι** είναι μικρό.",
+      "de": "Das **Tütchen** ist klein."
+    },
+    {
+      "el": "Βάζω τις καραμέλες σε ένα **σακουλάκι**.",
+      "de": "Ich tue die Bonbons in ein **Tütchen**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🛍️"
+}

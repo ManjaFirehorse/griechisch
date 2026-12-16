@@ -1,0 +1,46 @@
+{
+  "id": "gi-avto",
+  "greek": "γι' αυτό",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "deshalb, darum",
+  "parts": [
+    {
+      "id": "gia",
+      "note": "hier: γι'"
+    },
+    {
+      "id": "avtos",
+      "note": "hier: αυτό = das"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "epomenos-2"
+    },
+    {
+      "id": "ara"
+    },
+    {
+      "id": "loipon"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι κουρασμένη, **γι' αυτό** μένω σπίτι.",
+      "de": "Ich bin müde, **deshalb** bleibe ich zu Hause."
+    },
+    {
+      "el": "Βρέχει, **γι' αυτό** παίρνω ομπρέλα.",
+      "de": "Es regnet, **darum** nehme ich einen Schirm."
+    },
+    {
+      "el": "**Γι' αυτό** σε πήρα τηλέφωνο.",
+      "de": "**Deshalb** habe ich dich angerufen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "👉"
+}

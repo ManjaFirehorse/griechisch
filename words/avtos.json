@@ -1,0 +1,37 @@
+{
+  "id": "avtos",
+  "greek": "αυτός",
+  "article": "",
+  "full": true,
+  "pos": "Pronomen",
+  "german": "er; dieser (αυτός, αυτή, αυτό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ekeinos"
+    },
+    {
+      "id": "toutos"
+    },
+    {
+      "id": "idios"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αυτός** είναι ο αδερφός μου.",
+      "de": "**Das** ist mein Bruder."
+    },
+    {
+      "el": "**Αυτή** η τσάντα είναι ωραία.",
+      "de": "**Diese** Tasche ist schön."
+    },
+    {
+      "el": "Τι είναι **αυτό**;",
+      "de": "Was ist **das**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "👈"
+}

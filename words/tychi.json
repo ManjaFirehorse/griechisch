@@ -2,6 +2,38 @@
   "id": "tychi",
   "greek": "τύχη",
   "article": "η",
-  "german": "das Glück",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Glück, der Zufall",
+  "gender_note": "Achtung: im Deutschen „das Glück“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tycheros"
+    },
+    {
+      "id": "moira"
+    },
+    {
+      "id": "atychia",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Καλή **τύχη**!",
+      "de": "Viel **Glück**!"
+    },
+    {
+      "el": "Είχα μεγάλη **τύχη** σήμερα.",
+      "de": "Ich hatte heute großes **Glück**."
+    },
+    {
+      "el": "Κατά **τύχη** τον είδα στον δρόμο.",
+      "de": "Durch **Zufall** habe ich ihn auf der Straße gesehen."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🍀"
 }

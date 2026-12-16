@@ -2,6 +2,111 @@
   "id": "dino",
   "greek": "δίνω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "geben",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "charizo"
+    },
+    {
+      "id": "ferno"
+    },
+    {
+      "id": "pairno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Δίνω** το βιβλίο στη Μαρία.",
+      "de": "Ich **gebe** Maria das Buch."
+    },
+    {
+      "el": "Μου **δίνεις** το αλάτι;",
+      "de": "**Gibst** du mir das Salz?"
+    },
+    {
+      "el": "Της **έδωσα** τα κλειδιά.",
+      "de": "Ich **gab** ihr die Schlüssel."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "δίν-",
+      "einmal": "δωσ-"
+    },
+    "tip": "Unregelmäßig! Der Einmal-Stamm ist **δωσ-** (δίνω → έδωσα, θα δώσω): auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "δίνω",
+          "δίνεις",
+          "δίνει",
+          "δίνουμε",
+          "δίνετε",
+          "δίνουν"
+        ],
+        "ich": "ich gebe",
+        "el": "**Δίνω** το βιβλίο στη Μαρία.",
+        "de": "Ich **gebe** Maria das Buch."
+      },
+      "imperfekt": {
+        "forms": [
+          "έδινα",
+          "έδινες",
+          "έδινε",
+          "δίναμε",
+          "δίνατε",
+          "έδιναν"
+        ],
+        "ich": "ich gab (gerade / oft)",
+        "el": "Ο παππούς μου **έδινε** πάντα λεφτά.",
+        "de": "Mein Opa **gab** mir immer Geld."
+      },
+      "aorist": {
+        "forms": [
+          "έδωσα",
+          "έδωσες",
+          "έδωσε",
+          "δώσαμε",
+          "δώσατε",
+          "έδωσαν"
+        ],
+        "ich": "ich gab (einmal)",
+        "el": "Της **έδωσα** τα κλειδιά.",
+        "de": "Ich **gab** ihr die Schlüssel."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα δίνω",
+          "θα δίνεις",
+          "θα δίνει",
+          "θα δίνουμε",
+          "θα δίνετε",
+          "θα δίνουν"
+        ],
+        "ich": "ich werde (oft) geben",
+        "el": "**Θα δίνω** νερό στα λουλούδια κάθε μέρα.",
+        "de": "Ich **werde** den Blumen jeden Tag Wasser **geben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα δώσω",
+          "θα δώσεις",
+          "θα δώσει",
+          "θα δώσουμε",
+          "θα δώσετε",
+          "θα δώσουν"
+        ],
+        "ich": "ich werde geben",
+        "el": "**Θα** σου **δώσω** το τηλέφωνό μου.",
+        "de": "Ich **werde** dir meine Nummer **geben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤝"
 }

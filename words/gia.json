@@ -1,0 +1,38 @@
+{
+  "id": "gia",
+  "greek": "για",
+  "article": "",
+  "full": true,
+  "pos": "Präposition",
+  "german": "für; wegen; nach (Richtung)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "se"
+    },
+    {
+      "id": "apo"
+    },
+    {
+      "id": "choris",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτό είναι **για** σένα.",
+      "de": "Das ist **für** dich."
+    },
+    {
+      "el": "Φεύγω **για** Αθήνα.",
+      "de": "Ich fahre **nach** Athen."
+    },
+    {
+      "el": "Ευχαριστώ **για** το δώρο.",
+      "de": "Danke **für** das Geschenk."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤲"
+}

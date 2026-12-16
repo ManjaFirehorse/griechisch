@@ -1,0 +1,38 @@
+{
+  "id": "plaka",
+  "greek": "πλάκα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Platte; locker: der Spaß",
+  "gender_note": "Achtung: im Deutschen „der Spaß“ (aber „die Platte“).",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "asteio"
+    },
+    {
+      "id": "gelio"
+    },
+    {
+      "id": "petra"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει πολλή **πλάκα**!",
+      "de": "Das macht viel **Spaß**!"
+    },
+    {
+      "el": "Η μαρμάρινη **πλάκα** είναι βαριά.",
+      "de": "Die **Marmorplatte** ist schwer."
+    },
+    {
+      "el": "Τι **πλάκα**!",
+      "de": "Wie **lustig**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "😂"
+}

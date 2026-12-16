@@ -2,6 +2,37 @@
   "id": "epomenos",
   "greek": "επόμενος",
   "article": "",
-  "german": "nächster",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "nächster, folgender (επόμενος, επόμενη, επόμενο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "proigoumenos",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "televtaios"
+    },
+    {
+      "id": "protos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Την **επόμενη** εβδομάδα πάω Αθήνα.",
+      "de": "**Nächste** Woche fahre ich nach Athen."
+    },
+    {
+      "el": "**Επόμενος**, παρακαλώ!",
+      "de": "Der **Nächste**, bitte!"
+    },
+    {
+      "el": "Το **επόμενο** λεωφορείο έρχεται σε δέκα λεπτά.",
+      "de": "Der **nächste** Bus kommt in zehn Minuten."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "⏭️"
 }

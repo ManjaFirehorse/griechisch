@@ -1,0 +1,45 @@
+{
+  "id": "televtaia-stasi",
+  "greek": "τελευταία στάση",
+  "article": "η",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "die Endhaltestelle, die letzte Haltestelle",
+  "parts": [
+    {
+      "id": "televtaios",
+      "note": "hier: τελευταία"
+    },
+    {
+      "id": "stasi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "terma"
+    },
+    {
+      "id": "epomeni-stasi"
+    },
+    {
+      "id": "stasi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Τελευταία στάση**, παρακαλώ κατεβείτε.",
+      "de": "**Endhaltestelle**, bitte aussteigen."
+    },
+    {
+      "el": "Κατεβαίνω στην **τελευταία στάση**.",
+      "de": "Ich steige an der **Endhaltestelle** aus."
+    },
+    {
+      "el": "Η **τελευταία στάση** είναι το λιμάνι.",
+      "de": "Die **Endhaltestelle** ist der Hafen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🏁"
+}

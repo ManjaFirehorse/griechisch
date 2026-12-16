@@ -1,0 +1,38 @@
+{
+  "id": "moira",
+  "greek": "μοίρα",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Schicksal",
+  "gender_note": "Achtung: im Deutschen „das Schicksal“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pepromeno"
+    },
+    {
+      "id": "riziko"
+    },
+    {
+      "id": "tychi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτή είναι η **μοίρα** μου.",
+      "de": "Das ist mein **Schicksal**."
+    },
+    {
+      "el": "Η **μοίρα** μας έφερε μαζί.",
+      "de": "Das **Schicksal** hat uns zusammengebracht."
+    },
+    {
+      "el": "Δεν πιστεύω στη **μοίρα**.",
+      "de": "Ich glaube nicht an das **Schicksal**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🔮"
+}

@@ -2,6 +2,36 @@
   "id": "sakoula",
   "greek": "σακούλα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Tüte",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sakoulaki"
+    },
+    {
+      "id": "sakos"
+    },
+    {
+      "id": "tsanta"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλετε **σακούλα**;",
+      "de": "Möchten Sie eine **Tüte**?"
+    },
+    {
+      "el": "Η **σακούλα** είναι γεμάτη φρούτα.",
+      "de": "Die **Tüte** ist voller Obst."
+    },
+    {
+      "el": "Πάρε μια **σακούλα** για τα ψώνια.",
+      "de": "Nimm eine **Tüte** für die Einkäufe."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🛍️"
 }

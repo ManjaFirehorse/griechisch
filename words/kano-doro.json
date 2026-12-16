@@ -1,0 +1,118 @@
+{
+  "id": "kano-doro",
+  "greek": "κάνω δώρο",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schenken (ein Geschenk machen)",
+  "parts": [
+    {
+      "id": "kano"
+    },
+    {
+      "id": "doro"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "charizo"
+    },
+    {
+      "id": "dorizo"
+    },
+    {
+      "id": "dino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου **κάνω δώρο** ένα βιβλίο.",
+      "de": "Ich **schenke** dir ein Buch."
+    },
+    {
+      "el": "Τι **κάνεις δώρο** στη μαμά;",
+      "de": "Was **schenkst** du der Mama?"
+    },
+    {
+      "el": "Μου **έκαναν δώρο** ένα ποδήλατο.",
+      "de": "Sie haben mir ein Fahrrad **geschenkt**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καν-",
+      "einmal": "καν-"
+    },
+    "tip": "Nur **κάνω** ändert sich, δώρο bleibt. Imperfekt und Aorist sehen gleich aus (**έ**κανα δώρο), die beiden Futur-Formen auch.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κάνω δώρο",
+          "κάνεις δώρο",
+          "κάνει δώρο",
+          "κάνουμε δώρο",
+          "κάνετε δώρο",
+          "κάνουν δώρο"
+        ],
+        "ich": "ich schenke",
+        "el": "Σου **κάνω δώρο** ένα βιβλίο.",
+        "de": "Ich **schenke** dir ein Buch."
+      },
+      "imperfekt": {
+        "forms": [
+          "έκανα δώρο",
+          "έκανες δώρο",
+          "έκανε δώρο",
+          "κάναμε δώρο",
+          "κάνατε δώρο",
+          "έκαναν δώρο"
+        ],
+        "ich": "ich schenkte (gerade / oft)",
+        "el": "Κάθε χρόνο μου **έκανε δώρο** λουλούδια.",
+        "de": "Jedes Jahr **schenkte** er mir Blumen."
+      },
+      "aorist": {
+        "forms": [
+          "έκανα δώρο",
+          "έκανες δώρο",
+          "έκανε δώρο",
+          "κάναμε δώρο",
+          "κάνατε δώρο",
+          "έκαναν δώρο"
+        ],
+        "ich": "ich schenkte (einmal)",
+        "el": "Η Μαρία μου **έκανε δώρο** ένα βιβλίο.",
+        "de": "Maria **hat** mir ein Buch **geschenkt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κάνω δώρο",
+          "θα κάνεις δώρο",
+          "θα κάνει δώρο",
+          "θα κάνουμε δώρο",
+          "θα κάνετε δώρο",
+          "θα κάνουν δώρο"
+        ],
+        "ich": "ich werde (oft) schenken",
+        "el": "Κάθε Χριστούγεννα **θα κάνουμε δώρο** βιβλία.",
+        "de": "Jedes Weihnachten **werden** wir Bücher **schenken**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κάνω δώρο",
+          "θα κάνεις δώρο",
+          "θα κάνει δώρο",
+          "θα κάνουμε δώρο",
+          "θα κάνετε δώρο",
+          "θα κάνουν δώρο"
+        ],
+        "ich": "ich werde schenken",
+        "el": "Τι **θα κάνεις δώρο** στην Ελένη;",
+        "de": "Was **wirst** du Eleni **schenken**?"
+      }
+    }
+  },
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🎁"
+}

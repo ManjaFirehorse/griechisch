@@ -1,0 +1,38 @@
+{
+  "id": "kypello",
+  "greek": "κύπελλο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Pokal, der Becher",
+  "gender_note": "Achtung: im Deutschen „der Pokal“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tropaio"
+    },
+    {
+      "id": "potiri"
+    },
+    {
+      "id": "flitzani"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η ομάδα κέρδισε το **κύπελλο**!",
+      "de": "Die Mannschaft hat den **Pokal** gewonnen!"
+    },
+    {
+      "el": "Πίνω νερό από ένα **κύπελλο**.",
+      "de": "Ich trinke Wasser aus einem **Becher**."
+    },
+    {
+      "el": "Το **κύπελλο** είναι χρυσό.",
+      "de": "Der **Pokal** ist golden."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🏆"
+}

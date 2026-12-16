@@ -1,0 +1,37 @@
+{
+  "id": "ara",
+  "greek": "άρα",
+  "article": "",
+  "full": true,
+  "pos": "Konjunktion",
+  "german": "also, folglich",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "loipon"
+    },
+    {
+      "id": "epomenos-2"
+    },
+    {
+      "id": "gi-avto"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είσαι εδώ, **άρα** όλα καλά.",
+      "de": "Du bist hier, **also** alles gut."
+    },
+    {
+      "el": "**Άρα** δεν έρχεσαι;",
+      "de": "**Also** kommst du nicht?"
+    },
+    {
+      "el": "Είναι Κυριακή, **άρα** είναι κλειστά.",
+      "de": "Es ist Sonntag, **also** ist geschlossen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "💡"
+}

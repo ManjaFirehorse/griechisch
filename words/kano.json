@@ -1,0 +1,111 @@
+{
+  "id": "kano",
+  "greek": "κάνω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "machen, tun",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ftiachno"
+    },
+    {
+      "id": "etoimazo"
+    },
+    {
+      "id": "doulevo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **κάνεις**;",
+      "de": "Was **machst** du? (Wie geht's?)"
+    },
+    {
+      "el": "**Κάνω** τα μαθήματά μου.",
+      "de": "Ich **mache** meine Hausaufgaben."
+    },
+    {
+      "el": "**Κάνει** κρύο σήμερα.",
+      "de": "Es **ist** heute kalt."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καν-",
+      "einmal": "καν-"
+    },
+    "tip": "Besonderheit: κάνω hat nur einen Stamm. Imperfekt und Aorist sehen gleich aus (**έ**κανα), die beiden Futur-Formen auch (θα κάνω). Der Satz zeigt, was gemeint ist.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κάνω",
+          "κάνεις",
+          "κάνει",
+          "κάνουμε",
+          "κάνετε",
+          "κάνουν"
+        ],
+        "ich": "ich mache",
+        "el": "**Κάνω** τα μαθήματά μου.",
+        "de": "Ich **mache** meine Hausaufgaben."
+      },
+      "imperfekt": {
+        "forms": [
+          "έκανα",
+          "έκανες",
+          "έκανε",
+          "κάναμε",
+          "κάνατε",
+          "έκαναν"
+        ],
+        "ich": "ich machte (gerade / oft)",
+        "el": "Κάθε καλοκαίρι **κάναμε** μπάνιο στη θάλασσα.",
+        "de": "Jeden Sommer **badeten** wir im Meer."
+      },
+      "aorist": {
+        "forms": [
+          "έκανα",
+          "έκανες",
+          "έκανε",
+          "κάναμε",
+          "κάνατε",
+          "έκαναν"
+        ],
+        "ich": "ich machte (einmal)",
+        "el": "Χθες **έκανα** μια μεγάλη βόλτα.",
+        "de": "Gestern **machte** ich einen langen Spaziergang."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κάνω",
+          "θα κάνεις",
+          "θα κάνει",
+          "θα κάνουμε",
+          "θα κάνετε",
+          "θα κάνουν"
+        ],
+        "ich": "ich werde (oft) machen",
+        "el": "Από αύριο **θα κάνω** γυμναστική κάθε μέρα.",
+        "de": "Ab morgen **werde** ich jeden Tag Sport **machen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κάνω",
+          "θα κάνεις",
+          "θα κάνει",
+          "θα κάνουμε",
+          "θα κάνετε",
+          "θα κάνουν"
+        ],
+        "ich": "ich werde machen",
+        "el": "Τι **θα κάνεις** το Σάββατο;",
+        "de": "Was **wirst** du am Samstag **machen**?"
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🛠️"
+}

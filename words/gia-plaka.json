@@ -1,0 +1,45 @@
+{
+  "id": "gia-plaka",
+  "greek": "για πλάκα",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "zum Spaß, aus Spaß",
+  "parts": [
+    {
+      "id": "gia"
+    },
+    {
+      "id": "plaka"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "gia-asteio"
+    },
+    {
+      "id": "sta-asteia"
+    },
+    {
+      "id": "sovara",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το είπα **για πλάκα**!",
+      "de": "Ich hab's **zum Spaß** gesagt!"
+    },
+    {
+      "el": "Παίζουμε μόνο **για πλάκα**.",
+      "de": "Wir spielen nur **zum Spaß**."
+    },
+    {
+      "el": "Μη θυμώνεις, ήταν **για πλάκα**.",
+      "de": "Sei nicht böse, es war **aus Spaß**."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "😜"
+}

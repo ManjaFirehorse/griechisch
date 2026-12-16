@@ -1,0 +1,44 @@
+{
+  "id": "atychia",
+  "greek": "ατυχία",
+  "article": "η",
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Pech, das Unglück",
+  "gender_note": "Achtung: im Deutschen „das Pech“.",
+  "parts": [
+    {
+      "id": "tychi",
+      "note": "mit α- davor: un-, kein"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kakotychia"
+    },
+    {
+      "id": "moira"
+    },
+    {
+      "id": "tychi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **ατυχία**!",
+      "de": "So ein **Pech**!"
+    },
+    {
+      "el": "Είχαμε **ατυχία** με τον καιρό.",
+      "de": "Wir hatten **Pech** mit dem Wetter."
+    },
+    {
+      "el": "Ήταν μια μεγάλη **ατυχία**.",
+      "de": "Das war ein großes **Unglück**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🌧️"
+}

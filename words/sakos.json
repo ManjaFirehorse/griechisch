@@ -1,0 +1,41 @@
+{
+  "id": "sakos",
+  "greek": "σάκος",
+  "article": "ο",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Sack, die große Tasche",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tsanta"
+    },
+    {
+      "id": "sakidio"
+    },
+    {
+      "id": "sakoula"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **σάκος** είναι πολύ βαρύς.",
+      "de": "Der **Sack** ist sehr schwer."
+    },
+    {
+      "el": "Βάζω τα ρούχα στον **σάκο**.",
+      "de": "Ich packe die Kleider in den **Sack**."
+    },
+    {
+      "el": "Έχεις έναν **σάκο** για την παραλία;",
+      "de": "Hast du eine große **Tasche** für den Strand?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das deutsche Wort **Sack** kommt über das Lateinische (saccus) von diesem griechischen Wort."
+  },
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🎒"
+}

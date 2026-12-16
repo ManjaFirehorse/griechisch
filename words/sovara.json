@@ -1,0 +1,38 @@
+{
+  "id": "sovara",
+  "greek": "σοβαρά",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "ernst, im Ernst",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sta-sovara"
+    },
+    {
+      "id": "alitheia"
+    },
+    {
+      "id": "gia-plaka",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σοβαρά**; Δεν το πιστεύω!",
+      "de": "**Im Ernst**? Ich glaub's nicht!"
+    },
+    {
+      "el": "Μιλάω **σοβαρά**.",
+      "de": "Ich meine es **ernst**."
+    },
+    {
+      "el": "Είναι **σοβαρά** άρρωστος.",
+      "de": "Er ist **ernsthaft** krank."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "😐"
+}

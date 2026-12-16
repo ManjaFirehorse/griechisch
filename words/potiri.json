@@ -2,6 +2,36 @@
   "id": "potiri",
   "greek": "ποτήρι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Glas",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kypello"
+    },
+    {
+      "id": "flitzani"
+    },
+    {
+      "id": "koupa"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ένα **ποτήρι** νερό, παρακαλώ.",
+      "de": "Ein **Glas** Wasser, bitte."
+    },
+    {
+      "el": "Το **ποτήρι** έσπασε.",
+      "de": "Das **Glas** ist zerbrochen."
+    },
+    {
+      "el": "Βάλε κρασί στο **ποτήρι**.",
+      "de": "Gieß Wein ins **Glas**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🥛"
 }

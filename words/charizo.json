@@ -1,0 +1,115 @@
+{
+  "id": "charizo",
+  "greek": "χαρίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schenken",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kano-doro"
+    },
+    {
+      "id": "dorizo"
+    },
+    {
+      "id": "dino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου **χαρίζω** το βιβλίο μου.",
+      "de": "Ich **schenke** dir mein Buch."
+    },
+    {
+      "el": "Μου **χάρισε** ένα λουλούδι.",
+      "de": "Er **schenkte** mir eine Blume."
+    },
+    {
+      "el": "Τα παλιά ρούχα τα **χαρίζουμε**.",
+      "de": "Die alten Kleider **verschenken** wir."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "**Charisma** kommt von χάρισμα: „das Geschenkte“, eine geschenkte Gabe."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "χαριζ-",
+      "einmal": "χαρισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**. Im Imperfekt und Aorist springt der Akzent nach vorne: **χά**ρισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χαρίζω",
+          "χαρίζεις",
+          "χαρίζει",
+          "χαρίζουμε",
+          "χαρίζετε",
+          "χαρίζουν"
+        ],
+        "ich": "ich schenke",
+        "el": "Σου **χαρίζω** το βιβλίο μου.",
+        "de": "Ich **schenke** dir mein Buch."
+      },
+      "imperfekt": {
+        "forms": [
+          "χάριζα",
+          "χάριζες",
+          "χάριζε",
+          "χαρίζαμε",
+          "χαρίζατε",
+          "χάριζαν"
+        ],
+        "ich": "ich schenkte (gerade / oft)",
+        "el": "Η γιαγιά **χάριζε** πάντα σοκολάτες.",
+        "de": "Oma **schenkte** immer Schokolade."
+      },
+      "aorist": {
+        "forms": [
+          "χάρισα",
+          "χάρισες",
+          "χάρισε",
+          "χαρίσαμε",
+          "χαρίσατε",
+          "χάρισαν"
+        ],
+        "ich": "ich schenkte (einmal)",
+        "el": "Μου **χάρισε** ένα λουλούδι.",
+        "de": "Er **schenkte** mir eine Blume."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χαρίζω",
+          "θα χαρίζεις",
+          "θα χαρίζει",
+          "θα χαρίζουμε",
+          "θα χαρίζετε",
+          "θα χαρίζουν"
+        ],
+        "ich": "ich werde (oft) schenken",
+        "el": "**Θα χαρίζω** τα παλιά μου ρούχα.",
+        "de": "Ich **werde** meine alten Kleider immer **verschenken**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χαρίσω",
+          "θα χαρίσεις",
+          "θα χαρίσει",
+          "θα χαρίσουμε",
+          "θα χαρίσετε",
+          "θα χαρίσουν"
+        ],
+        "ich": "ich werde schenken",
+        "el": "**Θα** σου **χαρίσω** αυτή τη φωτογραφία.",
+        "de": "Ich **werde** dir dieses Foto **schenken**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "💝"
+}

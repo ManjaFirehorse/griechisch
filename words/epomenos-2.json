@@ -1,0 +1,37 @@
+{
+  "id": "epomenos-2",
+  "greek": "επομένως",
+  "article": "",
+  "full": true,
+  "pos": "Adverb",
+  "german": "folglich, deshalb",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gi-avto"
+    },
+    {
+      "id": "ara"
+    },
+    {
+      "id": "loipon"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι αργά, **επομένως** φεύγουμε.",
+      "de": "Es ist spät, **folglich** gehen wir."
+    },
+    {
+      "el": "Δεν έχω λεφτά, **επομένως** δεν αγοράζω.",
+      "de": "Ich habe kein Geld, **deshalb** kaufe ich nichts."
+    },
+    {
+      "el": "Βρέχει, **επομένως** μένουμε μέσα.",
+      "de": "Es regnet, **folglich** bleiben wir drinnen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "➡️"
+}

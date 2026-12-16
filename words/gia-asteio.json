@@ -1,0 +1,45 @@
+{
+  "id": "gia-asteio",
+  "greek": "για αστείο",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "zum Spaß, als Witz",
+  "parts": [
+    {
+      "id": "gia"
+    },
+    {
+      "id": "asteio"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "gia-plaka"
+    },
+    {
+      "id": "sta-asteia"
+    },
+    {
+      "id": "sovara",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το είπα **για αστείο**.",
+      "de": "Ich habe es **als Witz** gesagt."
+    },
+    {
+      "el": "Μην το πάρεις στραβά, ήταν **για αστείο**.",
+      "de": "Nimm es nicht übel, es war **zum Spaß**."
+    },
+    {
+      "el": "Όχι **για αστείο**, αλήθεια!",
+      "de": "Nicht **zum Spaß**, wirklich!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "😄"
+}

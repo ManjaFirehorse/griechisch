@@ -1,0 +1,38 @@
+{
+  "id": "sakidio",
+  "greek": "σακίδιο",
+  "article": "το",
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Rucksack",
+  "gender_note": "Achtung: im Deutschen „der Rucksack“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tsanta"
+    },
+    {
+      "id": "sakos"
+    },
+    {
+      "id": "valitsa"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **σακίδιο** είναι στην πλάτη μου.",
+      "de": "Der **Rucksack** ist auf meinem Rücken."
+    },
+    {
+      "el": "Παίρνω το **σακίδιο** στο σχολείο.",
+      "de": "Ich nehme den **Rucksack** mit in die Schule."
+    },
+    {
+      "el": "Αυτό το **σακίδιο** είναι ελαφρύ.",
+      "de": "Dieser **Rucksack** ist leicht."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🎒"
+}

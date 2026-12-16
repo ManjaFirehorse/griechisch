@@ -2,6 +2,41 @@
   "id": "glykos",
   "greek": "γλυκός",
   "article": "",
-  "german": "süß",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "süß (γλυκός, γλυκιά, γλυκό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pikros",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "xinos"
+    },
+    {
+      "id": "almyros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το καρπούζι είναι πολύ **γλυκό**.",
+      "de": "Die Wassermelone ist sehr **süß**."
+    },
+    {
+      "el": "Θέλω τον καφέ **γλυκό**.",
+      "de": "Ich möchte den Kaffee **süß**."
+    },
+    {
+      "el": "Τι **γλυκό** παιδί!",
+      "de": "Was für ein **süßes** Kind!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "In **Glukose** (Traubenzucker) steckt γλυκός: „das Süße“."
+  },
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🍯"
 }

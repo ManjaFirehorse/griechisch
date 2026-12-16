@@ -1,0 +1,115 @@
+{
+  "id": "dorizo",
+  "greek": "δωρίζω",
+  "article": "",
+  "full": true,
+  "pos": "Verb",
+  "german": "schenken, spenden (förmlich)",
+  "parts": [
+    {
+      "id": "doro"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "charizo"
+    },
+    {
+      "id": "kano-doro"
+    },
+    {
+      "id": "dino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Δωρίζω** αίμα κάθε χρόνο.",
+      "de": "Ich **spende** jedes Jahr Blut."
+    },
+    {
+      "el": "Η εταιρεία **δώρισε** υπολογιστές στο σχολείο.",
+      "de": "Die Firma **spendete** der Schule Computer."
+    },
+    {
+      "el": "Θέλω να **δωρίσω** τα βιβλία μου.",
+      "de": "Ich möchte meine Bücher **spenden**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "δωριζ-",
+      "einmal": "δωρισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**. Im Imperfekt und Aorist springt der Akzent nach vorne: **δώ**ρισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "δωρίζω",
+          "δωρίζεις",
+          "δωρίζει",
+          "δωρίζουμε",
+          "δωρίζετε",
+          "δωρίζουν"
+        ],
+        "ich": "ich spende",
+        "el": "**Δωρίζω** αίμα κάθε χρόνο.",
+        "de": "Ich **spende** jedes Jahr Blut."
+      },
+      "imperfekt": {
+        "forms": [
+          "δώριζα",
+          "δώριζες",
+          "δώριζε",
+          "δωρίζαμε",
+          "δωρίζατε",
+          "δώριζαν"
+        ],
+        "ich": "ich spendete (gerade / oft)",
+        "el": "Παλιά **δώριζα** ρούχα στην εκκλησία.",
+        "de": "Früher **spendete** ich Kleider an die Kirche."
+      },
+      "aorist": {
+        "forms": [
+          "δώρισα",
+          "δώρισες",
+          "δώρισε",
+          "δωρίσαμε",
+          "δωρίσατε",
+          "δώρισαν"
+        ],
+        "ich": "ich spendete (einmal)",
+        "el": "Η εταιρεία **δώρισε** υπολογιστές στο σχολείο.",
+        "de": "Die Firma **spendete** der Schule Computer."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα δωρίζω",
+          "θα δωρίζεις",
+          "θα δωρίζει",
+          "θα δωρίζουμε",
+          "θα δωρίζετε",
+          "θα δωρίζουν"
+        ],
+        "ich": "ich werde (oft) spenden",
+        "el": "**Θα δωρίζω** αίμα κάθε χρόνο.",
+        "de": "Ich **werde** jedes Jahr Blut **spenden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα δωρίσω",
+          "θα δωρίσεις",
+          "θα δωρίσει",
+          "θα δωρίσουμε",
+          "θα δωρίσετε",
+          "θα δωρίσουν"
+        ],
+        "ich": "ich werde spenden",
+        "el": "**Θα δωρίσω** τα παλιά μου βιβλία.",
+        "de": "Ich **werde** meine alten Bücher **spenden**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🩸"
+}

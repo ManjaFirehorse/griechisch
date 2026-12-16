@@ -1,0 +1,38 @@
+{
+  "id": "sta-asteia",
+  "greek": "στα αστεία",
+  "article": "",
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "im Scherz, aus Spaß",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "gia-plaka"
+    },
+    {
+      "id": "gia-asteio"
+    },
+    {
+      "id": "sta-sovara",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το λέω **στα αστεία**.",
+      "de": "Ich sage das **im Scherz**."
+    },
+    {
+      "el": "Μιλάς **στα αστεία** ή σοβαρά;",
+      "de": "Sprichst du **im Scherz** oder im Ernst?"
+    },
+    {
+      "el": "Πάντα τα παίρνει **στα αστεία**.",
+      "de": "Er nimmt immer alles **als Scherz**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤭"
+}

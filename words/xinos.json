@@ -1,0 +1,38 @@
+{
+  "id": "xinos",
+  "greek": "ξινός",
+  "article": "",
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "sauer (ξινός, ξινή, ξινό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "glykos",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "pikros"
+    },
+    {
+      "id": "almyros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το λεμόνι είναι **ξινό**.",
+      "de": "Die Zitrone ist **sauer**."
+    },
+    {
+      "el": "Το γάλα έγινε **ξινό**.",
+      "de": "Die Milch ist **sauer** geworden."
+    },
+    {
+      "el": "Μου αρέσουν τα **ξινά** μήλα.",
+      "de": "Ich mag **saure** Äpfel."
+    }
+  ],
+  "source": "sie",
+  "added": "2026-12-16",
+  "emoji": "🍋"
+}
