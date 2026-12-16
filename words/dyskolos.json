@@ -2,6 +2,37 @@
   "id": "dyskolos",
   "greek": "δύσκολος",
   "article": "",
-  "german": "schwierig",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schwierig, schwer (δύσκολος, δύσκολη, δύσκολο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sovaros"
+    },
+    {
+      "id": "kourazo"
+    },
+    {
+      "id": "evkolos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα ελληνικά δεν είναι τόσο **δύσκολα**.",
+      "de": "Griechisch ist nicht so **schwer**."
+    },
+    {
+      "el": "Ήταν μια **δύσκολη** μέρα.",
+      "de": "Es war ein **schwieriger** Tag."
+    },
+    {
+      "el": "Η άσκηση είναι πολύ **δύσκολη**.",
+      "de": "Die Übung ist sehr **schwierig**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧩"
 }

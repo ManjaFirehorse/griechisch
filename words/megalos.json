@@ -2,6 +2,41 @@
   "id": "megalos",
   "greek": "μεγάλος",
   "article": "",
-  "german": "groß",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "groß; alt (Menschen) (μεγάλος, μεγάλη, μεγάλο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "psilos"
+    },
+    {
+      "id": "polys"
+    },
+    {
+      "id": "mikros",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το σπίτι είναι πολύ **μεγάλο**.",
+      "de": "Das Haus ist sehr **groß**."
+    },
+    {
+      "el": "Ο **μεγάλος** μου αδελφός μένει στην Αθήνα.",
+      "de": "Mein **großer** Bruder wohnt in Athen."
+    },
+    {
+      "el": "Είναι **μεγάλη** γυναίκα, πάνω από ογδόντα.",
+      "de": "Sie ist eine **alte** Frau, über achtzig."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Mega**phon und **mega** (= groß)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🐘"
 }

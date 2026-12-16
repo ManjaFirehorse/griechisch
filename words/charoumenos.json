@@ -2,6 +2,41 @@
   "id": "charoumenos",
   "greek": "χαρούμενος",
   "article": "",
-  "german": "froh, fröhlich",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "froh, fröhlich (χαρούμενος, χαρούμενη, χαρούμενο)",
+  "parts": [
+    {
+      "id": "chara"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "evtychismenos"
+    },
+    {
+      "id": "evcharistimenos"
+    },
+    {
+      "id": "lypimenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα είμαι πολύ **χαρούμενη**.",
+      "de": "Heute bin ich sehr **fröhlich**."
+    },
+    {
+      "el": "Είναι ένα **χαρούμενο** παιδί.",
+      "de": "Es ist ein **fröhliches** Kind."
+    },
+    {
+      "el": "Ακούμε **χαρούμενη** μουσική.",
+      "de": "Wir hören **fröhliche** Musik."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "😄"
 }

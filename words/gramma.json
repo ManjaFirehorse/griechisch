@@ -2,6 +2,45 @@
   "id": "gramma",
   "greek": "γράμμα",
   "article": "το",
-  "german": "der Brief",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Brief; der Buchstabe",
+  "gender_note": "Achtung: im Deutschen „der Brief“.",
+  "parts": [
+    {
+      "id": "grafo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "fakelos"
+    },
+    {
+      "id": "minyma"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σου έγραψα ένα **γράμμα**.",
+      "de": "Ich habe dir einen **Brief** geschrieben."
+    },
+    {
+      "el": "Το ελληνικό αλφάβητο έχει 24 **γράμματα**.",
+      "de": "Das griechische Alphabet hat 24 **Buchstaben**."
+    },
+    {
+      "el": "Πήρες το **γράμμα** μου;",
+      "de": "Hast du meinen **Brief** bekommen?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Gramm**atik und Tele**gramm**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "✉️"
 }

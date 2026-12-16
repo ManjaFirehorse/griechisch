@@ -2,6 +2,110 @@
   "id": "chreiazomai",
   "greek": "χρειάζομαι",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "brauchen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "anagki"
+    },
+    {
+      "id": "thelo"
+    },
+    {
+      "id": "aparaititos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Χρειάζομαι** βοήθεια.",
+      "de": "Ich **brauche** Hilfe."
+    },
+    {
+      "el": "Τι **χρειάζεσαι**;",
+      "de": "Was **brauchst** du?"
+    },
+    {
+      "el": "Δεν **χρειάζεται**.",
+      "de": "Das **ist** nicht **nötig**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "χρειαζ-",
+      "einmal": "χρειαστ-"
+    },
+    "tip": "Endet auf **-ομαι**. Aorist mit **-στηκα**: χρειάζομαι → χρει**ά**στηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χρειάζομαι",
+          "χρειάζεσαι",
+          "χρειάζεται",
+          "χρειαζόμαστε",
+          "χρειάζεστε",
+          "χρειάζονται"
+        ],
+        "ich": "ich brauche",
+        "el": "**Χρειάζομαι** βοήθεια.",
+        "de": "Ich **brauche** Hilfe."
+      },
+      "imperfekt": {
+        "forms": [
+          "χρειαζόμουν",
+          "χρειαζόσουν",
+          "χρειαζόταν",
+          "χρειαζόμασταν",
+          "χρειαζόσασταν",
+          "χρειάζονταν"
+        ],
+        "ich": "ich brauchte (gerade / oft)",
+        "el": "Τότε **χρειαζόμουν** χρήματα.",
+        "de": "Damals **brauchte** ich Geld."
+      },
+      "aorist": {
+        "forms": [
+          "χρειάστηκα",
+          "χρειάστηκες",
+          "χρειάστηκε",
+          "χρειαστήκαμε",
+          "χρειαστήκατε",
+          "χρειάστηκαν"
+        ],
+        "ich": "ich brauchte (einmal)",
+        "el": "**Χρειάστηκα** τρεις ώρες.",
+        "de": "Ich **habe** drei Stunden **gebraucht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χρειάζομαι",
+          "θα χρειάζεσαι",
+          "θα χρειάζεται",
+          "θα χρειαζόμαστε",
+          "θα χρειάζεστε",
+          "θα χρειάζονται"
+        ],
+        "ich": "ich werde (oft) brauchen",
+        "el": "**Θα χρειάζομαι** το αυτοκίνητο κάθε μέρα.",
+        "de": "Ich **werde** das Auto jeden Tag **brauchen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χρειαστώ",
+          "θα χρειαστείς",
+          "θα χρειαστεί",
+          "θα χρειαστούμε",
+          "θα χρειαστείτε",
+          "θα χρειαστούν"
+        ],
+        "ich": "ich werde brauchen",
+        "el": "**Θα χρειαστώ** ένα ταξί.",
+        "de": "Ich **werde** ein Taxi **brauchen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧺"
 }

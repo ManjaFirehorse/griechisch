@@ -2,6 +2,36 @@
   "id": "kokkinos",
   "greek": "κόκκινος",
   "article": "",
-  "german": "rot",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "rot (κόκκινος, κόκκινη, κόκκινο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katakokkinos"
+    },
+    {
+      "id": "kokkinisto"
+    },
+    {
+      "id": "prasinos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου αρέσει το **κόκκινο** κρασί.",
+      "de": "Ich mag **Rot**wein."
+    },
+    {
+      "el": "Φοράει ένα **κόκκινο** φόρεμα.",
+      "de": "Sie trägt ein **rotes** Kleid."
+    },
+    {
+      "el": "Το φανάρι είναι **κόκκινο**.",
+      "de": "Die Ampel ist **rot**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🔴"
 }

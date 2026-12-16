@@ -2,6 +2,111 @@
   "id": "meno",
   "greek": "μένω",
   "article": "",
-  "german": "wohnen, bleiben",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "wohnen; bleiben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zo"
+    },
+    {
+      "id": "vriskomai"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μένω** στο Βερολίνο.",
+      "de": "Ich **wohne** in Berlin."
+    },
+    {
+      "el": "Πού **μένεις**;",
+      "de": "Wo **wohnst** du?"
+    },
+    {
+      "el": "**Μένουμε** σπίτι σήμερα.",
+      "de": "Wir **bleiben** heute zu Hause."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μεν-",
+      "einmal": "μειν-"
+    },
+    "tip": "Das **-ν-** bleibt, aber es kommt ein **ι** dazu: μένω → **έ**μεινα, θα μ**εί**νω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μένω",
+          "μένεις",
+          "μένει",
+          "μένουμε",
+          "μένετε",
+          "μένουν"
+        ],
+        "ich": "ich wohne",
+        "el": "**Μένω** στο Βερολίνο.",
+        "de": "Ich **wohne** in Berlin."
+      },
+      "imperfekt": {
+        "forms": [
+          "έμενα",
+          "έμενες",
+          "έμενε",
+          "μέναμε",
+          "μένατε",
+          "έμεναν"
+        ],
+        "ich": "ich wohnte (gerade / oft)",
+        "el": "Παλιά **έμενα** στην Αθήνα.",
+        "de": "Früher **wohnte** ich in Athen."
+      },
+      "aorist": {
+        "forms": [
+          "έμεινα",
+          "έμεινες",
+          "έμεινε",
+          "μείναμε",
+          "μείνατε",
+          "έμειναν"
+        ],
+        "ich": "ich wohnte (einmal)",
+        "el": "**Έμεινα** δύο εβδομάδες στο νησί.",
+        "de": "Ich **bin** zwei Wochen auf der Insel **geblieben**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μένω",
+          "θα μένεις",
+          "θα μένει",
+          "θα μένουμε",
+          "θα μένετε",
+          "θα μένουν"
+        ],
+        "ich": "ich werde (oft) wohnen",
+        "el": "**Θα μένω** κοντά στη θάλασσα.",
+        "de": "Ich **werde** am Meer **wohnen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μείνω",
+          "θα μείνεις",
+          "θα μείνει",
+          "θα μείνουμε",
+          "θα μείνετε",
+          "θα μείνουν"
+        ],
+        "ich": "ich werde wohnen",
+        "el": "**Θα μείνω** λίγο ακόμα.",
+        "de": "Ich **werde** noch ein bisschen **bleiben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🏠"
 }

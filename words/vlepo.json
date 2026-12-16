@@ -2,6 +2,110 @@
   "id": "vlepo",
   "greek": "βλέπω",
   "article": "",
-  "german": "sehen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "sehen; ansehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "koitazo"
+    },
+    {
+      "id": "parakoloutho"
+    },
+    {
+      "id": "mati"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βλέπω** τη θάλασσα από το παράθυρο.",
+      "de": "Ich **sehe** das Meer vom Fenster aus."
+    },
+    {
+      "el": "**Βλέπεις** τηλεόραση;",
+      "de": "**Siehst** du fern?"
+    },
+    {
+      "el": "Τα λέμε! Θα σε **δω** αύριο.",
+      "de": "Bis dann! Ich **sehe** dich morgen."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βλεπ-",
+      "einmal": "δ- (είδ-)"
+    },
+    "tip": "Unregelmäßig! βλέπω → **είδα**, θα **δω**. Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βλέπω",
+          "βλέπεις",
+          "βλέπει",
+          "βλέπουμε",
+          "βλέπετε",
+          "βλέπουν"
+        ],
+        "ich": "ich sehe",
+        "el": "**Βλέπω** τη θάλασσα από το παράθυρο.",
+        "de": "Ich **sehe** das Meer vom Fenster aus."
+      },
+      "imperfekt": {
+        "forms": [
+          "έβλεπα",
+          "έβλεπες",
+          "έβλεπε",
+          "βλέπαμε",
+          "βλέπατε",
+          "έβλεπαν"
+        ],
+        "ich": "ich sah (gerade / oft)",
+        "el": "Μικρή **έβλεπα** πολλά κινούμενα σχέδια.",
+        "de": "Als Kind **sah** ich viele Zeichentrickfilme."
+      },
+      "aorist": {
+        "forms": [
+          "είδα",
+          "είδες",
+          "είδε",
+          "είδαμε",
+          "είδατε",
+          "είδαν"
+        ],
+        "ich": "ich sah (einmal)",
+        "el": "Χθες **είδα** τη Μαρία.",
+        "de": "Gestern **habe** ich Maria **gesehen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βλέπω",
+          "θα βλέπεις",
+          "θα βλέπει",
+          "θα βλέπουμε",
+          "θα βλέπετε",
+          "θα βλέπουν"
+        ],
+        "ich": "ich werde (oft) sehen",
+        "el": "**Θα** σε **βλέπω** κάθε Σάββατο.",
+        "de": "Ich **werde** dich jeden Samstag **sehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα δω",
+          "θα δεις",
+          "θα δει",
+          "θα δούμε",
+          "θα δείτε",
+          "θα δουν"
+        ],
+        "ich": "ich werde sehen",
+        "el": "**Θα δω** μια ταινία απόψε.",
+        "de": "Ich **werde** heute Abend einen Film **sehen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "👀"
 }

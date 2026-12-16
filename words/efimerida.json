@@ -2,6 +2,40 @@
   "id": "efimerida",
   "greek": "εφημερίδα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Zeitung",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "eidisi"
+    },
+    {
+      "id": "periodiko"
+    },
+    {
+      "id": "dimosiografos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Διαβάζω την **εφημερίδα** κάθε πρωί.",
+      "de": "Ich lese jeden Morgen die **Zeitung**."
+    },
+    {
+      "el": "Αγόρασα μια ελληνική **εφημερίδα**.",
+      "de": "Ich habe eine griechische **Zeitung** gekauft."
+    },
+    {
+      "el": "Το γράφει η **εφημερίδα**.",
+      "de": "Das steht in der **Zeitung**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "ημέρα (Tag) steckt darin, wie in **ephemer** (nur einen Tag lang): die Zeitung kommt jeden Tag."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🗞️"
 }

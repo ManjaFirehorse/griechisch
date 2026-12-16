@@ -2,6 +2,41 @@
   "id": "exo",
   "greek": "έξω",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "draußen, hinaus",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sto-exoteriko"
+    },
+    {
+      "id": "vgaino"
+    },
+    {
+      "id": "mesa",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα παιδιά παίζουν **έξω**.",
+      "de": "Die Kinder spielen **draußen**."
+    },
+    {
+      "el": "Πάμε **έξω** απόψε;",
+      "de": "Gehen wir heute Abend **aus**?"
+    },
+    {
+      "el": "**Έξω** κάνει κρύο.",
+      "de": "**Draußen** ist es kalt."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **exo**tisch und **Ex**port."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🌳"
 }

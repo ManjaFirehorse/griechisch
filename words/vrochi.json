@@ -2,6 +2,38 @@
   "id": "vrochi",
   "greek": "βροχή",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Regen",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Regen“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vrechei"
+    },
+    {
+      "id": "omprela"
+    },
+    {
+      "id": "liakada",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου αρέσει η **βροχή**.",
+      "de": "Ich mag den **Regen**."
+    },
+    {
+      "el": "Περπατάμε στη **βροχή**.",
+      "de": "Wir laufen im **Regen**."
+    },
+    {
+      "el": "Μετά τη **βροχή** βγήκε ο ήλιος.",
+      "de": "Nach dem **Regen** kam die Sonne heraus."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "☔"
 }

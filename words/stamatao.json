@@ -2,6 +2,111 @@
   "id": "stamatao",
   "greek": "σταματάω",
   "article": "",
-  "german": "anhalten",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "anhalten, aufhören",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "teleiono"
+    },
+    {
+      "id": "afino"
+    },
+    {
+      "id": "synechizo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σταματάω** το αυτοκίνητο εδώ.",
+      "de": "Ich **halte** das Auto hier **an**."
+    },
+    {
+      "el": "**Σταμάτα**!",
+      "de": "**Hör auf**!"
+    },
+    {
+      "el": "Το λεωφορείο **σταματάει** στην πλατεία.",
+      "de": "Der Bus **hält** am Platz."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "σταματα-",
+      "einmal": "σταματησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): σταματάω → στ**α**μάτησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σταματάω",
+          "σταματάς",
+          "σταματάει",
+          "σταματάμε",
+          "σταματάτε",
+          "σταματάνε"
+        ],
+        "ich": "ich höre auf",
+        "el": "**Σταματάω** το αυτοκίνητο εδώ.",
+        "de": "Ich **halte** das Auto hier **an**."
+      },
+      "imperfekt": {
+        "forms": [
+          "σταματούσα",
+          "σταματούσες",
+          "σταματούσε",
+          "σταματούσαμε",
+          "σταματούσατε",
+          "σταματούσαν"
+        ],
+        "ich": "ich hörte auf (gerade / oft)",
+        "el": "Κάθε πέντε λεπτά **σταματούσα**.",
+        "de": "Alle fünf Minuten **hielt** ich **an**."
+      },
+      "aorist": {
+        "forms": [
+          "σταμάτησα",
+          "σταμάτησες",
+          "σταμάτησε",
+          "σταματήσαμε",
+          "σταματήσατε",
+          "σταμάτησαν"
+        ],
+        "ich": "ich hörte auf (einmal)",
+        "el": "**Σταμάτησα** το τσιγάρο.",
+        "de": "Ich **habe** mit dem Rauchen **aufgehört**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σταματάω",
+          "θα σταματάς",
+          "θα σταματάει",
+          "θα σταματάμε",
+          "θα σταματάτε",
+          "θα σταματάνε"
+        ],
+        "ich": "ich werde (oft) aufhören",
+        "el": "Από αύριο **θα σταματάω** στις έξι.",
+        "de": "Ab morgen **werde** ich um sechs **aufhören**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σταματήσω",
+          "θα σταματήσεις",
+          "θα σταματήσει",
+          "θα σταματήσουμε",
+          "θα σταματήσετε",
+          "θα σταματήσουν"
+        ],
+        "ich": "ich werde aufhören",
+        "el": "**Θα σταματήσω** στο περίπτερο.",
+        "de": "Ich **werde** am Kiosk **anhalten**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🛑"
 }

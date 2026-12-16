@@ -2,6 +2,38 @@
   "id": "kindynos",
   "greek": "κίνδυνος",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Gefahr",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Gefahr“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "epikindynos"
+    },
+    {
+      "id": "prosecho"
+    },
+    {
+      "id": "asfaleia",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Προσοχή, **κίνδυνος**!",
+      "de": "Achtung, **Gefahr**!"
+    },
+    {
+      "el": "Δεν υπάρχει **κίνδυνος**.",
+      "de": "Es gibt keine **Gefahr**."
+    },
+    {
+      "el": "Είναι σε **κίνδυνο**.",
+      "de": "Er ist in **Gefahr**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚨"
 }

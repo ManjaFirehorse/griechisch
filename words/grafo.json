@@ -2,6 +2,114 @@
   "id": "grafo",
   "greek": "γράφω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "schreiben",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ypografi"
+    },
+    {
+      "id": "gramma"
+    },
+    {
+      "id": "diavazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Γράφω** ένα γράμμα.",
+      "de": "Ich **schreibe** einen Brief."
+    },
+    {
+      "el": "Πώς **γράφεται** αυτό;",
+      "de": "Wie **schreibt** man das?"
+    },
+    {
+      "el": "Μου **γράφει** κάθε μέρα.",
+      "de": "Er **schreibt** mir jeden Tag."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "γράφω steckt in **Graf**ik, Auto**gramm** und Foto**grafie**."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "γραφ-",
+      "einmal": "γραψ-"
+    },
+    "tip": "**-φ-** wird **-ψ-**: γράφω → **έ**γραψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "γράφω",
+          "γράφεις",
+          "γράφει",
+          "γράφουμε",
+          "γράφετε",
+          "γράφουν"
+        ],
+        "ich": "ich schreibe",
+        "el": "**Γράφω** ένα γράμμα.",
+        "de": "Ich **schreibe** einen Brief."
+      },
+      "imperfekt": {
+        "forms": [
+          "έγραφα",
+          "έγραφες",
+          "έγραφε",
+          "γράφαμε",
+          "γράφατε",
+          "έγραφαν"
+        ],
+        "ich": "ich schrieb (gerade / oft)",
+        "el": "Μικρή **έγραφα** ποιήματα.",
+        "de": "Als Kind **schrieb** ich Gedichte."
+      },
+      "aorist": {
+        "forms": [
+          "έγραψα",
+          "έγραψες",
+          "έγραψε",
+          "γράψαμε",
+          "γράψατε",
+          "έγραψαν"
+        ],
+        "ich": "ich schrieb (einmal)",
+        "el": "Σου **έγραψα** ένα μήνυμα.",
+        "de": "Ich **habe** dir eine Nachricht **geschrieben**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα γράφω",
+          "θα γράφεις",
+          "θα γράφει",
+          "θα γράφουμε",
+          "θα γράφετε",
+          "θα γράφουν"
+        ],
+        "ich": "ich werde (oft) schreiben",
+        "el": "**Θα** σου **γράφω** κάθε εβδομάδα.",
+        "de": "Ich **werde** dir jede Woche **schreiben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα γράψω",
+          "θα γράψεις",
+          "θα γράψει",
+          "θα γράψουμε",
+          "θα γράψετε",
+          "θα γράψουν"
+        ],
+        "ich": "ich werde schreiben",
+        "el": "**Θα γράψω** τη διεύθυνση.",
+        "de": "Ich **werde** die Adresse **aufschreiben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "✏️"
 }

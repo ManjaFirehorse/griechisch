@@ -2,6 +2,37 @@
   "id": "etoimos",
   "greek": "έτοιμος",
   "article": "",
-  "german": "fertig, bereit",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "fertig, bereit (έτοιμος, έτοιμη, έτοιμο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "etoimazo"
+    },
+    {
+      "id": "teleiono"
+    },
+    {
+      "id": "servitoros",
+      "note": "„Έτοιμο!“ hört man im Restaurant"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είσαι **έτοιμη**;",
+      "de": "Bist du **fertig**?"
+    },
+    {
+      "el": "Το φαγητό είναι **έτοιμο**!",
+      "de": "Das Essen ist **fertig**!"
+    },
+    {
+      "el": "Είμαστε **έτοιμοι** για το ταξίδι.",
+      "de": "Wir sind **bereit** für die Reise."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "✅"
 }

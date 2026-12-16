@@ -2,6 +2,36 @@
   "id": "giatros",
   "greek": "γιατρός",
   "article": "ο",
-  "german": "der Arzt",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Arzt, die Ärztin (ο/η γιατρός)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "psychiatros"
+    },
+    {
+      "id": "nosokomeio"
+    },
+    {
+      "id": "arrostos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πρέπει να πάω στον **γιατρό**.",
+      "de": "Ich muss zum **Arzt**."
+    },
+    {
+      "el": "Η **γιατρός** είναι πολύ καλή.",
+      "de": "Die **Ärztin** ist sehr gut."
+    },
+    {
+      "el": "Φωνάξτε έναν **γιατρό**!",
+      "de": "Rufen Sie einen **Arzt**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🩺"
 }

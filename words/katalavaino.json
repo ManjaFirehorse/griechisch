@@ -2,6 +2,110 @@
   "id": "katalavaino",
   "greek": "καταλαβαίνω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "verstehen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xero"
+    },
+    {
+      "id": "exigo"
+    },
+    {
+      "id": "ennoo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Καταλαβαίνω** λίγα ελληνικά.",
+      "de": "Ich **verstehe** ein bisschen Griechisch."
+    },
+    {
+      "el": "Δεν **καταλαβαίνω**.",
+      "de": "Ich **verstehe** nicht."
+    },
+    {
+      "el": "**Κατάλαβες**;",
+      "de": "Hast du **verstanden**?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "καταλαβαιν-",
+      "einmal": "καταλαβ-"
+    },
+    "tip": "Das **-αιν-** fällt weg: καταλαβαίνω → κατ**ά**λαβα, θα καταλ**ά**βω (wie πεθαίνω).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "καταλαβαίνω",
+          "καταλαβαίνεις",
+          "καταλαβαίνει",
+          "καταλαβαίνουμε",
+          "καταλαβαίνετε",
+          "καταλαβαίνουν"
+        ],
+        "ich": "ich verstehe",
+        "el": "**Καταλαβαίνω** λίγα ελληνικά.",
+        "de": "Ich **verstehe** ein bisschen Griechisch."
+      },
+      "imperfekt": {
+        "forms": [
+          "καταλάβαινα",
+          "καταλάβαινες",
+          "καταλάβαινε",
+          "καταλαβαίναμε",
+          "καταλαβαίνατε",
+          "καταλάβαιναν"
+        ],
+        "ich": "ich verstand (gerade / oft)",
+        "el": "Στην αρχή δεν **καταλάβαινα** τίποτα.",
+        "de": "Am Anfang **verstand** ich nichts."
+      },
+      "aorist": {
+        "forms": [
+          "κατάλαβα",
+          "κατάλαβες",
+          "κατάλαβε",
+          "καταλάβαμε",
+          "καταλάβατε",
+          "κατάλαβαν"
+        ],
+        "ich": "ich verstand (einmal)",
+        "el": "Τώρα **κατάλαβα**!",
+        "de": "Jetzt **habe** ich es **verstanden**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα καταλαβαίνω",
+          "θα καταλαβαίνεις",
+          "θα καταλαβαίνει",
+          "θα καταλαβαίνουμε",
+          "θα καταλαβαίνετε",
+          "θα καταλαβαίνουν"
+        ],
+        "ich": "ich werde (oft) verstehen",
+        "el": "Σιγά σιγά **θα καταλαβαίνω** περισσότερα.",
+        "de": "Nach und nach **werde** ich mehr **verstehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα καταλάβω",
+          "θα καταλάβεις",
+          "θα καταλάβει",
+          "θα καταλάβουμε",
+          "θα καταλάβετε",
+          "θα καταλάβουν"
+        ],
+        "ich": "ich werde verstehen",
+        "el": "Κάποτε **θα** με **καταλάβεις**.",
+        "de": "Irgendwann **wirst** du mich **verstehen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "💡"
 }

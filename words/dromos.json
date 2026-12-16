@@ -2,6 +2,37 @@
   "id": "dromos",
   "greek": "δρόμος",
   "article": "ο",
-  "german": "die Straße, der Weg",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Straße; der Weg",
+  "gender_note": "Achtung: im Deutschen „die Straße“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "plateia"
+    },
+    {
+      "id": "dievthynsi"
+    },
+    {
+      "id": "pezodromio"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε ποιο **δρόμο** μένεις;",
+      "de": "In welcher **Straße** wohnst du?"
+    },
+    {
+      "el": "Ξέρεις τον **δρόμο**;",
+      "de": "Kennst du den **Weg**?"
+    },
+    {
+      "el": "Ο **δρόμος** είναι κλειστός.",
+      "de": "Die **Straße** ist gesperrt."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🛣️"
 }

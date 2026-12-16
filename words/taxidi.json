@@ -2,6 +2,37 @@
   "id": "taxidi",
   "greek": "ταξίδι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Reise",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Reise“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "taxidevo"
+    },
+    {
+      "id": "ekdromi"
+    },
+    {
+      "id": "diakopes"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Καλό **ταξίδι**!",
+      "de": "Gute **Reise**!"
+    },
+    {
+      "el": "Το **ταξίδι** με το πλοίο κράτησε έξι ώρες.",
+      "de": "Die **Reise** mit dem Schiff dauerte sechs Stunden."
+    },
+    {
+      "el": "Ετοιμάζω το **ταξίδι** μου.",
+      "de": "Ich bereite meine **Reise** vor."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧳"
 }

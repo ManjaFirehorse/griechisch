@@ -2,6 +2,42 @@
   "id": "ilios",
   "greek": "ήλιος",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Sonne",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Sonne“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "liakada"
+    },
+    {
+      "id": "zesti"
+    },
+    {
+      "id": "fengari",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **ήλιος** λάμπει.",
+      "de": "Die **Sonne** scheint."
+    },
+    {
+      "el": "Κάθομαι στον **ήλιο**.",
+      "de": "Ich sitze in der **Sonne**."
+    },
+    {
+      "el": "Ο **ήλιος** βγαίνει στις επτά.",
+      "de": "Die **Sonne** geht um sieben auf."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "**Helio**s war der griechische Sonnengott."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "☀️"
 }

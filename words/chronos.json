@@ -2,6 +2,41 @@
   "id": "chronos",
   "greek": "χρόνος",
   "article": "ο",
-  "german": "die Zeit, das Jahr",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Zeit; das Jahr",
+  "gender_note": "Achtung: im Deutschen „die Zeit“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kairos"
+    },
+    {
+      "id": "ora"
+    },
+    {
+      "id": "etos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν έχω **χρόνο**.",
+      "de": "Ich habe keine **Zeit**."
+    },
+    {
+      "el": "**Χρόνια** πολλά!",
+      "de": "Alles Gute! (wörtlich: viele **Jahre**)"
+    },
+    {
+      "el": "Μένω εδώ πέντε **χρόνια**.",
+      "de": "Ich wohne seit fünf **Jahren** hier."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "χρόνος steckt in **Chrono**logie und **Chron**ik."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "⏳"
 }

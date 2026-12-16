@@ -2,6 +2,41 @@
   "id": "katharos",
   "greek": "καθαρός",
   "article": "",
-  "german": "sauber, klar",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "sauber, klar (καθαρός, καθαρή, καθαρό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xekatharos"
+    },
+    {
+      "id": "katharizo"
+    },
+    {
+      "id": "vromikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το δωμάτιο είναι **καθαρό**.",
+      "de": "Das Zimmer ist **sauber**."
+    },
+    {
+      "el": "Η θάλασσα είναι πολύ **καθαρή**.",
+      "de": "Das Meer ist sehr **klar**."
+    },
+    {
+      "el": "Θέλω μια **καθαρή** πετσέτα.",
+      "de": "Ich möchte ein **sauberes** Handtuch."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Das Wort **Katharsis** (Reinigung der Seele) kommt daher."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "✨"
 }

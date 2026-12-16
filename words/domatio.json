@@ -2,6 +2,36 @@
   "id": "domatio",
   "greek": "δωμάτιο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Zimmer",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ypnodomatio"
+    },
+    {
+      "id": "spiti"
+    },
+    {
+      "id": "saloni"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχετε ελεύθερο **δωμάτιο**;",
+      "de": "Haben Sie ein freies **Zimmer**?"
+    },
+    {
+      "el": "Το **δωμάτιό** μου είναι μικρό.",
+      "de": "Mein **Zimmer** ist klein."
+    },
+    {
+      "el": "Το σπίτι έχει τρία **δωμάτια**.",
+      "de": "Das Haus hat drei **Zimmer**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚪"
 }

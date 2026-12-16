@@ -2,6 +2,41 @@
   "id": "dynatos",
   "greek": "δυνατός",
   "article": "",
-  "german": "stark",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "stark; laut (δυνατός, δυνατή, δυνατό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dynaton"
+    },
+    {
+      "id": "ischyros"
+    },
+    {
+      "id": "adynamos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **δυνατός**.",
+      "de": "Er ist sehr **stark**."
+    },
+    {
+      "el": "Η μουσική είναι πολύ **δυνατή**.",
+      "de": "Die Musik ist sehr **laut**."
+    },
+    {
+      "el": "Θέλω έναν **δυνατό** καφέ.",
+      "de": "Ich möchte einen **starken** Kaffee."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "δύναμη (Kraft) steckt in **Dynam**ik und **Dynam**it."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "💪"
 }

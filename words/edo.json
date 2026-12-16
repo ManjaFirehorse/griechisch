@@ -2,6 +2,37 @@
   "id": "edo",
   "greek": "εδώ",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "hier",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "konta"
+    },
+    {
+      "id": "dipla"
+    },
+    {
+      "id": "ekei",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω **εδώ** δύο χρόνια.",
+      "de": "Ich wohne seit zwei Jahren **hier**."
+    },
+    {
+      "el": "Έλα **εδώ**!",
+      "de": "Komm **her**!"
+    },
+    {
+      "el": "**Εδώ** είναι πολύ ωραία.",
+      "de": "**Hier** ist es sehr schön."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "📍"
 }

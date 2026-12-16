@@ -2,6 +2,36 @@
   "id": "omada",
   "greek": "ομάδα",
   "article": "η",
-  "german": "die Mannschaft",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Mannschaft, die Gruppe",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "syllogos"
+    },
+    {
+      "id": "mpanta"
+    },
+    {
+      "id": "mazi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ποια **ομάδα** υποστηρίζεις;",
+      "de": "Welche **Mannschaft** unterstützt du?"
+    },
+    {
+      "el": "Δουλεύουμε σε **ομάδες**.",
+      "de": "Wir arbeiten in **Gruppen**."
+    },
+    {
+      "el": "Η **ομάδα** μας κέρδισε!",
+      "de": "Unsere **Mannschaft** hat gewonnen!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "👥"
 }

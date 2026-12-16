@@ -2,6 +2,111 @@
   "id": "voithao",
   "greek": "βοηθάω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "helfen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "voitheia"
+    },
+    {
+      "id": "frontizo"
+    },
+    {
+      "id": "enochlo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σε **βοηθάω** με τις βαλίτσες.",
+      "de": "Ich **helfe** dir mit den Koffern."
+    },
+    {
+      "el": "Μπορείτε να με **βοηθήσετε**;",
+      "de": "Können Sie mir **helfen**?"
+    },
+    {
+      "el": "**Βοήθεια**!",
+      "de": "**Hilfe**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βοηθα-",
+      "einmal": "βοηθησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): βοηθάω → β**ο**ήθησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βοηθάω",
+          "βοηθάς",
+          "βοηθάει",
+          "βοηθάμε",
+          "βοηθάτε",
+          "βοηθάνε"
+        ],
+        "ich": "ich helfe",
+        "el": "Σε **βοηθάω** με τις βαλίτσες.",
+        "de": "Ich **helfe** dir mit den Koffern."
+      },
+      "imperfekt": {
+        "forms": [
+          "βοηθούσα",
+          "βοηθούσες",
+          "βοηθούσε",
+          "βοηθούσαμε",
+          "βοηθούσατε",
+          "βοηθούσαν"
+        ],
+        "ich": "ich half (gerade / oft)",
+        "el": "Κάθε μέρα **βοηθούσα** τη γιαγιά.",
+        "de": "Jeden Tag **half** ich Oma."
+      },
+      "aorist": {
+        "forms": [
+          "βοήθησα",
+          "βοήθησες",
+          "βοήθησε",
+          "βοηθήσαμε",
+          "βοηθήσατε",
+          "βοήθησαν"
+        ],
+        "ich": "ich half (einmal)",
+        "el": "Με **βοήθησε** πολύ.",
+        "de": "Er **hat** mir sehr **geholfen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βοηθάω",
+          "θα βοηθάς",
+          "θα βοηθάει",
+          "θα βοηθάμε",
+          "θα βοηθάτε",
+          "θα βοηθάνε"
+        ],
+        "ich": "ich werde (oft) helfen",
+        "el": "**Θα** σε **βοηθάω** με τα μαθήματα.",
+        "de": "Ich **werde** dir bei den Hausaufgaben **helfen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βοηθήσω",
+          "θα βοηθήσεις",
+          "θα βοηθήσει",
+          "θα βοηθήσουμε",
+          "θα βοηθήσετε",
+          "θα βοηθήσουν"
+        ],
+        "ich": "ich werde helfen",
+        "el": "**Θα** σε **βοηθήσω** αύριο.",
+        "de": "Ich **werde** dir morgen **helfen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🆘"
 }

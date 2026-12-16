@@ -2,6 +2,41 @@
   "id": "paidi",
   "greek": "παιδί",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Kind",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "moro"
+    },
+    {
+      "id": "mathitis"
+    },
+    {
+      "id": "enilikas",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω δύο **παιδιά**.",
+      "de": "Ich habe zwei **Kinder**."
+    },
+    {
+      "el": "Τα **παιδιά** παίζουν στην αυλή.",
+      "de": "Die **Kinder** spielen im Hof."
+    },
+    {
+      "el": "Από **παιδί** μου αρέσει η θάλασσα.",
+      "de": "Seit ich ein **Kind** war, mag ich das Meer."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "παιδί steckt in **Päd**agoge und **Päd**iatrie (Kinderheilkunde)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧒"
 }

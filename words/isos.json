@@ -2,6 +2,37 @@
   "id": "isos",
   "greek": "ίσως",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "vielleicht",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mporei"
+    },
+    {
+      "id": "sigoura",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "dynaton"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ίσως** έρθω αργότερα.",
+      "de": "**Vielleicht** komme ich später."
+    },
+    {
+      "el": "**Ίσως** βρέξει αύριο.",
+      "de": "**Vielleicht** regnet es morgen."
+    },
+    {
+      "el": "— Θα έρθεις; — **Ίσως**.",
+      "de": "„Kommst du?“ „**Vielleicht**.“"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤷‍♀️"
 }

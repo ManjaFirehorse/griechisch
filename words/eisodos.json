@@ -2,6 +2,42 @@
   "id": "eisodos",
   "greek": "είσοδος",
   "article": "η",
-  "german": "der Eingang",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Eingang; der Eintritt",
+  "gender_note": "Achtung: im Deutschen „der Eingang“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "porta"
+    },
+    {
+      "id": "eisitirio"
+    },
+    {
+      "id": "exodos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πού είναι η **είσοδος**;",
+      "de": "Wo ist der **Eingang**?"
+    },
+    {
+      "el": "Η **είσοδος** είναι δωρεάν.",
+      "de": "Der **Eintritt** ist frei."
+    },
+    {
+      "el": "Σε περιμένω στην **είσοδο**.",
+      "de": "Ich warte am **Eingang** auf dich."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Die Endung **-οδος** (der Weg) kennst du aus Peri**ode** und Meth**ode**. Obwohl es auf -ος endet: **η** είσοδος."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚪"
 }

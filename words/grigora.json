@@ -2,6 +2,37 @@
   "id": "grigora",
   "greek": "γρήγορα",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "schnell",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "xafnika"
+    },
+    {
+      "id": "amesos"
+    },
+    {
+      "id": "arga",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μιλάει πολύ **γρήγορα**.",
+      "de": "Er spricht sehr **schnell**."
+    },
+    {
+      "el": "Έλα **γρήγορα**!",
+      "de": "Komm **schnell**!"
+    },
+    {
+      "el": "Ο χρόνος περνάει **γρήγορα**.",
+      "de": "Die Zeit vergeht **schnell**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🐆"
 }

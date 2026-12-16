@@ -2,6 +2,37 @@
   "id": "avrio",
   "greek": "αύριο",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "morgen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "meta"
+    },
+    {
+      "id": "echthes",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "simera"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα λέμε **αύριο**!",
+      "de": "Bis **morgen**!"
+    },
+    {
+      "el": "**Αύριο** έχω ρεπό.",
+      "de": "**Morgen** habe ich frei."
+    },
+    {
+      "el": "Τι κάνεις **αύριο** το βράδυ;",
+      "de": "Was machst du **morgen** Abend?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🌅"
 }

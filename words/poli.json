@@ -2,6 +2,40 @@
   "id": "poli",
   "greek": "πόλη",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Stadt",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chorio"
+    },
+    {
+      "id": "politis"
+    },
+    {
+      "id": "kentro"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω σε μια μεγάλη **πόλη**.",
+      "de": "Ich wohne in einer großen **Stadt**."
+    },
+    {
+      "el": "Η **πόλη** είναι όμορφη τη νύχτα.",
+      "de": "Die **Stadt** ist nachts schön."
+    },
+    {
+      "el": "Πάμε στην **πόλη**;",
+      "de": "Fahren wir in die **Stadt**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "πόλη steckt in Metro**pole** und **Poli**zei."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🏙️"
 }

@@ -2,6 +2,111 @@
   "id": "echo",
   "greek": "έχω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "haben",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pairno"
+    },
+    {
+      "id": "kratao"
+    },
+    {
+      "id": "leipei",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Έχω** δύο αδέλφια.",
+      "de": "Ich **habe** zwei Geschwister."
+    },
+    {
+      "el": "**Έχεις** χρόνο;",
+      "de": "**Hast** du Zeit?"
+    },
+    {
+      "el": "Δεν **έχουμε** ψωμί.",
+      "de": "Wir **haben** kein Brot."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "εχ-",
+      "einmal": "εχ- (είχ-)"
+    },
+    "tip": "Besonders: έχω hat nur **einen** Stamm. Die Vergangenheit ist immer **είχα**, die Zukunft immer **θα έχω**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "έχω",
+          "έχεις",
+          "έχει",
+          "έχουμε",
+          "έχετε",
+          "έχουν"
+        ],
+        "ich": "ich habe",
+        "el": "**Έχω** δύο αδέλφια.",
+        "de": "Ich **habe** zwei Geschwister."
+      },
+      "imperfekt": {
+        "forms": [
+          "είχα",
+          "είχες",
+          "είχε",
+          "είχαμε",
+          "είχατε",
+          "είχαν"
+        ],
+        "ich": "ich hatte (gerade / oft)",
+        "el": "Παλιά **είχα** μια γάτα.",
+        "de": "Früher **hatte** ich eine Katze."
+      },
+      "aorist": {
+        "forms": [
+          "είχα",
+          "είχες",
+          "είχε",
+          "είχαμε",
+          "είχατε",
+          "είχαν"
+        ],
+        "ich": "ich hatte (einmal)",
+        "el": "Χθες **είχα** πολλή δουλειά.",
+        "de": "Gestern **hatte** ich viel Arbeit."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα έχω",
+          "θα έχεις",
+          "θα έχει",
+          "θα έχουμε",
+          "θα έχετε",
+          "θα έχουν"
+        ],
+        "ich": "ich werde (oft) haben",
+        "el": "Από αύριο **θα έχω** περισσότερο χρόνο.",
+        "de": "Ab morgen **werde** ich mehr Zeit **haben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα έχω",
+          "θα έχεις",
+          "θα έχει",
+          "θα έχουμε",
+          "θα έχετε",
+          "θα έχουν"
+        ],
+        "ich": "ich werde haben",
+        "el": "Το Σάββατο **θα έχω** γενέθλια.",
+        "de": "Am Samstag **habe** ich Geburtstag."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤲"
 }

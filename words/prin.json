@@ -2,6 +2,37 @@
   "id": "prin",
   "greek": "πριν",
   "article": "",
-  "german": "vorher, vor",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "vor; vorher, bevor",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "proigoumenos"
+    },
+    {
+      "id": "noritera"
+    },
+    {
+      "id": "meta",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήρθα **πριν** από μία ώρα.",
+      "de": "Ich bin **vor** einer Stunde gekommen."
+    },
+    {
+      "el": "Πλύνε τα χέρια **πριν** το φαγητό.",
+      "de": "Wasch dir **vor** dem Essen die Hände."
+    },
+    {
+      "el": "**Πριν** φύγεις, πάρε με τηλέφωνο.",
+      "de": "**Bevor** du gehst, ruf mich an."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "⏪"
 }

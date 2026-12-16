@@ -2,6 +2,114 @@
   "id": "akouo",
   "greek": "ακούω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "hören",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "akroatis"
+    },
+    {
+      "id": "prosecho"
+    },
+    {
+      "id": "fonazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ακούω** μουσική.",
+      "de": "Ich **höre** Musik."
+    },
+    {
+      "el": "Με **ακούς**;",
+      "de": "**Hörst** du mich?"
+    },
+    {
+      "el": "Δεν **ακούω** καλά.",
+      "de": "Ich **höre** nicht gut."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Von ακούω kommt **Akusti**k."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "ακου-",
+      "einmal": "ακουσ-"
+    },
+    "tip": "Im Präsens kurz: ακούς, ακούμε. Vergangenheit: **ά**κουγα (gerade), **ά**κουσα (einmal).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ακούω",
+          "ακούς",
+          "ακούει",
+          "ακούμε",
+          "ακούτε",
+          "ακούνε"
+        ],
+        "ich": "ich höre",
+        "el": "**Ακούω** μουσική.",
+        "de": "Ich **höre** Musik."
+      },
+      "imperfekt": {
+        "forms": [
+          "άκουγα",
+          "άκουγες",
+          "άκουγε",
+          "ακούγαμε",
+          "ακούγατε",
+          "άκουγαν"
+        ],
+        "ich": "ich hörte (gerade / oft)",
+        "el": "Στο αυτοκίνητο **άκουγα** ραδιόφωνο.",
+        "de": "Im Auto **hörte** ich Radio."
+      },
+      "aorist": {
+        "forms": [
+          "άκουσα",
+          "άκουσες",
+          "άκουσε",
+          "ακούσαμε",
+          "ακούσατε",
+          "άκουσαν"
+        ],
+        "ich": "ich hörte (einmal)",
+        "el": "**Άκουσα** ένα ωραίο τραγούδι.",
+        "de": "Ich **habe** ein schönes Lied **gehört**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ακούω",
+          "θα ακούς",
+          "θα ακούει",
+          "θα ακούμε",
+          "θα ακούτε",
+          "θα ακούνε"
+        ],
+        "ich": "ich werde (oft) hören",
+        "el": "**Θα ακούω** ελληνικά κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag Griechisch **hören**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ακούσω",
+          "θα ακούσεις",
+          "θα ακούσει",
+          "θα ακούσουμε",
+          "θα ακούσετε",
+          "θα ακούσουν"
+        ],
+        "ich": "ich werde hören",
+        "el": "**Θα** σε **ακούσω** με προσοχή.",
+        "de": "Ich **werde** dir aufmerksam **zuhören**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "👂"
 }

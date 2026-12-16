@@ -2,6 +2,37 @@
   "id": "allos",
   "greek": "άλλος",
   "article": "",
-  "german": "anderer",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "anderer, noch ein (άλλος, άλλη, άλλο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "diaforetikos"
+    },
+    {
+      "id": "idios",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "ki-allo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω ένα **άλλο** χρώμα.",
+      "de": "Ich möchte eine **andere** Farbe."
+    },
+    {
+      "el": "Θέλεις **άλλο** καφέ;",
+      "de": "Möchtest du **noch einen** Kaffee?"
+    },
+    {
+      "el": "Η **άλλη** πόρτα είναι ανοιχτή.",
+      "de": "Die **andere** Tür ist offen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🔀"
 }

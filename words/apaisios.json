@@ -2,6 +2,37 @@
   "id": "apaisios",
   "greek": "απαίσιος",
   "article": "",
-  "german": "schrecklich",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schrecklich, scheußlich (απαίσιος, απαίσια, απαίσιο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "aschimos"
+    },
+    {
+      "id": "tromeros"
+    },
+    {
+      "id": "yperochos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο καιρός είναι **απαίσιος**.",
+      "de": "Das Wetter ist **scheußlich**."
+    },
+    {
+      "el": "Τι **απαίσια** μυρωδιά!",
+      "de": "Was für ein **schrecklicher** Geruch!"
+    },
+    {
+      "el": "Ήταν μια **απαίσια** μέρα.",
+      "de": "Es war ein **schrecklicher** Tag."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🤢"
 }

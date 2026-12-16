@@ -2,6 +2,36 @@
   "id": "xana",
   "greek": "ξανά",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "wieder, noch einmal",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "epanalamvano"
+    },
+    {
+      "id": "pali"
+    },
+    {
+      "id": "alli-fora"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πες το **ξανά**, παρακαλώ.",
+      "de": "Sag es bitte **noch einmal**."
+    },
+    {
+      "el": "Θα έρθω **ξανά** του χρόνου.",
+      "de": "Ich komme nächstes Jahr **wieder**."
+    },
+    {
+      "el": "Άργησες **ξανά**!",
+      "de": "Du bist **schon wieder** zu spät!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🔁"
 }

@@ -2,6 +2,41 @@
   "id": "evtychismenos",
   "greek": "ευτυχισμένος",
   "article": "",
-  "german": "glücklich",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "glücklich (ευτυχισμένος, ευτυχισμένη, ευτυχισμένο)",
+  "parts": [
+    {
+      "id": "tychi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "charoumenos"
+    },
+    {
+      "id": "evcharistimenos"
+    },
+    {
+      "id": "dystychismenos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι πολύ **ευτυχισμένη**.",
+      "de": "Ich bin sehr **glücklich**."
+    },
+    {
+      "el": "**Ευτυχισμένο** το νέο έτος!",
+      "de": "Ein **glückliches** neues Jahr!"
+    },
+    {
+      "el": "Είναι ένα **ευτυχισμένο** ζευγάρι.",
+      "de": "Sie sind ein **glückliches** Paar."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🥰"
 }

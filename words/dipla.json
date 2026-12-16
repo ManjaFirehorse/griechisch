@@ -2,6 +2,37 @@
   "id": "dipla",
   "greek": "δίπλα",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "neben, nebenan",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "konta"
+    },
+    {
+      "id": "anamesa"
+    },
+    {
+      "id": "makria",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάθεται **δίπλα** μου.",
+      "de": "Sie sitzt **neben** mir."
+    },
+    {
+      "el": "Το φαρμακείο είναι **δίπλα** στην τράπεζα.",
+      "de": "Die Apotheke ist **neben** der Bank."
+    },
+    {
+      "el": "Ο γείτονας μένει **δίπλα**.",
+      "de": "Der Nachbar wohnt **nebenan**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "👫"
 }

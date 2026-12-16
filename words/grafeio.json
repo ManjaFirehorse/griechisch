@@ -2,6 +2,40 @@
   "id": "grafeio",
   "greek": "γραφείο",
   "article": "το",
-  "german": "das Büro",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Büro; der Schreibtisch",
+  "parts": [
+    {
+      "id": "grafo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "douleia"
+    },
+    {
+      "id": "etaireia"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι στο **γραφείο** μέχρι τις πέντε.",
+      "de": "Ich bin bis fünf im **Büro**."
+    },
+    {
+      "el": "Το κινητό είναι πάνω στο **γραφείο**.",
+      "de": "Das Handy liegt auf dem **Schreibtisch**."
+    },
+    {
+      "el": "Το **γραφείο** μου είναι στο κέντρο.",
+      "de": "Mein **Büro** ist im Zentrum."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🗄️"
 }

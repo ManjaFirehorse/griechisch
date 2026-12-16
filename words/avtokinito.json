@@ -2,6 +2,44 @@
   "id": "avtokinito",
   "greek": "αυτοκίνητο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Auto",
-  "full": false
+  "parts": [
+    {
+      "id": "kinisi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "taxi"
+    },
+    {
+      "id": "michani"
+    },
+    {
+      "id": "podilato"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχεις **αυτοκίνητο**;",
+      "de": "Hast du ein **Auto**?"
+    },
+    {
+      "el": "Πάμε με το **αυτοκίνητο**.",
+      "de": "Wir fahren mit dem **Auto**."
+    },
+    {
+      "el": "Το **αυτοκίνητο** είναι χαλασμένο.",
+      "de": "Das **Auto** ist kaputt."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "αυτο- (selbst) + κινητός (beweglich): das „Selbst-Bewegliche“, wie **Auto**mobil."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚗"
 }

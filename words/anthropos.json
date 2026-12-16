@@ -2,6 +2,41 @@
   "id": "anthropos",
   "greek": "άνθρωπος",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Mensch",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "prosopo"
+    },
+    {
+      "id": "kosmos"
+    },
+    {
+      "id": "zoo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι καλός **άνθρωπος**.",
+      "de": "Er ist ein guter **Mensch**."
+    },
+    {
+      "el": "Στην παραλία έχει πολλούς **ανθρώπους**.",
+      "de": "Am Strand sind viele **Menschen**."
+    },
+    {
+      "el": "Κάθε **άνθρωπος** είναι διαφορετικός.",
+      "de": "Jeder **Mensch** ist anders."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Anthropo**logie, der Lehre vom Menschen."
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🧍"
 }

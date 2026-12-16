@@ -2,6 +2,36 @@
   "id": "genethlia",
   "greek": "γενέθλια",
   "article": "τα",
-  "german": "der Geburtstag",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Geburtstag (nur Mehrzahl)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "giorti"
+    },
+    {
+      "id": "genniemai"
+    },
+    {
+      "id": "parti"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Χρόνια πολλά για τα **γενέθλιά** σου!",
+      "de": "Alles Gute zum **Geburtstag**!"
+    },
+    {
+      "el": "Πότε έχεις **γενέθλια**;",
+      "de": "Wann hast du **Geburtstag**?"
+    },
+    {
+      "el": "Κάνω πάρτι για τα **γενέθλιά** μου.",
+      "de": "Ich mache eine Party zu meinem **Geburtstag**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🎂"
 }

@@ -2,6 +2,111 @@
   "id": "xechnao",
   "greek": "ξεχνάω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "vergessen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chano"
+    },
+    {
+      "id": "mnimi"
+    },
+    {
+      "id": "thymamai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάντα **ξεχνάω** τα ονόματα.",
+      "de": "Ich **vergesse** immer die Namen."
+    },
+    {
+      "el": "Μην το **ξεχάσεις**!",
+      "de": "**Vergiss** es nicht!"
+    },
+    {
+      "el": "**Ξέχασα** την ομπρέλα μου.",
+      "de": "Ich **habe** meinen Schirm **vergessen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξεχνα-",
+      "einmal": "ξεχασ-"
+    },
+    "tip": "Das **-α-** bleibt: **-ασ-** statt -ησ- (wie γελάω): ξεχνάω → **ξέ**χασα. Das **ν** fällt weg.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξεχνάω",
+          "ξεχνάς",
+          "ξεχνάει",
+          "ξεχνάμε",
+          "ξεχνάτε",
+          "ξεχνάνε"
+        ],
+        "ich": "ich vergesse",
+        "el": "Πάντα **ξεχνάω** τα ονόματα.",
+        "de": "Ich **vergesse** immer die Namen."
+      },
+      "imperfekt": {
+        "forms": [
+          "ξεχνούσα",
+          "ξεχνούσες",
+          "ξεχνούσε",
+          "ξεχνούσαμε",
+          "ξεχνούσατε",
+          "ξεχνούσαν"
+        ],
+        "ich": "ich vergaß (gerade / oft)",
+        "el": "Στο σχολείο **ξεχνούσα** πάντα τα βιβλία.",
+        "de": "In der Schule **vergaß** ich immer die Bücher."
+      },
+      "aorist": {
+        "forms": [
+          "ξέχασα",
+          "ξέχασες",
+          "ξέχασε",
+          "ξεχάσαμε",
+          "ξεχάσατε",
+          "ξέχασαν"
+        ],
+        "ich": "ich vergaß (einmal)",
+        "el": "**Ξέχασα** το κινητό στο σπίτι.",
+        "de": "Ich **habe** das Handy zu Hause **vergessen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξεχνάω",
+          "θα ξεχνάς",
+          "θα ξεχνάει",
+          "θα ξεχνάμε",
+          "θα ξεχνάτε",
+          "θα ξεχνάνε"
+        ],
+        "ich": "ich werde (oft) vergessen",
+        "el": "Δεν **θα ξεχνάω** τα γενέθλιά σου.",
+        "de": "Ich **werde** deinen Geburtstag nicht **vergessen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξεχάσω",
+          "θα ξεχάσεις",
+          "θα ξεχάσει",
+          "θα ξεχάσουμε",
+          "θα ξεχάσετε",
+          "θα ξεχάσουν"
+        ],
+        "ich": "ich werde vergessen",
+        "el": "Δεν **θα** σε **ξεχάσω** ποτέ.",
+        "de": "Ich **werde** dich nie **vergessen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🫥"
 }

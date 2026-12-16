@@ -2,6 +2,110 @@
   "id": "perpatao",
   "greek": "περπατάω",
   "article": "",
-  "german": "zu Fuß gehen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "zu Fuß gehen, laufen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pao-volta"
+    },
+    {
+      "id": "trecho"
+    },
+    {
+      "id": "pigaino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Περπατάω** στη δουλειά.",
+      "de": "Ich **gehe** zu Fuß zur Arbeit."
+    },
+    {
+      "el": "Μου αρέσει να **περπατάω** στην παραλία.",
+      "de": "Ich **laufe** gern am Strand."
+    },
+    {
+      "el": "**Περπατήσαμε** δύο ώρες.",
+      "de": "Wir **sind** zwei Stunden **gelaufen**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "περπατα-",
+      "einmal": "περπατησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): περπατάω → περπ**ά**τησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "περπατάω",
+          "περπατάς",
+          "περπατάει",
+          "περπατάμε",
+          "περπατάτε",
+          "περπατάνε"
+        ],
+        "ich": "ich gehe zu Fuß",
+        "el": "**Περπατάω** στη δουλειά.",
+        "de": "Ich **gehe** zu Fuß zur Arbeit."
+      },
+      "imperfekt": {
+        "forms": [
+          "περπατούσα",
+          "περπατούσες",
+          "περπατούσε",
+          "περπατούσαμε",
+          "περπατούσατε",
+          "περπατούσαν"
+        ],
+        "ich": "ich ging zu Fuß (gerade / oft)",
+        "el": "Παλιά **περπατούσα** πολύ.",
+        "de": "Früher **ging** ich viel zu Fuß."
+      },
+      "aorist": {
+        "forms": [
+          "περπάτησα",
+          "περπάτησες",
+          "περπάτησε",
+          "περπατήσαμε",
+          "περπατήσατε",
+          "περπάτησαν"
+        ],
+        "ich": "ich ging zu Fuß (einmal)",
+        "el": "Χθες **περπάτησα** δέκα χιλιόμετρα.",
+        "de": "Gestern **bin** ich zehn Kilometer **gelaufen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα περπατάω",
+          "θα περπατάς",
+          "θα περπατάει",
+          "θα περπατάμε",
+          "θα περπατάτε",
+          "θα περπατάνε"
+        ],
+        "ich": "ich werde (oft) zu Fuß gehen",
+        "el": "**Θα περπατάω** κάθε πρωί.",
+        "de": "Ich **werde** jeden Morgen **spazieren gehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα περπατήσω",
+          "θα περπατήσεις",
+          "θα περπατήσει",
+          "θα περπατήσουμε",
+          "θα περπατήσετε",
+          "θα περπατήσουν"
+        ],
+        "ich": "ich werde zu Fuß gehen",
+        "el": "**Θα περπατήσω** μέχρι το σπίτι.",
+        "de": "Ich **werde** bis nach Hause zu Fuß **gehen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🚶"
 }

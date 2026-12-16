@@ -2,6 +2,111 @@
   "id": "vrisko",
   "greek": "βρίσκω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "finden",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vriskomai"
+    },
+    {
+      "id": "psachno"
+    },
+    {
+      "id": "chano",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **βρίσκω** τα κλειδιά μου.",
+      "de": "Ich **finde** meine Schlüssel nicht."
+    },
+    {
+      "el": "**Βρήκα** μια καλή δουλειά!",
+      "de": "Ich **habe** eine gute Arbeit **gefunden**!"
+    },
+    {
+      "el": "Πώς το **βρίσκεις**;",
+      "de": "Wie **findest** du es?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βρισκ-",
+      "einmal": "βρηκ- / βρ-"
+    },
+    "tip": "Unregelmäßig! βρίσκω → **βρήκα**, θα **βρω**. Auswendig lernen.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βρίσκω",
+          "βρίσκεις",
+          "βρίσκει",
+          "βρίσκουμε",
+          "βρίσκετε",
+          "βρίσκουν"
+        ],
+        "ich": "ich finde",
+        "el": "Δεν **βρίσκω** τα κλειδιά μου.",
+        "de": "Ich **finde** meine Schlüssel nicht."
+      },
+      "imperfekt": {
+        "forms": [
+          "έβρισκα",
+          "έβρισκες",
+          "έβρισκε",
+          "βρίσκαμε",
+          "βρίσκατε",
+          "έβρισκαν"
+        ],
+        "ich": "ich fand (gerade / oft)",
+        "el": "Πάντα **έβρισκα** κάτι ωραίο στην αγορά.",
+        "de": "Ich **fand** immer etwas Schönes auf dem Markt."
+      },
+      "aorist": {
+        "forms": [
+          "βρήκα",
+          "βρήκες",
+          "βρήκε",
+          "βρήκαμε",
+          "βρήκατε",
+          "βρήκαν"
+        ],
+        "ich": "ich fand (einmal)",
+        "el": "**Βρήκα** το πορτοφόλι μου!",
+        "de": "Ich **habe** mein Portemonnaie **gefunden**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βρίσκω",
+          "θα βρίσκεις",
+          "θα βρίσκει",
+          "θα βρίσκουμε",
+          "θα βρίσκετε",
+          "θα βρίσκουν"
+        ],
+        "ich": "ich werde (oft) finden",
+        "el": "Εδώ **θα βρίσκω** πάντα φρέσκο ψωμί.",
+        "de": "Hier **werde** ich immer frisches Brot **finden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βρω",
+          "θα βρεις",
+          "θα βρει",
+          "θα βρούμε",
+          "θα βρείτε",
+          "θα βρουν"
+        ],
+        "ich": "ich werde finden",
+        "el": "**Θα βρω** μια λύση.",
+        "de": "Ich **werde** eine Lösung **finden**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "🔎"
 }

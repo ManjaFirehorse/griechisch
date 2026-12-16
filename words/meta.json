@@ -2,6 +2,37 @@
   "id": "meta",
   "greek": "μετά",
   "article": "",
-  "german": "danach",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "danach, nach",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ystera"
+    },
+    {
+      "id": "epeita"
+    },
+    {
+      "id": "prin",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα λέμε **μετά**!",
+      "de": "Bis **nachher**!"
+    },
+    {
+      "el": "**Μετά** τη δουλειά πάω για καφέ.",
+      "de": "**Nach** der Arbeit gehe ich Kaffee trinken."
+    },
+    {
+      "el": "Τρώμε και **μετά** πάμε βόλτα.",
+      "de": "Wir essen und **danach** gehen wir spazieren."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-16",
+  "emoji": "⏩"
 }
