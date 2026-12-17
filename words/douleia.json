@@ -2,6 +2,37 @@
   "id": "douleia",
   "greek": "δουλειά",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Arbeit",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "etaireia"
+    },
+    {
+      "id": "grafeio"
+    },
+    {
+      "id": "diakopes",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στη **δουλειά**.",
+      "de": "Ich gehe zur **Arbeit**."
+    },
+    {
+      "el": "Έχω πολλή **δουλειά** σήμερα.",
+      "de": "Ich habe heute viel **Arbeit**."
+    },
+    {
+      "el": "Βρήκα καινούργια **δουλειά**!",
+      "de": "Ich habe eine neue **Arbeit** gefunden!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💼"
 }

@@ -2,6 +2,36 @@
   "id": "syngnomi",
   "greek": "συγγνώμη",
   "article": "",
-  "german": "Entschuldigung",
-  "full": false
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "Entschuldigung, Verzeihung",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lypamai"
+    },
+    {
+      "id": "evcharisto"
+    },
+    {
+      "id": "parakalo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Συγγνώμη**, πού είναι η στάση;",
+      "de": "**Entschuldigung**, wo ist die Haltestelle?"
+    },
+    {
+      "el": "**Συγγνώμη** που άργησα.",
+      "de": "**Entschuldige**, dass ich zu spät bin."
+    },
+    {
+      "el": "Ζητάω **συγγνώμη**.",
+      "de": "Ich bitte um **Verzeihung**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🙇"
 }

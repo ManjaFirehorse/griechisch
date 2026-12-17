@@ -2,6 +2,111 @@
   "id": "ftiachno",
   "greek": "φτιάχνω",
   "article": "",
-  "german": "machen, reparieren",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "machen, herstellen; reparieren",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kano"
+    },
+    {
+      "id": "etoimazo"
+    },
+    {
+      "id": "chalao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Φτιάχνω** καφέ.",
+      "de": "Ich **mache** Kaffee."
+    },
+    {
+      "el": "Μπορείς να **φτιάξεις** το ποδήλατο;",
+      "de": "Kannst du das Fahrrad **reparieren**?"
+    },
+    {
+      "el": "Η γιαγιά **φτιάχνει** πίτα.",
+      "de": "Oma **macht** Pita."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "φτιαχν-",
+      "einmal": "φτιαξ-"
+    },
+    "tip": "**-χν-** wird **-ξ-**: φτιάχνω → **έ**φτιαξα, θα φτι**ά**ξω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φτιάχνω",
+          "φτιάχνεις",
+          "φτιάχνει",
+          "φτιάχνουμε",
+          "φτιάχνετε",
+          "φτιάχνουν"
+        ],
+        "ich": "ich mache",
+        "el": "**Φτιάχνω** καφέ.",
+        "de": "Ich **mache** Kaffee."
+      },
+      "imperfekt": {
+        "forms": [
+          "έφτιαχνα",
+          "έφτιαχνες",
+          "έφτιαχνε",
+          "φτιάχναμε",
+          "φτιάχνατε",
+          "έφτιαχναν"
+        ],
+        "ich": "ich machte (gerade / oft)",
+        "el": "Μικρή **έφτιαχνα** κουλουράκια με τη μαμά.",
+        "de": "Als Kind **machte** ich mit Mama Plätzchen."
+      },
+      "aorist": {
+        "forms": [
+          "έφτιαξα",
+          "έφτιαξες",
+          "έφτιαξε",
+          "φτιάξαμε",
+          "φτιάξατε",
+          "έφτιαξαν"
+        ],
+        "ich": "ich machte (einmal)",
+        "el": "**Έφτιαξα** μια σαλάτα.",
+        "de": "Ich **habe** einen Salat **gemacht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φτιάχνω",
+          "θα φτιάχνεις",
+          "θα φτιάχνει",
+          "θα φτιάχνουμε",
+          "θα φτιάχνετε",
+          "θα φτιάχνουν"
+        ],
+        "ich": "ich werde (oft) machen",
+        "el": "**Θα φτιάχνω** πρωινό κάθε μέρα.",
+        "de": "Ich **werde** jeden Tag Frühstück **machen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φτιάξω",
+          "θα φτιάξεις",
+          "θα φτιάξει",
+          "θα φτιάξουμε",
+          "θα φτιάξετε",
+          "θα φτιάξουν"
+        ],
+        "ich": "ich werde machen",
+        "el": "**Θα φτιάξω** τη λάμπα.",
+        "de": "Ich **werde** die Lampe **reparieren**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🛠️"
 }

@@ -2,6 +2,41 @@
   "id": "apantisi",
   "greek": "απάντηση",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Antwort",
-  "full": false
+  "parts": [
+    {
+      "id": "apantao"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "apantao"
+    },
+    {
+      "id": "erotisi",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "lysi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Περιμένω την **απάντησή** σου.",
+      "de": "Ich warte auf deine **Antwort**."
+    },
+    {
+      "el": "Η **απάντηση** είναι «ναι».",
+      "de": "Die **Antwort** ist „ja“."
+    },
+    {
+      "el": "Δεν ξέρω την **απάντηση**.",
+      "de": "Ich kenne die **Antwort** nicht."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💬"
 }

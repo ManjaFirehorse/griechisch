@@ -2,6 +2,37 @@
   "id": "zestos",
   "greek": "ζεστός",
   "article": "",
-  "german": "warm, heiß",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "warm, heiß (ζεστός, ζεστή, ζεστό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zesti"
+    },
+    {
+      "id": "ilios"
+    },
+    {
+      "id": "kryos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω ένα **ζεστό** τσάι.",
+      "de": "Ich möchte einen **heißen** Tee."
+    },
+    {
+      "el": "Το νερό είναι **ζεστό**.",
+      "de": "Das Wasser ist **warm**."
+    },
+    {
+      "el": "Φοράω **ζεστά** ρούχα.",
+      "de": "Ich trage **warme** Kleidung."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔥"
 }

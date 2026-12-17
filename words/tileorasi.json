@@ -2,6 +2,41 @@
   "id": "tileorasi",
   "greek": "τηλεόραση",
   "article": "η",
-  "german": "der Fernseher",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Fernseher, das Fernsehen",
+  "gender_note": "Achtung: im Deutschen „der Fernseher“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "metadido"
+    },
+    {
+      "id": "radiofono"
+    },
+    {
+      "id": "eidiseis"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Βλέπω **τηλεόραση** το βράδυ.",
+      "de": "Abends sehe ich **fern**."
+    },
+    {
+      "el": "Άνοιξε την **τηλεόραση**!",
+      "de": "Mach den **Fernseher** an!"
+    },
+    {
+      "el": "Τι έχει η **τηλεόραση** απόψε;",
+      "de": "Was kommt heute Abend im **Fernsehen**?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "τηλε (fern) + όραση (das Sehen) = **Fern-sehen**, genau wie im Deutschen."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📺"
 }

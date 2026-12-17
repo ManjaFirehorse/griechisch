@@ -2,6 +2,40 @@
   "id": "istoria",
   "greek": "ιστορία",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Geschichte",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "peripeteia"
+    },
+    {
+      "id": "paramythi"
+    },
+    {
+      "id": "mythos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πες μου μια **ιστορία**!",
+      "de": "Erzähl mir eine **Geschichte**!"
+    },
+    {
+      "el": "Μου αρέσει η ελληνική **ιστορία**.",
+      "de": "Ich mag die griechische **Geschichte**."
+    },
+    {
+      "el": "Είναι μεγάλη **ιστορία**.",
+      "de": "Das ist eine lange **Geschichte**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Dasselbe Wort wie **Histor**iker und **histor**isch."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📖"
 }

@@ -2,6 +2,111 @@
   "id": "agapao",
   "greek": "αγαπάω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "lieben",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "agapi"
+    },
+    {
+      "id": "mou-aresei"
+    },
+    {
+      "id": "miso",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σ' **αγαπάω**.",
+      "de": "Ich **liebe** dich."
+    },
+    {
+      "el": "**Αγαπάω** τη θάλασσα.",
+      "de": "Ich **liebe** das Meer."
+    },
+    {
+      "el": "Τα παιδιά **αγαπάνε** τα ζώα.",
+      "de": "Kinder **lieben** Tiere."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αγαπα-",
+      "einmal": "αγαπησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): αγαπάω → αγ**ά**πησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αγαπάω",
+          "αγαπάς",
+          "αγαπάει",
+          "αγαπάμε",
+          "αγαπάτε",
+          "αγαπάνε"
+        ],
+        "ich": "ich liebe",
+        "el": "Σ' **αγαπάω**.",
+        "de": "Ich **liebe** dich."
+      },
+      "imperfekt": {
+        "forms": [
+          "αγαπούσα",
+          "αγαπούσες",
+          "αγαπούσε",
+          "αγαπούσαμε",
+          "αγαπούσατε",
+          "αγαπούσαν"
+        ],
+        "ich": "ich liebte (gerade / oft)",
+        "el": "Τον **αγαπούσα** πολύ.",
+        "de": "Ich **liebte** ihn sehr."
+      },
+      "aorist": {
+        "forms": [
+          "αγάπησα",
+          "αγάπησες",
+          "αγάπησε",
+          "αγαπήσαμε",
+          "αγαπήσατε",
+          "αγάπησαν"
+        ],
+        "ich": "ich liebte (einmal)",
+        "el": "**Αγάπησα** αυτή τη χώρα.",
+        "de": "Ich **habe** dieses Land **lieben gelernt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αγαπάω",
+          "θα αγαπάς",
+          "θα αγαπάει",
+          "θα αγαπάμε",
+          "θα αγαπάτε",
+          "θα αγαπάνε"
+        ],
+        "ich": "ich werde (oft) lieben",
+        "el": "Πάντα **θα** σ' **αγαπάω**.",
+        "de": "Ich **werde** dich immer **lieben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αγαπήσω",
+          "θα αγαπήσεις",
+          "θα αγαπήσει",
+          "θα αγαπήσουμε",
+          "θα αγαπήσετε",
+          "θα αγαπήσουν"
+        ],
+        "ich": "ich werde lieben",
+        "el": "**Θα αγαπήσεις** αυτό το νησί.",
+        "de": "Du **wirst** diese Insel **lieben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "❤️"
 }

@@ -2,6 +2,41 @@
   "id": "mathitis",
   "greek": "μαθητής",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Schüler",
-  "full": false
+  "parts": [
+    {
+      "id": "mathaino"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "foititis"
+    },
+    {
+      "id": "scholeio"
+    },
+    {
+      "id": "daskalos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **μαθητής** διαβάζει.",
+      "de": "Der **Schüler** lernt."
+    },
+    {
+      "el": "Η τάξη έχει είκοσι **μαθητές**.",
+      "de": "Die Klasse hat zwanzig **Schüler**."
+    },
+    {
+      "el": "Είναι καλός **μαθητής**.",
+      "de": "Er ist ein guter **Schüler**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🎒"
 }

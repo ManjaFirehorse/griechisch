@@ -2,6 +2,37 @@
   "id": "evgenikos",
   "greek": "ευγενικός",
   "article": "",
-  "german": "höflich, nett",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "höflich, freundlich (ευγενικός, ευγενική, ευγενικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "sympathitikos"
+    },
+    {
+      "id": "filikos"
+    },
+    {
+      "id": "agenis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο υπάλληλος ήταν πολύ **ευγενικός**.",
+      "de": "Der Angestellte war sehr **höflich**."
+    },
+    {
+      "el": "Είσαι πολύ **ευγενική**.",
+      "de": "Du bist sehr **freundlich**."
+    },
+    {
+      "el": "Ένας **ευγενικός** κύριος με βοήθησε.",
+      "de": "Ein **höflicher** Herr hat mir geholfen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🎩"
 }

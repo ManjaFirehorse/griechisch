@@ -2,6 +2,110 @@
   "id": "nomizo",
   "greek": "νομίζω",
   "article": "",
-  "german": "meinen, glauben",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "glauben, meinen, denken",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pistevo"
+    },
+    {
+      "id": "ennoo"
+    },
+    {
+      "id": "xero"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Νομίζω** ότι βρέχει.",
+      "de": "Ich **glaube**, es regnet."
+    },
+    {
+      "el": "Τι **νομίζεις**;",
+      "de": "Was **meinst** du?"
+    },
+    {
+      "el": "**Νομίζω** πως ναι.",
+      "de": "Ich **denke** schon."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "νομιζ-",
+      "einmal": "νομισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: νομίζω → ν**ό**μισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "νομίζω",
+          "νομίζεις",
+          "νομίζει",
+          "νομίζουμε",
+          "νομίζετε",
+          "νομίζουν"
+        ],
+        "ich": "ich glaube",
+        "el": "**Νομίζω** ότι βρέχει.",
+        "de": "Ich **glaube**, es regnet."
+      },
+      "imperfekt": {
+        "forms": [
+          "νόμιζα",
+          "νόμιζες",
+          "νόμιζε",
+          "νομίζαμε",
+          "νομίζατε",
+          "νόμιζαν"
+        ],
+        "ich": "ich glaubte (gerade / oft)",
+        "el": "**Νόμιζα** ότι ήσουν άρρωστη.",
+        "de": "Ich **dachte**, du wärst krank."
+      },
+      "aorist": {
+        "forms": [
+          "νόμισα",
+          "νόμισες",
+          "νόμισε",
+          "νομίσαμε",
+          "νομίσατε",
+          "νόμισαν"
+        ],
+        "ich": "ich glaubte (einmal)",
+        "el": "**Νόμισα** ότι ήταν ο Γιάννης.",
+        "de": "Ich **dachte**, es wäre Giannis."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα νομίζω",
+          "θα νομίζεις",
+          "θα νομίζει",
+          "θα νομίζουμε",
+          "θα νομίζετε",
+          "θα νομίζουν"
+        ],
+        "ich": "ich werde (oft) glauben",
+        "el": "**Θα νομίζουν** ότι είμαι Ελληνίδα!",
+        "de": "Sie **werden glauben**, dass ich Griechin bin!"
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα νομίσω",
+          "θα νομίσεις",
+          "θα νομίσει",
+          "θα νομίσουμε",
+          "θα νομίσετε",
+          "θα νομίσουν"
+        ],
+        "ich": "ich werde glauben",
+        "el": "Θα **νομίσει** ότι δεν θέλω.",
+        "de": "Er **wird denken**, dass ich nicht will."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🤔"
 }

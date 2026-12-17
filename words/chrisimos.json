@@ -2,6 +2,37 @@
   "id": "chrisimos",
   "greek": "χρήσιμος",
   "article": "",
-  "german": "nützlich",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "nützlich (χρήσιμος, χρήσιμη, χρήσιμο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "simantikos"
+    },
+    {
+      "id": "chrisimopoio"
+    },
+    {
+      "id": "achristos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Αυτή η λέξη είναι πολύ **χρήσιμη**.",
+      "de": "Dieses Wort ist sehr **nützlich**."
+    },
+    {
+      "el": "Ένα **χρήσιμο** βιβλίο.",
+      "de": "Ein **nützliches** Buch."
+    },
+    {
+      "el": "Ήταν πολύ **χρήσιμο**, ευχαριστώ!",
+      "de": "Das war sehr **nützlich**, danke!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🧰"
 }

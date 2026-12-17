@@ -2,6 +2,110 @@
   "id": "mageirevo",
   "greek": "μαγειρεύω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "kochen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fagito"
+    },
+    {
+      "id": "etoimazo"
+    },
+    {
+      "id": "ftiachno"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Μαγειρεύω** κάθε βράδυ.",
+      "de": "Ich **koche** jeden Abend."
+    },
+    {
+      "el": "Τι **μαγειρεύεις** σήμερα;",
+      "de": "Was **kochst** du heute?"
+    },
+    {
+      "el": "Ο παππούς **μαγειρεύει** πολύ καλά.",
+      "de": "Opa **kocht** sehr gut."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μαγειρευ-",
+      "einmal": "μαγειρεψ-"
+    },
+    "tip": "**-ευ-** wird **-εψ-**: μαγειρεύω → μαγ**εί**ρεψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μαγειρεύω",
+          "μαγειρεύεις",
+          "μαγειρεύει",
+          "μαγειρεύουμε",
+          "μαγειρεύετε",
+          "μαγειρεύουν"
+        ],
+        "ich": "ich koche",
+        "el": "**Μαγειρεύω** κάθε βράδυ.",
+        "de": "Ich **koche** jeden Abend."
+      },
+      "imperfekt": {
+        "forms": [
+          "μαγείρευα",
+          "μαγείρευες",
+          "μαγείρευε",
+          "μαγειρεύαμε",
+          "μαγειρεύατε",
+          "μαγείρευαν"
+        ],
+        "ich": "ich kochte (gerade / oft)",
+        "el": "Παλιά **μαγείρευα** μόνο ζυμαρικά.",
+        "de": "Früher **kochte** ich nur Nudeln."
+      },
+      "aorist": {
+        "forms": [
+          "μαγείρεψα",
+          "μαγείρεψες",
+          "μαγείρεψε",
+          "μαγειρέψαμε",
+          "μαγειρέψατε",
+          "μαγείρεψαν"
+        ],
+        "ich": "ich kochte (einmal)",
+        "el": "Χθες **μαγείρεψα** φασολάδα.",
+        "de": "Gestern **habe** ich Bohnensuppe **gekocht**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μαγειρεύω",
+          "θα μαγειρεύεις",
+          "θα μαγειρεύει",
+          "θα μαγειρεύουμε",
+          "θα μαγειρεύετε",
+          "θα μαγειρεύουν"
+        ],
+        "ich": "ich werde (oft) kochen",
+        "el": "**Θα μαγειρεύω** ελληνικά φαγητά.",
+        "de": "Ich **werde** griechische Gerichte **kochen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μαγειρέψω",
+          "θα μαγειρέψεις",
+          "θα μαγειρέψει",
+          "θα μαγειρέψουμε",
+          "θα μαγειρέψετε",
+          "θα μαγειρέψουν"
+        ],
+        "ich": "ich werde kochen",
+        "el": "Απόψε **θα μαγειρέψω** εγώ.",
+        "de": "Heute Abend **werde** ich **kochen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👩‍🍳"
 }

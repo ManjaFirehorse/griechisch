@@ -2,6 +2,41 @@
   "id": "kourasmenos",
   "greek": "κουρασμένος",
   "article": "",
-  "german": "müde",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "müde (κουρασμένος, κουρασμένη, κουρασμένο)",
+  "parts": [
+    {
+      "id": "kourazo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kourazo"
+    },
+    {
+      "id": "nystazo"
+    },
+    {
+      "id": "xekourastos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι πολύ **κουρασμένη**.",
+      "de": "Ich bin sehr **müde**."
+    },
+    {
+      "el": "Φαίνεσαι **κουρασμένος**.",
+      "de": "Du siehst **müde** aus."
+    },
+    {
+      "el": "Μετά τη δουλειά είμαστε όλοι **κουρασμένοι**.",
+      "de": "Nach der Arbeit sind wir alle **müde**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😴"
 }

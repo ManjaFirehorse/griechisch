@@ -2,6 +2,111 @@
   "id": "stelno",
   "greek": "στέλνω",
   "article": "",
-  "german": "schicken",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "schicken, senden",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dema"
+    },
+    {
+      "id": "minyma"
+    },
+    {
+      "id": "pairno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Στέλνω** ένα μήνυμα.",
+      "de": "Ich **schicke** eine Nachricht."
+    },
+    {
+      "el": "Μου **στέλνεις** τη διεύθυνση;",
+      "de": "**Schickst** du mir die Adresse?"
+    },
+    {
+      "el": "Η μαμά **στέλνει** δέματα στη Γερμανία.",
+      "de": "Mama **schickt** Pakete nach Deutschland."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "στελν-",
+      "einmal": "στειλ-"
+    },
+    "tip": "Das **-ν-** fällt weg, dafür kommt ein **ι**: στέλνω → **έ**στειλα, θα στ**εί**λω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "στέλνω",
+          "στέλνεις",
+          "στέλνει",
+          "στέλνουμε",
+          "στέλνετε",
+          "στέλνουν"
+        ],
+        "ich": "ich schicke",
+        "el": "**Στέλνω** ένα μήνυμα.",
+        "de": "Ich **schicke** eine Nachricht."
+      },
+      "imperfekt": {
+        "forms": [
+          "έστελνα",
+          "έστελνες",
+          "έστελνε",
+          "στέλναμε",
+          "στέλνατε",
+          "έστελναν"
+        ],
+        "ich": "ich schickte (gerade / oft)",
+        "el": "Κάθε μέρα σου **έστελνα** γράμματα.",
+        "de": "Jeden Tag **schickte** ich dir Briefe."
+      },
+      "aorist": {
+        "forms": [
+          "έστειλα",
+          "έστειλες",
+          "έστειλε",
+          "στείλαμε",
+          "στείλατε",
+          "έστειλαν"
+        ],
+        "ich": "ich schickte (einmal)",
+        "el": "Σου **έστειλα** μια φωτογραφία.",
+        "de": "Ich **habe** dir ein Foto **geschickt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα στέλνω",
+          "θα στέλνεις",
+          "θα στέλνει",
+          "θα στέλνουμε",
+          "θα στέλνετε",
+          "θα στέλνουν"
+        ],
+        "ich": "ich werde (oft) schicken",
+        "el": "**Θα** σου **στέλνω** μήνυμα κάθε βράδυ.",
+        "de": "Ich **werde** dir jeden Abend eine Nachricht **schicken**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα στείλω",
+          "θα στείλεις",
+          "θα στείλει",
+          "θα στείλουμε",
+          "θα στείλετε",
+          "θα στείλουν"
+        ],
+        "ich": "ich werde schicken",
+        "el": "**Θα** σου **στείλω** το βιβλίο.",
+        "de": "Ich **werde** dir das Buch **schicken**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📤"
 }

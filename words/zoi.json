@@ -2,6 +2,46 @@
   "id": "zoi",
   "greek": "ζωή",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Leben",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „das Leben“.",
+  "parts": [
+    {
+      "id": "zo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "zo"
+    },
+    {
+      "id": "chronos"
+    },
+    {
+      "id": "thanatos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **ζωή** είναι ωραία!",
+      "de": "Das **Leben** ist schön!"
+    },
+    {
+      "el": "Αυτή είναι η **ζωή** μου.",
+      "de": "Das ist mein **Leben**."
+    },
+    {
+      "el": "Πώς είναι η **ζωή** στο νησί;",
+      "de": "Wie ist das **Leben** auf der Insel?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "ζωή steckt in **Zoo** und **Zoo**logie: alles, was lebt."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🌻"
 }

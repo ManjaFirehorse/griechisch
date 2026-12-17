@@ -2,6 +2,41 @@
   "id": "erotisi",
   "greek": "ερώτηση",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Frage",
-  "full": false
+  "parts": [
+    {
+      "id": "rotao"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "rotao"
+    },
+    {
+      "id": "apantisi",
+      "note": "Gegenteil"
+    },
+    {
+      "id": "provlima"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω μια **ερώτηση**.",
+      "de": "Ich habe eine **Frage**."
+    },
+    {
+      "el": "Καλή **ερώτηση**!",
+      "de": "Gute **Frage**!"
+    },
+    {
+      "el": "Απάντησε στην **ερώτηση**.",
+      "de": "Beantworte die **Frage**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "❓"
 }

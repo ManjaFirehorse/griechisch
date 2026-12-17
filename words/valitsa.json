@@ -2,6 +2,37 @@
   "id": "valitsa",
   "greek": "βαλίτσα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Koffer",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Koffer“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tsanta"
+    },
+    {
+      "id": "taxidi"
+    },
+    {
+      "id": "etoimazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **βαλίτσα** μου είναι πολύ βαριά.",
+      "de": "Mein **Koffer** ist sehr schwer."
+    },
+    {
+      "el": "Ετοιμάζω τη **βαλίτσα**.",
+      "de": "Ich packe den **Koffer**."
+    },
+    {
+      "el": "Χάθηκε η **βαλίτσα** μου!",
+      "de": "Mein **Koffer** ist verloren gegangen!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🧳"
 }

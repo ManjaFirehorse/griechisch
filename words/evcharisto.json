@@ -2,6 +2,114 @@
   "id": "evcharisto",
   "greek": "ευχαριστώ",
   "article": "",
-  "german": "danke",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "danken; ευχαριστώ = danke",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parakalo"
+    },
+    {
+      "id": "evcharistimenos"
+    },
+    {
+      "id": "syngnomi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ευχαριστώ** πολύ!",
+      "de": "**Danke** schön!"
+    },
+    {
+      "el": "Σας **ευχαριστώ** για όλα.",
+      "de": "Ich **danke** Ihnen für alles."
+    },
+    {
+      "el": "— **Ευχαριστώ**! — Παρακαλώ!",
+      "de": "„**Danke**!“ „Bitte!“"
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "**Eucharistie** heißt eigentlich „Danksagung“."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "ευχαριστ-",
+      "einmal": "ευχαριστησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: ευχαριστώ → ευχαρ**ί**στησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ευχαριστώ",
+          "ευχαριστείς",
+          "ευχαριστεί",
+          "ευχαριστούμε",
+          "ευχαριστείτε",
+          "ευχαριστούν"
+        ],
+        "ich": "ich danke",
+        "el": "**Ευχαριστώ** πολύ!",
+        "de": "**Danke** schön!"
+      },
+      "imperfekt": {
+        "forms": [
+          "ευχαριστούσα",
+          "ευχαριστούσες",
+          "ευχαριστούσε",
+          "ευχαριστούσαμε",
+          "ευχαριστούσατε",
+          "ευχαριστούσαν"
+        ],
+        "ich": "ich dankte (gerade / oft)",
+        "el": "Κάθε φορά τον **ευχαριστούσα**.",
+        "de": "Jedes Mal **dankte** ich ihm."
+      },
+      "aorist": {
+        "forms": [
+          "ευχαρίστησα",
+          "ευχαρίστησες",
+          "ευχαρίστησε",
+          "ευχαριστήσαμε",
+          "ευχαριστήσατε",
+          "ευχαρίστησαν"
+        ],
+        "ich": "ich dankte (einmal)",
+        "el": "Την **ευχαρίστησα** για το δώρο.",
+        "de": "Ich **habe** ihr für das Geschenk **gedankt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ευχαριστώ",
+          "θα ευχαριστείς",
+          "θα ευχαριστεί",
+          "θα ευχαριστούμε",
+          "θα ευχαριστείτε",
+          "θα ευχαριστούν"
+        ],
+        "ich": "ich werde (oft) danken",
+        "el": "**Θα** σε **ευχαριστώ** πάντα.",
+        "de": "Ich **werde** dir immer **dankbar sein**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ευχαριστήσω",
+          "θα ευχαριστήσεις",
+          "θα ευχαριστήσει",
+          "θα ευχαριστήσουμε",
+          "θα ευχαριστήσετε",
+          "θα ευχαριστήσουν"
+        ],
+        "ich": "ich werde danken",
+        "el": "**Θα** τον **ευχαριστήσω** αύριο.",
+        "de": "Ich **werde** ihm morgen **danken**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🙏"
 }

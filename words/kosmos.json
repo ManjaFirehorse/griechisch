@@ -2,6 +2,41 @@
   "id": "kosmos",
   "greek": "κόσμος",
   "article": "ο",
-  "german": "die Leute, die Welt",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Welt; die Leute",
+  "gender_note": "Achtung: im Deutschen „die Welt“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "anthropos"
+    },
+    {
+      "id": "chora"
+    },
+    {
+      "id": "koino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχει πολύ **κόσμο** στην παραλία.",
+      "de": "Am Strand sind viele **Leute**."
+    },
+    {
+      "el": "Θέλω να γυρίσω όλο τον **κόσμο**.",
+      "de": "Ich möchte die ganze **Welt** bereisen."
+    },
+    {
+      "el": "Τι θα πει ο **κόσμος**;",
+      "de": "Was werden die **Leute** sagen?"
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie **Kosmos**. Und **Kosmet**ik: die Ordnung, der Schmuck."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🌍"
 }

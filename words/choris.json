@@ -2,6 +2,37 @@
   "id": "choris",
   "greek": "χωρίς",
   "article": "",
+  "full": true,
+  "pos": "Präposition",
   "german": "ohne",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ektos"
+    },
+    {
+      "id": "mono"
+    },
+    {
+      "id": "me",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Καφέ **χωρίς** ζάχαρη, παρακαλώ.",
+      "de": "Kaffee **ohne** Zucker, bitte."
+    },
+    {
+      "el": "Δεν μπορώ **χωρίς** εσένα.",
+      "de": "Ich kann nicht **ohne** dich."
+    },
+    {
+      "el": "Έφυγε **χωρίς** να πει τίποτα.",
+      "de": "Er ist gegangen, **ohne** etwas zu sagen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🚫"
 }

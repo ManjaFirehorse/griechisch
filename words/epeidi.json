@@ -2,6 +2,36 @@
   "id": "epeidi",
   "greek": "επειδή",
   "article": "",
+  "full": true,
+  "pos": "Konjunktion",
   "german": "weil",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "afou"
+    },
+    {
+      "id": "giati"
+    },
+    {
+      "id": "otan"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μένω σπίτι **επειδή** βρέχει.",
+      "de": "Ich bleibe zu Hause, **weil** es regnet."
+    },
+    {
+      "el": "**Επειδή** είμαι κουρασμένη, πάω για ύπνο.",
+      "de": "**Weil** ich müde bin, gehe ich schlafen."
+    },
+    {
+      "el": "Ήρθα **επειδή** σε θέλω.",
+      "de": "Ich bin gekommen, **weil** ich dich will."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔗"
 }

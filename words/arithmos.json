@@ -2,6 +2,41 @@
   "id": "arithmos",
   "greek": "αριθμός",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Nummer, die Zahl",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Nummer“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "noumero"
+    },
+    {
+      "id": "tilefono"
+    },
+    {
+      "id": "dievthynsi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ποιος είναι ο **αριθμός** σου;",
+      "de": "Was ist deine **Nummer**?"
+    },
+    {
+      "el": "Μένω στον **αριθμό** δέκα.",
+      "de": "Ich wohne in der **Nummer** zehn."
+    },
+    {
+      "el": "Το επτά είναι ο τυχερός μου **αριθμός**.",
+      "de": "Die Sieben ist meine Glücks**zahl**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Arithm**etik, dem Rechnen mit Zahlen."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔢"
 }

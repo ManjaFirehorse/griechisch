@@ -2,6 +2,37 @@
   "id": "aplos",
   "greek": "απλός",
   "article": "",
-  "german": "einfach",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "einfach (απλός, απλή, απλό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "evkolos"
+    },
+    {
+      "id": "xekatharos"
+    },
+    {
+      "id": "dyskolos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **απλό**.",
+      "de": "Das ist ganz **einfach**."
+    },
+    {
+      "el": "Μου αρέσει η **απλή** ζωή.",
+      "de": "Ich mag das **einfache** Leben."
+    },
+    {
+      "el": "Ένα **απλό** εισιτήριο, παρακαλώ.",
+      "de": "Eine **einfache** Fahrkarte, bitte."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🟢"
 }

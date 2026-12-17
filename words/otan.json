@@ -2,6 +2,36 @@
   "id": "otan",
   "greek": "όταν",
   "article": "",
+  "full": true,
+  "pos": "Konjunktion",
   "german": "wenn, als",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "afou"
+    },
+    {
+      "id": "molis"
+    },
+    {
+      "id": "tote"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Όταν** βρέχει, μένω σπίτι.",
+      "de": "**Wenn** es regnet, bleibe ich zu Hause."
+    },
+    {
+      "el": "**Όταν** ήμουν μικρή, έμενα στην Κρήτη.",
+      "de": "**Als** ich klein war, wohnte ich auf Kreta."
+    },
+    {
+      "el": "Πάρε με τηλέφωνο **όταν** φτάσεις.",
+      "de": "Ruf mich an, **wenn** du ankommst."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🕰️"
 }

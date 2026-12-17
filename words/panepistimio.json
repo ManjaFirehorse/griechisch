@@ -2,6 +2,37 @@
   "id": "panepistimio",
   "greek": "πανεπιστήμιο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Universität",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Universität“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "scholi"
+    },
+    {
+      "id": "foititis"
+    },
+    {
+      "id": "spoudazo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σπουδάζω στο **πανεπιστήμιο**.",
+      "de": "Ich studiere an der **Universität**."
+    },
+    {
+      "el": "Το **πανεπιστήμιο** είναι μακριά.",
+      "de": "Die **Universität** ist weit weg."
+    },
+    {
+      "el": "Τελείωσα το **πανεπιστήμιο** πέρσι.",
+      "de": "Ich habe letztes Jahr die **Universität** abgeschlossen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🏛️"
 }

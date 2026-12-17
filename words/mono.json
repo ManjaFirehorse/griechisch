@@ -2,6 +2,37 @@
   "id": "mono",
   "greek": "μόνο",
   "article": "",
+  "full": true,
+  "pos": "Adverb",
   "german": "nur",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "monacha"
+    },
+    {
+      "id": "ektos"
+    },
+    {
+      "id": "episis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **μόνο** δέκα ευρώ.",
+      "de": "Ich habe **nur** zehn Euro."
+    },
+    {
+      "el": "**Μόνο** ένα λεπτό!",
+      "de": "**Nur** eine Minute!"
+    },
+    {
+      "el": "Μιλάω **μόνο** λίγα ελληνικά.",
+      "de": "Ich spreche **nur** ein bisschen Griechisch."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "☝️"
 }

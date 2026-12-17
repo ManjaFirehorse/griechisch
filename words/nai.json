@@ -2,6 +2,41 @@
   "id": "nai",
   "greek": "ναι",
   "article": "",
+  "full": true,
+  "pos": "Ausdruck",
   "german": "ja",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "malista"
+    },
+    {
+      "id": "vevaia"
+    },
+    {
+      "id": "ochi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ναι**, θέλω!",
+      "de": "**Ja**, ich will!"
+    },
+    {
+      "el": "— Είσαι καλά; — **Ναι**.",
+      "de": "„Geht es dir gut?“ „**Ja**.“"
+    },
+    {
+      "el": "**Ναι**, βέβαια!",
+      "de": "**Ja**, natürlich!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "falscher Freund",
+    "text": "**Ναι** klingt wie „nee“, heißt aber **ja**! Nein heißt όχι."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👍"
 }

@@ -2,6 +2,37 @@
   "id": "cheimonas",
   "greek": "χειμώνας",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Winter",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kryos"
+    },
+    {
+      "id": "chioni"
+    },
+    {
+      "id": "kalokairi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **χειμώνας** στην Ελλάδα είναι ήπιος.",
+      "de": "Der **Winter** in Griechenland ist mild."
+    },
+    {
+      "el": "Τον **χειμώνα** πάμε για σκι.",
+      "de": "Im **Winter** fahren wir Ski."
+    },
+    {
+      "el": "Μου αρέσει ο **χειμώνας**.",
+      "de": "Ich mag den **Winter**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "❄️"
 }

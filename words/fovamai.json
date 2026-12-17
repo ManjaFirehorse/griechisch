@@ -2,6 +2,115 @@
   "id": "fovamai",
   "greek": "φοβάμαι",
   "article": "",
-  "german": "Angst haben",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "Angst haben, sich fürchten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "tromazo"
+    },
+    {
+      "id": "fovos"
+    },
+    {
+      "id": "iremos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Φοβάμαι** τα σκυλιά.",
+      "de": "Ich **habe Angst** vor Hunden."
+    },
+    {
+      "el": "Μη **φοβάσαι**!",
+      "de": "**Hab** keine **Angst**!"
+    },
+    {
+      "el": "**Φοβάται** το σκοτάδι.",
+      "de": "Er **hat Angst** vor der Dunkelheit."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "φόβος steckt in Arachno**phob**ie und allen **Phob**ien."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "φοβ-",
+      "einmal": "φοβηθ-"
+    },
+    "tip": "Besondere Gruppe auf **-άμαι** (wie θυμάμαι). Aorist mit **-ηθηκα**: φοβ**ή**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "φοβάμαι",
+          "φοβάσαι",
+          "φοβάται",
+          "φοβόμαστε",
+          "φοβάστε",
+          "φοβούνται"
+        ],
+        "ich": "ich habe Angst",
+        "el": "**Φοβάμαι** τα σκυλιά.",
+        "de": "Ich **habe Angst** vor Hunden."
+      },
+      "imperfekt": {
+        "forms": [
+          "φοβόμουν",
+          "φοβόσουν",
+          "φοβόταν",
+          "φοβόμασταν",
+          "φοβόσασταν",
+          "φοβούνταν"
+        ],
+        "ich": "ich hatte Angst (gerade / oft)",
+        "el": "Μικρή **φοβόμουν** τη θάλασσα.",
+        "de": "Als Kind **hatte** ich **Angst** vor dem Meer."
+      },
+      "aorist": {
+        "forms": [
+          "φοβήθηκα",
+          "φοβήθηκες",
+          "φοβήθηκε",
+          "φοβηθήκαμε",
+          "φοβηθήκατε",
+          "φοβήθηκαν"
+        ],
+        "ich": "ich hatte Angst (einmal)",
+        "el": "**Φοβήθηκα** πολύ!",
+        "de": "Ich **hatte** große **Angst**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα φοβάμαι",
+          "θα φοβάσαι",
+          "θα φοβάται",
+          "θα φοβόμαστε",
+          "θα φοβάστε",
+          "θα φοβούνται"
+        ],
+        "ich": "ich werde (oft) Angst haben",
+        "el": "Δεν **θα φοβάμαι** πια.",
+        "de": "Ich **werde** keine **Angst** mehr **haben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα φοβηθώ",
+          "θα φοβηθείς",
+          "θα φοβηθεί",
+          "θα φοβηθούμε",
+          "θα φοβηθείτε",
+          "θα φοβηθούν"
+        ],
+        "ich": "ich werde Angst haben",
+        "el": "Μη **φοβηθείς**, είμαι εδώ.",
+        "de": "**Hab** keine **Angst**, ich bin da."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😨"
 }

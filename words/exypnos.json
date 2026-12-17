@@ -2,6 +2,41 @@
   "id": "exypnos",
   "greek": "έξυπνος",
   "article": "",
-  "german": "klug",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "klug, schlau (έξυπνος, έξυπνη, έξυπνο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mathitis"
+    },
+    {
+      "id": "trelos"
+    },
+    {
+      "id": "chazos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **έξυπνο** παιδί.",
+      "de": "Er ist ein sehr **kluges** Kind."
+    },
+    {
+      "el": "Τι **έξυπνη** ιδέα!",
+      "de": "Was für eine **schlaue** Idee!"
+    },
+    {
+      "el": "Η γάτα μου είναι **έξυπνη**.",
+      "de": "Meine Katze ist **schlau**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "έξ-υπνος heißt eigentlich „aus dem Schlaf“ (ύπνος): Wer **hellwach** ist, ist klug."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🦉"
 }

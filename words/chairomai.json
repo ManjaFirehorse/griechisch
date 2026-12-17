@@ -2,6 +2,111 @@
   "id": "chairomai",
   "greek": "χαίρομαι",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "sich freuen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "charoumenos"
+    },
+    {
+      "id": "chara"
+    },
+    {
+      "id": "lypamai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Χαίρομαι** πολύ!",
+      "de": "Ich **freue** mich sehr!"
+    },
+    {
+      "el": "**Χαίρομαι** που σε βλέπω.",
+      "de": "Ich **freue** mich, dich zu sehen."
+    },
+    {
+      "el": "**Χάρηκα**!",
+      "de": "**Freut** mich! (beim Kennenlernen)"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "χαιρ-",
+      "einmal": "χαρ-"
+    },
+    "tip": "Unregelmäßig: χαίρομαι → **χάρηκα**, θα **χαρώ**. „Χάρηκα!“ sagt man, wenn man jemanden kennenlernt.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "χαίρομαι",
+          "χαίρεσαι",
+          "χαίρεται",
+          "χαιρόμαστε",
+          "χαίρεστε",
+          "χαίρονται"
+        ],
+        "ich": "ich freue mich",
+        "el": "**Χαίρομαι** πολύ!",
+        "de": "Ich **freue** mich sehr!"
+      },
+      "imperfekt": {
+        "forms": [
+          "χαιρόμουν",
+          "χαιρόσουν",
+          "χαιρόταν",
+          "χαιρόμασταν",
+          "χαιρόσασταν",
+          "χαίρονταν"
+        ],
+        "ich": "ich freute mich (gerade / oft)",
+        "el": "Πάντα **χαιρόμουν** όταν ερχόσουν.",
+        "de": "Ich **freute** mich immer, wenn du kamst."
+      },
+      "aorist": {
+        "forms": [
+          "χάρηκα",
+          "χάρηκες",
+          "χάρηκε",
+          "χαρήκαμε",
+          "χαρήκατε",
+          "χάρηκαν"
+        ],
+        "ich": "ich freute mich (einmal)",
+        "el": "**Χάρηκα** πολύ για σένα.",
+        "de": "Ich **habe** mich sehr für dich **gefreut**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα χαίρομαι",
+          "θα χαίρεσαι",
+          "θα χαίρεται",
+          "θα χαιρόμαστε",
+          "θα χαίρεστε",
+          "θα χαίρονται"
+        ],
+        "ich": "ich werde mich (oft) freuen",
+        "el": "**Θα χαίρομαι** κάθε φορά που θα σε βλέπω.",
+        "de": "Ich **werde** mich jedes Mal **freuen**, wenn ich dich sehe."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα χαρώ",
+          "θα χαρείς",
+          "θα χαρεί",
+          "θα χαρούμε",
+          "θα χαρείτε",
+          "θα χαρούν"
+        ],
+        "ich": "ich werde mich freuen",
+        "el": "**Θα χαρώ** πολύ αν έρθεις.",
+        "de": "Ich **werde** mich sehr **freuen**, wenn du kommst."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😃"
 }

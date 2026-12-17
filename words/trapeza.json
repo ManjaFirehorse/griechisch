@@ -2,6 +2,40 @@
   "id": "trapeza",
   "greek": "τράπεζα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Bank",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chrimata"
+    },
+    {
+      "id": "synallagma"
+    },
+    {
+      "id": "ypallilos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στην **τράπεζα**.",
+      "de": "Ich gehe zur **Bank**."
+    },
+    {
+      "el": "Η **τράπεζα** ανοίγει στις οκτώ.",
+      "de": "Die **Bank** öffnet um acht."
+    },
+    {
+      "el": "Δουλεύει σε **τράπεζα**.",
+      "de": "Sie arbeitet bei einer **Bank**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "τράπεζα war früher der Tisch des Geldwechslers: Daher auch **τραπέζι** (der Tisch)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🏦"
 }

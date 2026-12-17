@@ -2,6 +2,111 @@
   "id": "perimeno",
   "greek": "περιμένω",
   "article": "",
-  "german": "warten",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "warten, erwarten",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "meno"
+    },
+    {
+      "id": "argo"
+    },
+    {
+      "id": "fevgo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Περιμένω** το λεωφορείο.",
+      "de": "Ich **warte** auf den Bus."
+    },
+    {
+      "el": "**Περίμενε** λίγο!",
+      "de": "**Warte** kurz!"
+    },
+    {
+      "el": "**Περιμένουμε** μωρό!",
+      "de": "Wir **erwarten** ein Baby!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "περιμεν-",
+      "einmal": "περιμεν-"
+    },
+    "tip": "Besonders: Nur **ein** Stamm. Vergangenheit immer **περίμενα**, Zukunft immer **θα περιμένω**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "περιμένω",
+          "περιμένεις",
+          "περιμένει",
+          "περιμένουμε",
+          "περιμένετε",
+          "περιμένουν"
+        ],
+        "ich": "ich warte",
+        "el": "**Περιμένω** το λεωφορείο.",
+        "de": "Ich **warte** auf den Bus."
+      },
+      "imperfekt": {
+        "forms": [
+          "περίμενα",
+          "περίμενες",
+          "περίμενε",
+          "περιμέναμε",
+          "περιμένατε",
+          "περίμεναν"
+        ],
+        "ich": "ich wartete (gerade / oft)",
+        "el": "Σε **περίμενα** όλη τη νύχτα.",
+        "de": "Ich **habe** die ganze Nacht auf dich **gewartet**."
+      },
+      "aorist": {
+        "forms": [
+          "περίμενα",
+          "περίμενες",
+          "περίμενε",
+          "περιμέναμε",
+          "περιμένατε",
+          "περίμεναν"
+        ],
+        "ich": "ich wartete (einmal)",
+        "el": "**Περίμενα** μία ώρα στη στάση.",
+        "de": "Ich **habe** eine Stunde an der Haltestelle **gewartet**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα περιμένω",
+          "θα περιμένεις",
+          "θα περιμένει",
+          "θα περιμένουμε",
+          "θα περιμένετε",
+          "θα περιμένουν"
+        ],
+        "ich": "ich werde (oft) warten",
+        "el": "**Θα** σε **περιμένω** κάθε μέρα στο καφέ.",
+        "de": "Ich **werde** jeden Tag im Café auf dich **warten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα περιμένω",
+          "θα περιμένεις",
+          "θα περιμένει",
+          "θα περιμένουμε",
+          "θα περιμένετε",
+          "θα περιμένουν"
+        ],
+        "ich": "ich werde warten",
+        "el": "**Θα** σε **περιμένω** στην είσοδο.",
+        "de": "Ich **werde** am Eingang auf dich **warten**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "⏳"
 }

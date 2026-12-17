@@ -2,6 +2,36 @@
   "id": "krevati",
   "greek": "κρεβάτι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Bett",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "ypnodomatio"
+    },
+    {
+      "id": "koimamai"
+    },
+    {
+      "id": "kanapes"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στο **κρεβάτι**.",
+      "de": "Ich gehe ins **Bett**."
+    },
+    {
+      "el": "Το **κρεβάτι** είναι πολύ άνετο.",
+      "de": "Das **Bett** ist sehr bequem."
+    },
+    {
+      "el": "Η γάτα κοιμάται στο **κρεβάτι** μου.",
+      "de": "Die Katze schläft in meinem **Bett**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🛏️"
 }

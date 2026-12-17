@@ -2,6 +2,110 @@
   "id": "koitazo",
   "greek": "κοιτάζω",
   "article": "",
-  "german": "anschauen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "anschauen, ansehen; schauen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "vlepo"
+    },
+    {
+      "id": "parakoloutho"
+    },
+    {
+      "id": "mati"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κοιτάζω** τη θάλασσα.",
+      "de": "Ich **schaue** aufs Meer."
+    },
+    {
+      "el": "**Κοίτα**!",
+      "de": "**Schau** mal!"
+    },
+    {
+      "el": "Γιατί με **κοιτάζεις** έτσι;",
+      "de": "Warum **schaust** du mich so an?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κοιταζ-",
+      "einmal": "κοιταξ-"
+    },
+    "tip": "Achtung: **-ζ-** wird hier **-ξ-**: κοιτάζω → κ**οί**ταξα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κοιτάζω",
+          "κοιτάζεις",
+          "κοιτάζει",
+          "κοιτάζουμε",
+          "κοιτάζετε",
+          "κοιτάζουν"
+        ],
+        "ich": "ich schaue an",
+        "el": "**Κοιτάζω** τη θάλασσα.",
+        "de": "Ich **schaue** aufs Meer."
+      },
+      "imperfekt": {
+        "forms": [
+          "κοίταζα",
+          "κοίταζες",
+          "κοίταζε",
+          "κοιτάζαμε",
+          "κοιτάζατε",
+          "κοίταζαν"
+        ],
+        "ich": "ich schaute an (gerade / oft)",
+        "el": "**Κοίταζα** από το παράθυρο.",
+        "de": "Ich **schaute** aus dem Fenster."
+      },
+      "aorist": {
+        "forms": [
+          "κοίταξα",
+          "κοίταξες",
+          "κοίταξε",
+          "κοιτάξαμε",
+          "κοιτάξατε",
+          "κοίταξαν"
+        ],
+        "ich": "ich schaute an (einmal)",
+        "el": "**Κοίταξα** το ρολόι.",
+        "de": "Ich **habe** auf die Uhr **geschaut**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κοιτάζω",
+          "θα κοιτάζεις",
+          "θα κοιτάζει",
+          "θα κοιτάζουμε",
+          "θα κοιτάζετε",
+          "θα κοιτάζουν"
+        ],
+        "ich": "ich werde (oft) anschauen",
+        "el": "**Θα κοιτάζω** τα αστέρια κάθε βράδυ.",
+        "de": "Ich **werde** jeden Abend die Sterne **anschauen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κοιτάξω",
+          "θα κοιτάξεις",
+          "θα κοιτάξει",
+          "θα κοιτάξουμε",
+          "θα κοιτάξετε",
+          "θα κοιτάξουν"
+        ],
+        "ich": "ich werde anschauen",
+        "el": "**Θα κοιτάξω** στο ίντερνετ.",
+        "de": "Ich **werde** im Internet **nachschauen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔭"
 }

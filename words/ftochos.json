@@ -2,6 +2,37 @@
   "id": "ftochos",
   "greek": "φτωχός",
   "article": "",
-  "german": "arm",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "arm (φτωχός, φτωχή, φτωχό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dystychismenos"
+    },
+    {
+      "id": "ligos"
+    },
+    {
+      "id": "plousios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήταν μια **φτωχή** οικογένεια.",
+      "de": "Es war eine **arme** Familie."
+    },
+    {
+      "el": "Ο **φτωχός** μου!",
+      "de": "Du **Armer**!"
+    },
+    {
+      "el": "Δεν είναι **φτωχή** χώρα.",
+      "de": "Es ist kein **armes** Land."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🪙"
 }

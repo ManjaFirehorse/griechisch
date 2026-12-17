@@ -2,6 +2,37 @@
   "id": "kainourgios",
   "greek": "καινούργιος",
   "article": "",
-  "german": "neu",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "neu (καινούργιος, καινούργια, καινούργιο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "neos"
+    },
+    {
+      "id": "freskos"
+    },
+    {
+      "id": "palios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **καινούργιο** κινητό.",
+      "de": "Ich habe ein **neues** Handy."
+    },
+    {
+      "el": "Αυτό το φόρεμα είναι **καινούργιο**;",
+      "de": "Ist das Kleid **neu**?"
+    },
+    {
+      "el": "Μένουμε σε **καινούργιο** σπίτι.",
+      "de": "Wir wohnen in einem **neuen** Haus."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🆕"
 }

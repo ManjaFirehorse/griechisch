@@ -2,6 +2,41 @@
   "id": "onoma",
   "greek": "όνομα",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Name",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Name“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "eponymo"
+    },
+    {
+      "id": "legomai"
+    },
+    {
+      "id": "ypografi"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πώς είναι το **όνομά** σου;",
+      "de": "Wie ist dein **Name**?"
+    },
+    {
+      "el": "Γράψτε το **όνομά** σας εδώ.",
+      "de": "Schreiben Sie Ihren **Namen** hier hin."
+    },
+    {
+      "el": "Ξέχασα το **όνομά** του.",
+      "de": "Ich habe seinen **Namen** vergessen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "όνομα steckt in Syn**onym** und an**onym** (ohne Namen)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📛"
 }

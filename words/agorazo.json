@@ -2,6 +2,115 @@
   "id": "agorazo",
   "greek": "αγοράζω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "kaufen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "magazi"
+    },
+    {
+      "id": "plirono"
+    },
+    {
+      "id": "poulao",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αγοράζω** ψωμί κάθε πρωί.",
+      "de": "Ich **kaufe** jeden Morgen Brot."
+    },
+    {
+      "el": "Τι **αγόρασες**;",
+      "de": "Was **hast** du **gekauft**?"
+    },
+    {
+      "el": "Θέλω να **αγοράσω** ένα δώρο.",
+      "de": "Ich möchte ein Geschenk **kaufen**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Die **Agora** war der Marktplatz im alten Athen."
+  },
+  "verb": {
+    "stems": {
+      "dauer": "αγοραζ-",
+      "einmal": "αγορασ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: αγοράζω → αγ**ό**ρασα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αγοράζω",
+          "αγοράζεις",
+          "αγοράζει",
+          "αγοράζουμε",
+          "αγοράζετε",
+          "αγοράζουν"
+        ],
+        "ich": "ich kaufe",
+        "el": "**Αγοράζω** ψωμί κάθε πρωί.",
+        "de": "Ich **kaufe** jeden Morgen Brot."
+      },
+      "imperfekt": {
+        "forms": [
+          "αγόραζα",
+          "αγόραζες",
+          "αγόραζε",
+          "αγοράζαμε",
+          "αγοράζατε",
+          "αγόραζαν"
+        ],
+        "ich": "ich kaufte (gerade / oft)",
+        "el": "Παλιά **αγόραζα** πολλά βιβλία.",
+        "de": "Früher **kaufte** ich viele Bücher."
+      },
+      "aorist": {
+        "forms": [
+          "αγόρασα",
+          "αγόρασες",
+          "αγόρασε",
+          "αγοράσαμε",
+          "αγοράσατε",
+          "αγόρασαν"
+        ],
+        "ich": "ich kaufte (einmal)",
+        "el": "**Αγόρασα** καινούργια παπούτσια.",
+        "de": "Ich **habe** neue Schuhe **gekauft**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αγοράζω",
+          "θα αγοράζεις",
+          "θα αγοράζει",
+          "θα αγοράζουμε",
+          "θα αγοράζετε",
+          "θα αγοράζουν"
+        ],
+        "ich": "ich werde (oft) kaufen",
+        "el": "**Θα αγοράζω** φρούτα από τη λαϊκή.",
+        "de": "Ich **werde** Obst auf dem Markt **kaufen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αγοράσω",
+          "θα αγοράσεις",
+          "θα αγοράσει",
+          "θα αγοράσουμε",
+          "θα αγοράσετε",
+          "θα αγοράσουν"
+        ],
+        "ich": "ich werde kaufen",
+        "el": "**Θα αγοράσω** εισιτήρια.",
+        "de": "Ich **werde** Tickets **kaufen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🛒"
 }

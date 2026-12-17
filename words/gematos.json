@@ -2,6 +2,41 @@
   "id": "gematos",
   "greek": "γεμάτος",
   "article": "",
-  "german": "voll",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "voll (γεμάτος, γεμάτη, γεμάτο)",
+  "parts": [
+    {
+      "id": "gemizo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "gemizo"
+    },
+    {
+      "id": "polys"
+    },
+    {
+      "id": "adeios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το ποτήρι είναι **γεμάτο**.",
+      "de": "Das Glas ist **voll**."
+    },
+    {
+      "el": "Το λεωφορείο είναι **γεμάτο** κόσμο.",
+      "de": "Der Bus ist **voller** Leute."
+    },
+    {
+      "el": "Είμαι **γεμάτη**, δεν τρώω άλλο.",
+      "de": "Ich bin **satt**, ich esse nichts mehr."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🍷"
 }

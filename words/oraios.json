@@ -2,6 +2,37 @@
   "id": "oraios",
   "greek": "ωραίος",
   "article": "",
-  "german": "schön, toll",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schön, toll (ωραίος, ωραία, ωραίο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "omorfos"
+    },
+    {
+      "id": "kalos"
+    },
+    {
+      "id": "aschimos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **ωραία** μέρα!",
+      "de": "Was für ein **schöner** Tag!"
+    },
+    {
+      "el": "Η ταινία ήταν πολύ **ωραία**.",
+      "de": "Der Film war sehr **schön**."
+    },
+    {
+      "el": "**Ωραία**, πάμε!",
+      "de": "**Gut**, gehen wir!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😍"
 }

@@ -2,6 +2,36 @@
   "id": "spiti",
   "greek": "σπίτι",
   "article": "το",
-  "german": "das Haus",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Haus, die Wohnung; das Zuhause",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "domatio"
+    },
+    {
+      "id": "diamerisma"
+    },
+    {
+      "id": "meno"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το **σπίτι** μου είναι κοντά στη θάλασσα.",
+      "de": "Mein **Haus** ist nahe am Meer."
+    },
+    {
+      "el": "Πάω **σπίτι**.",
+      "de": "Ich gehe nach **Hause**."
+    },
+    {
+      "el": "Είμαι στο **σπίτι**.",
+      "de": "Ich bin zu **Hause**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🏡"
 }

@@ -2,6 +2,37 @@
   "id": "ochi",
   "greek": "όχι",
   "article": "",
-  "german": "nein",
-  "full": false
+  "full": true,
+  "pos": "Ausdruck",
+  "german": "nein; nicht",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pote"
+    },
+    {
+      "id": "katholou"
+    },
+    {
+      "id": "nai",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Όχι**, ευχαριστώ.",
+      "de": "**Nein**, danke."
+    },
+    {
+      "el": "**Όχι** σήμερα.",
+      "de": "**Nicht** heute."
+    },
+    {
+      "el": "— Πεινάς; — **Όχι**.",
+      "de": "„Hast du Hunger?“ „**Nein**.“"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👎"
 }

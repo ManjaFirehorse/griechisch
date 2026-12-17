@@ -2,6 +2,41 @@
   "id": "rantevou",
   "greek": "ραντεβού",
   "article": "το",
-  "german": "die Verabredung, der Termin",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Verabredung, der Termin; das Date",
+  "gender_note": "Achtung: im Deutschen „die Verabredung“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "synantao"
+    },
+    {
+      "id": "ora"
+    },
+    {
+      "id": "giatros"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχω **ραντεβού** με τον γιατρό.",
+      "de": "Ich habe einen **Termin** beim Arzt."
+    },
+    {
+      "el": "Πού είναι το **ραντεβού** μας;",
+      "de": "Wo ist unser **Treffpunkt**?"
+    },
+    {
+      "el": "Πάει σε **ραντεβού** απόψε.",
+      "de": "Sie hat heute Abend ein **Date**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "klingt wie",
+    "text": "Aus dem Französischen **rendez-vous**, ganz wie im Deutschen."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📅"
 }

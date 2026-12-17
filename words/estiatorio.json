@@ -2,6 +2,36 @@
   "id": "estiatorio",
   "greek": "εστιατόριο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Restaurant",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "taverna"
+    },
+    {
+      "id": "servitoros"
+    },
+    {
+      "id": "fagito"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάμε σε ένα **εστιατόριο** απόψε;",
+      "de": "Gehen wir heute Abend in ein **Restaurant**?"
+    },
+    {
+      "el": "Το **εστιατόριο** είναι κλειστό τη Δευτέρα.",
+      "de": "Das **Restaurant** ist montags geschlossen."
+    },
+    {
+      "el": "Ξέρεις ένα καλό **εστιατόριο**;",
+      "de": "Kennst du ein gutes **Restaurant**?"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🍽️"
 }

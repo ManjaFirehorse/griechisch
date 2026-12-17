@@ -2,6 +2,41 @@
   "id": "fos",
   "greek": "φως",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Licht",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "lampa"
+    },
+    {
+      "id": "lampo"
+    },
+    {
+      "id": "skotadi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Άναψε το **φως**, παρακαλώ.",
+      "de": "Mach bitte das **Licht** an."
+    },
+    {
+      "el": "Το δωμάτιο έχει πολύ **φως**.",
+      "de": "Das Zimmer hat viel **Licht**."
+    },
+    {
+      "el": "Έσβησε το **φως**.",
+      "de": "Er hat das **Licht** ausgemacht."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Foto**: mit Licht gemalt (φως + γράφω)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔦"
 }

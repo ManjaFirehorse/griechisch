@@ -2,6 +2,41 @@
   "id": "agapi",
   "greek": "αγάπη",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Liebe",
-  "full": false
+  "parts": [
+    {
+      "id": "agapao"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "agapao"
+    },
+    {
+      "id": "filia"
+    },
+    {
+      "id": "misos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Η **αγάπη** είναι το πιο σημαντικό.",
+      "de": "Die **Liebe** ist das Wichtigste."
+    },
+    {
+      "el": "**Αγάπη** μου!",
+      "de": "Mein **Schatz**!"
+    },
+    {
+      "el": "Ένα τραγούδι για την **αγάπη**.",
+      "de": "Ein Lied über die **Liebe**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💕"
 }

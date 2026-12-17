@@ -2,6 +2,111 @@
   "id": "xero",
   "greek": "ξέρω",
   "article": "",
-  "german": "wissen, kennen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "wissen; kennen; können",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katalavaino"
+    },
+    {
+      "id": "mathaino"
+    },
+    {
+      "id": "agnoo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν **ξέρω**.",
+      "de": "Ich **weiß** es nicht."
+    },
+    {
+      "el": "**Ξέρεις** τη Μαρία;",
+      "de": "**Kennst** du Maria?"
+    },
+    {
+      "el": "**Ξέρεις** να κολυμπάς;",
+      "de": "**Kannst** du schwimmen?"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξερ-",
+      "einmal": "ξερ- (ήξερ-)"
+    },
+    "tip": "Besonders: ξέρω hat nur **einen** Stamm (wie έχω). Vergangenheit immer **ήξερα**, Zukunft immer **θα ξέρω**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξέρω",
+          "ξέρεις",
+          "ξέρει",
+          "ξέρουμε",
+          "ξέρετε",
+          "ξέρουν"
+        ],
+        "ich": "ich weiß",
+        "el": "Δεν **ξέρω**.",
+        "de": "Ich **weiß** es nicht."
+      },
+      "imperfekt": {
+        "forms": [
+          "ήξερα",
+          "ήξερες",
+          "ήξερε",
+          "ξέραμε",
+          "ξέρατε",
+          "ήξεραν"
+        ],
+        "ich": "ich wusste (gerade / oft)",
+        "el": "Δεν **ήξερα** ότι είσαι εδώ.",
+        "de": "Ich **wusste** nicht, dass du hier bist."
+      },
+      "aorist": {
+        "forms": [
+          "ήξερα",
+          "ήξερες",
+          "ήξερε",
+          "ξέραμε",
+          "ξέρατε",
+          "ήξεραν"
+        ],
+        "ich": "ich wusste (einmal)",
+        "el": "Τότε δεν το **ήξερα** ακόμα.",
+        "de": "Damals **wusste** ich es noch nicht."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξέρω",
+          "θα ξέρεις",
+          "θα ξέρει",
+          "θα ξέρουμε",
+          "θα ξέρετε",
+          "θα ξέρουν"
+        ],
+        "ich": "ich werde (oft) wissen",
+        "el": "Αύριο **θα ξέρω** περισσότερα.",
+        "de": "Morgen **werde** ich mehr **wissen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξέρω",
+          "θα ξέρεις",
+          "θα ξέρει",
+          "θα ξέρουμε",
+          "θα ξέρετε",
+          "θα ξέρουν"
+        ],
+        "ich": "ich werde wissen",
+        "el": "Σε μία ώρα **θα ξέρουμε**.",
+        "de": "In einer Stunde **werden** wir es **wissen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🧠"
 }

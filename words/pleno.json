@@ -2,6 +2,111 @@
   "id": "pleno",
   "greek": "πλένω",
   "article": "",
-  "german": "waschen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "waschen, spülen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katharizo"
+    },
+    {
+      "id": "nero"
+    },
+    {
+      "id": "lerono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Πλένω** τα πιάτα.",
+      "de": "Ich **spüle** das Geschirr."
+    },
+    {
+      "el": "**Πλένεις** τα ρούχα σήμερα;",
+      "de": "**Wäschst** du heute die Wäsche?"
+    },
+    {
+      "el": "**Πλένει** τα χέρια του.",
+      "de": "Er **wäscht** sich die Hände."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "πλεν-",
+      "einmal": "πλυν-"
+    },
+    "tip": "Unregelmäßig: **-ε-** wird **-υ-**: πλένω → **έ**πλυνα, θα πλ**ύ**νω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "πλένω",
+          "πλένεις",
+          "πλένει",
+          "πλένουμε",
+          "πλένετε",
+          "πλένουν"
+        ],
+        "ich": "ich wasche",
+        "el": "**Πλένω** τα πιάτα.",
+        "de": "Ich **spüle** das Geschirr."
+      },
+      "imperfekt": {
+        "forms": [
+          "έπλενα",
+          "έπλενες",
+          "έπλενε",
+          "πλέναμε",
+          "πλένατε",
+          "έπλεναν"
+        ],
+        "ich": "ich wusch (gerade / oft)",
+        "el": "Κάθε βράδυ **έπλενα** τα πιάτα.",
+        "de": "Jeden Abend **spülte** ich das Geschirr."
+      },
+      "aorist": {
+        "forms": [
+          "έπλυνα",
+          "έπλυνες",
+          "έπλυνε",
+          "πλύναμε",
+          "πλύνατε",
+          "έπλυναν"
+        ],
+        "ich": "ich wusch (einmal)",
+        "el": "**Έπλυνα** το αυτοκίνητο.",
+        "de": "Ich **habe** das Auto **gewaschen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα πλένω",
+          "θα πλένεις",
+          "θα πλένει",
+          "θα πλένουμε",
+          "θα πλένετε",
+          "θα πλένουν"
+        ],
+        "ich": "ich werde (oft) waschen",
+        "el": "**Θα πλένω** τα ρούχα το Σάββατο.",
+        "de": "Ich **werde** samstags die Wäsche **waschen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα πλύνω",
+          "θα πλύνεις",
+          "θα πλύνει",
+          "θα πλύνουμε",
+          "θα πλύνετε",
+          "θα πλύνουν"
+        ],
+        "ich": "ich werde waschen",
+        "el": "**Θα πλύνω** τα ποτήρια.",
+        "de": "Ich **werde** die Gläser **spülen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🧼"
 }
