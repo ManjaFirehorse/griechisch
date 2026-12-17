@@ -2,6 +2,40 @@
   "id": "voitheia",
   "greek": "βοήθεια",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Hilfe",
-  "full": false
+  "parts": [
+    {
+      "id": "voithao"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "voithao"
+    },
+    {
+      "id": "frontida"
+    },
+    {
+      "id": "anagki"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βοήθεια**!",
+      "de": "**Hilfe**!"
+    },
+    {
+      "el": "Χρειάζομαι τη **βοήθειά** σου.",
+      "de": "Ich brauche deine **Hilfe**."
+    },
+    {
+      "el": "Ευχαριστώ για τη **βοήθεια**!",
+      "de": "Danke für die **Hilfe**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🛟"
 }

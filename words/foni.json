@@ -2,6 +2,41 @@
   "id": "foni",
   "greek": "φωνή",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Stimme",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "fonazo"
+    },
+    {
+      "id": "tragoudao"
+    },
+    {
+      "id": "siopi",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχεις ωραία **φωνή**.",
+      "de": "Du hast eine schöne **Stimme**."
+    },
+    {
+      "el": "Μίλα με χαμηλή **φωνή**.",
+      "de": "Sprich mit leiser **Stimme**."
+    },
+    {
+      "el": "Άκουσα τη **φωνή** της στο τηλέφωνο.",
+      "de": "Ich habe ihre **Stimme** am Telefon gehört."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in Tele**fon**, Mikro**fon** und Sym**phon**ie."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🗣️"
 }

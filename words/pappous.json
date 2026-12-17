@@ -2,6 +2,36 @@
   "id": "pappous",
   "greek": "παππούς",
   "article": "ο",
-  "german": "der Opa",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Opa, der Großvater",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "giagia"
+    },
+    {
+      "id": "geros"
+    },
+    {
+      "id": "engonos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ο **παππούς** μου είναι ογδόντα χρονών.",
+      "de": "Mein **Opa** ist achtzig Jahre alt."
+    },
+    {
+      "el": "Ο **παππούς** λέει ωραίες ιστορίες.",
+      "de": "**Opa** erzählt schöne Geschichten."
+    },
+    {
+      "el": "Πάμε στον **παππού** την Κυριακή.",
+      "de": "Am Sonntag gehen wir zu **Opa**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👴"
 }

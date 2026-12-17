@@ -2,6 +2,37 @@
   "id": "makria",
   "greek": "μακριά",
   "article": "",
-  "german": "weit (weg)",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "weit (weg), fern",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "exo"
+    },
+    {
+      "id": "sto-exoteriko"
+    },
+    {
+      "id": "konta",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Το σπίτι μου είναι **μακριά**.",
+      "de": "Mein Haus ist **weit weg**."
+    },
+    {
+      "el": "Μένεις **μακριά** από εδώ;",
+      "de": "Wohnst du **weit** von hier?"
+    },
+    {
+      "el": "Φύγε **μακριά**!",
+      "de": "Geh **weg**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔭"
 }

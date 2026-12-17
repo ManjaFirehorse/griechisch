@@ -2,6 +2,37 @@
   "id": "mesa",
   "greek": "μέσα",
   "article": "",
-  "german": "drinnen, hinein",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "drinnen, hinein; in",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "edo"
+    },
+    {
+      "id": "anamesa"
+    },
+    {
+      "id": "exo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έλα **μέσα**!",
+      "de": "Komm **herein**!"
+    },
+    {
+      "el": "Τα παιδιά παίζουν **μέσα**.",
+      "de": "Die Kinder spielen **drinnen**."
+    },
+    {
+      "el": "Τα κλειδιά είναι **μέσα** στην τσάντα.",
+      "de": "Die Schlüssel sind **in** der Tasche."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📦"
 }

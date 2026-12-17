@@ -2,6 +2,40 @@
   "id": "radiofono",
   "greek": "ραδιόφωνο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Radio",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "akroatis"
+    },
+    {
+      "id": "tileorasi"
+    },
+    {
+      "id": "metadido"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ακούω **ραδιόφωνο** στο αυτοκίνητο.",
+      "de": "Ich höre **Radio** im Auto."
+    },
+    {
+      "el": "Άνοιξε το **ραδιόφωνο**!",
+      "de": "Mach das **Radio** an!"
+    },
+    {
+      "el": "Το άκουσα στο **ραδιόφωνο**.",
+      "de": "Ich habe es im **Radio** gehört."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "-φωνο kommt von φωνή (Stimme), wie in Tele**fon**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📻"
 }

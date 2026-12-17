@@ -2,6 +2,114 @@
   "id": "ypografo",
   "greek": "υπογράφω",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "unterschreiben",
-  "full": false
+  "parts": [
+    {
+      "id": "grafo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "ypografi"
+    },
+    {
+      "id": "symvolaio"
+    },
+    {
+      "id": "grafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Υπογράφω** εδώ;",
+      "de": "**Unterschreibe** ich hier?"
+    },
+    {
+      "el": "**Υπογράψτε** εδώ, παρακαλώ.",
+      "de": "**Unterschreiben** Sie bitte hier."
+    },
+    {
+      "el": "Ο τραγουδιστής **υπογράφει** αυτόγραφα.",
+      "de": "Der Sänger **gibt** Autogramme."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "υπογραφ-",
+      "einmal": "υπογραψ-"
+    },
+    "tip": "Wie γράφω: **-φ-** wird **-ψ-**. Die Vergangenheit bekommt ein **ε** in der Mitte: υπ**έ**γραψα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "υπογράφω",
+          "υπογράφεις",
+          "υπογράφει",
+          "υπογράφουμε",
+          "υπογράφετε",
+          "υπογράφουν"
+        ],
+        "ich": "ich unterschreibe",
+        "el": "**Υπογράφω** εδώ;",
+        "de": "**Unterschreibe** ich hier?"
+      },
+      "imperfekt": {
+        "forms": [
+          "υπέγραφα",
+          "υπέγραφες",
+          "υπέγραφε",
+          "υπογράφαμε",
+          "υπογράφατε",
+          "υπέγραφαν"
+        ],
+        "ich": "ich unterschrieb (gerade / oft)",
+        "el": "Κάθε μέρα **υπέγραφα** πολλά χαρτιά.",
+        "de": "Jeden Tag **unterschrieb** ich viele Papiere."
+      },
+      "aorist": {
+        "forms": [
+          "υπέγραψα",
+          "υπέγραψες",
+          "υπέγραψε",
+          "υπογράψαμε",
+          "υπογράψατε",
+          "υπέγραψαν"
+        ],
+        "ich": "ich unterschrieb (einmal)",
+        "el": "**Υπέγραψα** το συμβόλαιο.",
+        "de": "Ich **habe** den Vertrag **unterschrieben**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα υπογράφω",
+          "θα υπογράφεις",
+          "θα υπογράφει",
+          "θα υπογράφουμε",
+          "θα υπογράφετε",
+          "θα υπογράφουν"
+        ],
+        "ich": "ich werde (oft) unterschreiben",
+        "el": "**Θα υπογράφω** εγώ για την εταιρεία.",
+        "de": "Ich **werde** für die Firma **unterschreiben**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα υπογράψω",
+          "θα υπογράψεις",
+          "θα υπογράψει",
+          "θα υπογράψουμε",
+          "θα υπογράψετε",
+          "θα υπογράψουν"
+        ],
+        "ich": "ich werde unterschreiben",
+        "el": "**Θα υπογράψω** αύριο.",
+        "de": "Ich **werde** morgen **unterschreiben**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🖊️"
 }

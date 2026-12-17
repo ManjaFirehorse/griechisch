@@ -2,6 +2,36 @@
   "id": "gyalia",
   "greek": "γυαλιά",
   "article": "τα",
-  "german": "die Brille",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Brille (nur Mehrzahl)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mati"
+    },
+    {
+      "id": "gyalia-iliou"
+    },
+    {
+      "id": "forao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Φοράω **γυαλιά**.",
+      "de": "Ich trage eine **Brille**."
+    },
+    {
+      "el": "Πού είναι τα **γυαλιά** μου;",
+      "de": "Wo ist meine **Brille**?"
+    },
+    {
+      "el": "Πάρε τα **γυαλιά** ηλίου!",
+      "de": "Nimm die Sonnen**brille** mit!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👓"
 }

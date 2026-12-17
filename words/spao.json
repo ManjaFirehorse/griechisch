@@ -2,6 +2,111 @@
   "id": "spao",
   "greek": "σπάω",
   "article": "",
-  "german": "zerbrechen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "zerbrechen, kaputt machen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chalao"
+    },
+    {
+      "id": "pefto"
+    },
+    {
+      "id": "ftiachno",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σπάω** πάντα τα ποτήρια!",
+      "de": "Ich **zerbreche** immer die Gläser!"
+    },
+    {
+      "el": "**Έσπασε** το τζάμι.",
+      "de": "Die Scheibe ist **zerbrochen**."
+    },
+    {
+      "el": "Προσοχή, θα το **σπάσεις**!",
+      "de": "Vorsicht, du **machst** es **kaputt**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "σπα-",
+      "einmal": "σπασ-"
+    },
+    "tip": "Das **-α-** bleibt: **-ασ-** (wie γελάω): σπάω → **έ**σπασα. Imperfekt mit **-γ-**: έσπαγα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "σπάω",
+          "σπάς",
+          "σπάει",
+          "σπάμε",
+          "σπάτε",
+          "σπάνε"
+        ],
+        "ich": "ich zerbreche",
+        "el": "**Σπάω** πάντα τα ποτήρια!",
+        "de": "Ich **zerbreche** immer die Gläser!"
+      },
+      "imperfekt": {
+        "forms": [
+          "έσπαγα",
+          "έσπαγες",
+          "έσπαγε",
+          "σπάγαμε",
+          "σπάγατε",
+          "έσπαγαν"
+        ],
+        "ich": "ich zerbrach (gerade / oft)",
+        "el": "Μικρή **έσπαγα** πολλά πράγματα.",
+        "de": "Als Kind **zerbrach** ich viele Sachen."
+      },
+      "aorist": {
+        "forms": [
+          "έσπασα",
+          "έσπασες",
+          "έσπασε",
+          "σπάσαμε",
+          "σπάσατε",
+          "έσπασαν"
+        ],
+        "ich": "ich zerbrach (einmal)",
+        "el": "**Έσπασα** το πόδι μου.",
+        "de": "Ich **habe** mir das Bein **gebrochen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα σπάω",
+          "θα σπάς",
+          "θα σπάει",
+          "θα σπάμε",
+          "θα σπάτε",
+          "θα σπάνε"
+        ],
+        "ich": "ich werde (oft) zerbrechen",
+        "el": "Αν πέφτει, **θα σπάει**.",
+        "de": "Wenn es fällt, **wird** es jedes Mal **zerbrechen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα σπάσω",
+          "θα σπάσεις",
+          "θα σπάσει",
+          "θα σπάσουμε",
+          "θα σπάσετε",
+          "θα σπάσουν"
+        ],
+        "ich": "ich werde zerbrechen",
+        "el": "**Θα σπάσω** τα αυγά για την ομελέτα.",
+        "de": "Ich **werde** die Eier für das Omelett **aufschlagen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💥"
 }

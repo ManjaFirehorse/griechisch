@@ -2,6 +2,40 @@
   "id": "aeras",
   "greek": "αέρας",
   "article": "ο",
-  "german": "der Wind, die Luft",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "der Wind; die Luft",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kairos"
+    },
+    {
+      "id": "kyma"
+    },
+    {
+      "id": "zesti"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα έχει πολύ **αέρα**.",
+      "de": "Heute ist es sehr **windig**."
+    },
+    {
+      "el": "Χρειάζομαι καθαρό **αέρα**.",
+      "de": "Ich brauche frische **Luft**."
+    },
+    {
+      "el": "Ο **αέρας** είναι κρύος.",
+      "de": "Der **Wind** ist kalt."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Aero**bic und **Aero**dynamik."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🌬️"
 }

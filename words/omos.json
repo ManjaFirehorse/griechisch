@@ -2,6 +2,36 @@
   "id": "omos",
   "greek": "όμως",
   "article": "",
+  "full": true,
+  "pos": "Konjunktion",
   "german": "aber, jedoch",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "alla"
+    },
+    {
+      "id": "pantos"
+    },
+    {
+      "id": "giati"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω να έρθω, **όμως** δεν μπορώ.",
+      "de": "Ich will kommen, **aber** ich kann nicht."
+    },
+    {
+      "el": "Είναι ακριβό, **όμως** ωραίο.",
+      "de": "Es ist teuer, **aber** schön."
+    },
+    {
+      "el": "Βρέχει. Θα πάμε **όμως**.",
+      "de": "Es regnet. Wir gehen **trotzdem**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "⚖️"
 }

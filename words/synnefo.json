@@ -2,6 +2,38 @@
   "id": "synnefo",
   "greek": "σύννεφο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Wolke",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Wolke“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "nefos"
+    },
+    {
+      "id": "vrochi"
+    },
+    {
+      "id": "ilios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν έχει ούτε ένα **σύννεφο**.",
+      "de": "Es gibt keine einzige **Wolke**."
+    },
+    {
+      "el": "Έρχονται μαύρα **σύννεφα**.",
+      "de": "Es kommen schwarze **Wolken**."
+    },
+    {
+      "el": "Ο ουρανός είναι γεμάτος **σύννεφα**.",
+      "de": "Der Himmel ist voller **Wolken**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "☁️"
 }

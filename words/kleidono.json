@@ -2,6 +2,115 @@
   "id": "kleidono",
   "greek": "κλειδώνω",
   "article": "",
-  "german": "abschließen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "abschließen, zuschließen",
+  "parts": [
+    {
+      "id": "kleidi"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "kleino"
+    },
+    {
+      "id": "kleidi"
+    },
+    {
+      "id": "xekleidono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κλειδώνω** την πόρτα.",
+      "de": "Ich **schließe** die Tür **ab**."
+    },
+    {
+      "el": "**Κλείδωσες** το αυτοκίνητο;",
+      "de": "Hast du das Auto **abgeschlossen**?"
+    },
+    {
+      "el": "Το βράδυ **κλειδώνουμε** πάντα.",
+      "de": "Abends **schließen** wir immer **ab**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κλειδων-",
+      "einmal": "κλειδωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: κλειδώνω → κλ**εί**δωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κλειδώνω",
+          "κλειδώνεις",
+          "κλειδώνει",
+          "κλειδώνουμε",
+          "κλειδώνετε",
+          "κλειδώνουν"
+        ],
+        "ich": "ich schließe ab",
+        "el": "**Κλειδώνω** την πόρτα.",
+        "de": "Ich **schließe** die Tür **ab**."
+      },
+      "imperfekt": {
+        "forms": [
+          "κλείδωνα",
+          "κλείδωνες",
+          "κλείδωνε",
+          "κλειδώναμε",
+          "κλειδώνατε",
+          "κλείδωναν"
+        ],
+        "ich": "ich schloss ab (gerade / oft)",
+        "el": "Παλιά δεν **κλείδωνα** ποτέ.",
+        "de": "Früher **schloss** ich nie **ab**."
+      },
+      "aorist": {
+        "forms": [
+          "κλείδωσα",
+          "κλείδωσες",
+          "κλείδωσε",
+          "κλειδώσαμε",
+          "κλειδώσατε",
+          "κλείδωσαν"
+        ],
+        "ich": "ich schloss ab (einmal)",
+        "el": "**Κλείδωσα** και έφυγα.",
+        "de": "Ich **habe abgeschlossen** und bin gegangen."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κλειδώνω",
+          "θα κλειδώνεις",
+          "θα κλειδώνει",
+          "θα κλειδώνουμε",
+          "θα κλειδώνετε",
+          "θα κλειδώνουν"
+        ],
+        "ich": "ich werde (oft) abschließen",
+        "el": "Από τώρα **θα κλειδώνω** πάντα.",
+        "de": "Ab jetzt **werde** ich immer **abschließen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κλειδώσω",
+          "θα κλειδώσεις",
+          "θα κλειδώσει",
+          "θα κλειδώσουμε",
+          "θα κλειδώσετε",
+          "θα κλειδώσουν"
+        ],
+        "ich": "ich werde abschließen",
+        "el": "**Θα κλειδώσω** το παράθυρο.",
+        "de": "Ich **werde** das Fenster **zuschließen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔐"
 }

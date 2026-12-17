@@ -2,6 +2,37 @@
   "id": "vromikos",
   "greek": "βρόμικος",
   "article": "",
-  "german": "schmutzig",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "schmutzig (βρόμικος, βρόμικη, βρόμικο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "aschimos"
+    },
+    {
+      "id": "skoupidia"
+    },
+    {
+      "id": "katharos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τα ρούχα είναι **βρόμικα**.",
+      "de": "Die Kleider sind **schmutzig**."
+    },
+    {
+      "el": "Το ποτήρι είναι **βρόμικο**.",
+      "de": "Das Glas ist **schmutzig**."
+    },
+    {
+      "el": "Μην πατάς με **βρόμικα** παπούτσια!",
+      "de": "Tritt nicht mit **schmutzigen** Schuhen auf!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🧦"
 }

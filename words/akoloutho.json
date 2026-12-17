@@ -2,6 +2,110 @@
   "id": "akoloutho",
   "greek": "ακολουθώ",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "folgen",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parakoloutho"
+    },
+    {
+      "id": "pigaino"
+    },
+    {
+      "id": "prochorao"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ακολουθώ** τον χάρτη.",
+      "de": "Ich **folge** der Karte."
+    },
+    {
+      "el": "**Ακολουθήστε** με, παρακαλώ.",
+      "de": "**Folgen** Sie mir bitte."
+    },
+    {
+      "el": "Ο σκύλος με **ακολουθεί** παντού.",
+      "de": "Der Hund **folgt** mir überall hin."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ακολουθ-",
+      "einmal": "ακολουθησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: ακολουθώ → ακολ**ού**θησα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ακολουθώ",
+          "ακολουθείς",
+          "ακολουθεί",
+          "ακολουθούμε",
+          "ακολουθείτε",
+          "ακολουθούν"
+        ],
+        "ich": "ich folge",
+        "el": "**Ακολουθώ** τον χάρτη.",
+        "de": "Ich **folge** der Karte."
+      },
+      "imperfekt": {
+        "forms": [
+          "ακολουθούσα",
+          "ακολουθούσες",
+          "ακολουθούσε",
+          "ακολουθούσαμε",
+          "ακολουθούσατε",
+          "ακολουθούσαν"
+        ],
+        "ich": "ich folgte (gerade / oft)",
+        "el": "Παλιά **ακολουθούσα** πάντα τη μαμά.",
+        "de": "Früher **folgte** ich immer Mama."
+      },
+      "aorist": {
+        "forms": [
+          "ακολούθησα",
+          "ακολούθησες",
+          "ακολούθησε",
+          "ακολουθήσαμε",
+          "ακολουθήσατε",
+          "ακολούθησαν"
+        ],
+        "ich": "ich folgte (einmal)",
+        "el": "**Ακολούθησα** τη συμβουλή σου.",
+        "de": "Ich **habe** deinen Rat **befolgt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ακολουθώ",
+          "θα ακολουθείς",
+          "θα ακολουθεί",
+          "θα ακολουθούμε",
+          "θα ακολουθείτε",
+          "θα ακολουθούν"
+        ],
+        "ich": "ich werde (oft) folgen",
+        "el": "**Θα** σε **ακολουθώ** παντού.",
+        "de": "Ich **werde** dir überall hin **folgen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ακολουθήσω",
+          "θα ακολουθήσεις",
+          "θα ακολουθήσει",
+          "θα ακολουθήσουμε",
+          "θα ακολουθήσετε",
+          "θα ακολουθήσουν"
+        ],
+        "ich": "ich werde folgen",
+        "el": "**Θα ακολουθήσω** το λεωφορείο.",
+        "de": "Ich **werde** dem Bus **folgen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👣"
 }

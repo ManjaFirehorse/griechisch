@@ -2,6 +2,111 @@
   "id": "variemai",
   "greek": "βαριέμαι",
   "article": "",
-  "german": "sich langweilen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "sich langweilen; keine Lust haben",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "varetos"
+    },
+    {
+      "id": "kourasmenos"
+    },
+    {
+      "id": "diaskedazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βαριέμαι**!",
+      "de": "Mir ist **langweilig**!"
+    },
+    {
+      "el": "**Βαριέμαι** να μαγειρέψω σήμερα.",
+      "de": "Ich **habe** heute keine **Lust** zu kochen."
+    },
+    {
+      "el": "Τα παιδιά **βαριούνται** στο αυτοκίνητο.",
+      "de": "Die Kinder **langweilen** sich im Auto."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βαρ-",
+      "einmal": "βαρεθ-"
+    },
+    "tip": "Wie γεννιέμαι auf **-ιέμαι**. Aorist: βαρ**έ**θηκα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βαριέμαι",
+          "βαριέσαι",
+          "βαριέται",
+          "βαριόμαστε",
+          "βαριέστε",
+          "βαριούνται"
+        ],
+        "ich": "ich langweile mich",
+        "el": "**Βαριέμαι**!",
+        "de": "Mir ist **langweilig**!"
+      },
+      "imperfekt": {
+        "forms": [
+          "βαριόμουν",
+          "βαριόσουν",
+          "βαριόταν",
+          "βαριόμασταν",
+          "βαριόσασταν",
+          "βαριούνταν"
+        ],
+        "ich": "ich langweilte mich (gerade / oft)",
+        "el": "Στο μάθημα **βαριόμουν** πολύ.",
+        "de": "Im Unterricht **langweilte** ich mich sehr."
+      },
+      "aorist": {
+        "forms": [
+          "βαρέθηκα",
+          "βαρέθηκες",
+          "βαρέθηκε",
+          "βαρεθήκαμε",
+          "βαρεθήκατε",
+          "βαρέθηκαν"
+        ],
+        "ich": "ich langweilte mich (einmal)",
+        "el": "**Βαρέθηκα** να περιμένω.",
+        "de": "Ich **habe** keine **Lust** mehr zu warten."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βαριέμαι",
+          "θα βαριέσαι",
+          "θα βαριέται",
+          "θα βαριόμαστε",
+          "θα βαριέστε",
+          "θα βαριούνται"
+        ],
+        "ich": "ich werde mich (oft) langweilen",
+        "el": "Μαζί σου δεν **θα βαριέμαι** ποτέ.",
+        "de": "Mit dir **werde** ich mich nie **langweilen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βαρεθώ",
+          "θα βαρεθείς",
+          "θα βαρεθεί",
+          "θα βαρεθούμε",
+          "θα βαρεθείτε",
+          "θα βαρεθούν"
+        ],
+        "ich": "ich werde mich langweilen",
+        "el": "**Θα βαρεθείς** εκεί.",
+        "de": "Dort **wirst** du dich **langweilen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🥱"
 }

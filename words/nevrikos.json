@@ -2,6 +2,41 @@
   "id": "nevrikos",
   "greek": "νευρικός",
   "article": "",
-  "german": "nervös",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "nervös; gereizt (νευρικός, νευρική, νευρικό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "nevrika"
+    },
+    {
+      "id": "agchos"
+    },
+    {
+      "id": "iremos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι **νευρική** πριν από την εξέταση.",
+      "de": "Ich bin vor der Prüfung **nervös**."
+    },
+    {
+      "el": "Γιατί είσαι τόσο **νευρικός** σήμερα;",
+      "de": "Warum bist du heute so **gereizt**?"
+    },
+    {
+      "el": "Ο σκύλος είναι **νευρικός** με τους ξένους.",
+      "de": "Der Hund ist bei Fremden **nervös**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "νεύρο = **Nerv**, wie in **Neuro**logie."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😠"
 }

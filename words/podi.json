@@ -2,6 +2,41 @@
   "id": "podi",
   "greek": "πόδι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Fuß, das Bein",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Fuß“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "cheri"
+    },
+    {
+      "id": "perpatao"
+    },
+    {
+      "id": "podilato"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Με πονάει το **πόδι** μου.",
+      "de": "Mir tut der **Fuß** weh."
+    },
+    {
+      "el": "Πάμε με τα **πόδια**.",
+      "de": "Wir gehen zu **Fuß**."
+    },
+    {
+      "el": "Έσπασε το **πόδι** του.",
+      "de": "Er hat sich das **Bein** gebrochen."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Pod**est und **Pod**ologe (Fußpfleger)."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🦶"
 }

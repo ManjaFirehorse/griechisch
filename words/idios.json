@@ -2,6 +2,37 @@
   "id": "idios",
   "greek": "ίδιος",
   "article": "",
-  "german": "gleich, derselbe",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "gleich, derselbe (ίδιος, ίδια, ίδιο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "akrivos"
+    },
+    {
+      "id": "mazi"
+    },
+    {
+      "id": "diaforetikos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έχουμε το **ίδιο** φόρεμα!",
+      "de": "Wir haben **dasselbe** Kleid!"
+    },
+    {
+      "el": "Είναι πάντα η **ίδια** ιστορία.",
+      "de": "Es ist immer **dieselbe** Geschichte."
+    },
+    {
+      "el": "Εγώ ο **ίδιος** το είδα.",
+      "de": "Ich habe es **selbst** gesehen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👯"
 }

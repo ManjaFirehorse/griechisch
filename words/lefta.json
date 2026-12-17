@@ -2,6 +2,36 @@
   "id": "lefta",
   "greek": "λεφτά",
   "article": "τα",
-  "german": "das Geld (locker)",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "das Geld (locker, nur Mehrzahl)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "chrimata"
+    },
+    {
+      "id": "plousios"
+    },
+    {
+      "id": "logariasmos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν έχω **λεφτά**.",
+      "de": "Ich habe kein **Geld**."
+    },
+    {
+      "el": "Πόσα **λεφτά** κάνει;",
+      "de": "Wie viel **Geld** kostet das?"
+    },
+    {
+      "el": "Ξόδεψα όλα τα **λεφτά** μου.",
+      "de": "Ich habe mein ganzes **Geld** ausgegeben."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💸"
 }

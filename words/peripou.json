@@ -2,6 +2,37 @@
   "id": "peripou",
   "greek": "περίπου",
   "article": "",
-  "german": "ungefähr",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "ungefähr, etwa",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "schedon"
+    },
+    {
+      "id": "kapos"
+    },
+    {
+      "id": "akrivos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι **περίπου** δέκα χιλιόμετρα.",
+      "de": "Es sind **ungefähr** zehn Kilometer."
+    },
+    {
+      "el": "Θα έρθω **περίπου** στις οκτώ.",
+      "de": "Ich komme **etwa** um acht."
+    },
+    {
+      "el": "Κοστίζει **περίπου** είκοσι ευρώ.",
+      "de": "Es kostet **ungefähr** zwanzig Euro."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "〰️"
 }

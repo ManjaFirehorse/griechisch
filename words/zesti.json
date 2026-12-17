@@ -2,6 +2,37 @@
   "id": "zesti",
   "greek": "ζέστη",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Hitze, die Wärme",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "zestos"
+    },
+    {
+      "id": "ilios"
+    },
+    {
+      "id": "kryo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάνει πολλή **ζέστη** σήμερα.",
+      "de": "Heute ist es sehr **heiß**."
+    },
+    {
+      "el": "Δεν αντέχω τη **ζέστη**.",
+      "de": "Ich halte die **Hitze** nicht aus."
+    },
+    {
+      "el": "Τον Αύγουστο έχει μεγάλη **ζέστη**.",
+      "de": "Im August ist große **Hitze**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🥵"
 }

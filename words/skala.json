@@ -2,6 +2,36 @@
   "id": "skala",
   "greek": "σκάλα",
   "article": "η",
-  "german": "die Treppe, die Leiter",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Treppe; die Leiter",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "anevaino"
+    },
+    {
+      "id": "katevaino"
+    },
+    {
+      "id": "asanser"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ανεβαίνω τη **σκάλα** με τα πόδια.",
+      "de": "Ich gehe die **Treppe** zu Fuß hoch."
+    },
+    {
+      "el": "Η **σκάλα** είναι πολύ ψηλή.",
+      "de": "Die **Leiter** ist sehr hoch."
+    },
+    {
+      "el": "Περιμένω στη **σκάλα**.",
+      "de": "Ich warte an der **Treppe**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🪜"
 }

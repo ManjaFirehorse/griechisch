@@ -2,6 +2,41 @@
   "id": "siga",
   "greek": "σιγά",
   "article": "",
-  "german": "langsam, leise",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "langsam; leise",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "arga"
+    },
+    {
+      "id": "isychos"
+    },
+    {
+      "id": "grigora",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Σιγά**, το μωρό κοιμάται!",
+      "de": "**Leise**, das Baby schläft!"
+    },
+    {
+      "el": "**Σιγά σιγά** μαθαίνω.",
+      "de": "**Nach und nach** lerne ich."
+    },
+    {
+      "el": "Οδήγα **σιγά**!",
+      "de": "Fahr **langsam**!"
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "**Σιγά σιγά** hörst du in Griechenland ständig: „immer mit der Ruhe“."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🐢"
 }

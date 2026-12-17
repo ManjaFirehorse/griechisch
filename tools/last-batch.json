@@ -1,1833 +1,1665 @@
 {
  "words": [
   {
-   "greek": "ξέρω",
+   "greek": "κλειδώνω",
    "article": "",
    "pos": "Verb",
-   "german": "wissen; kennen; können",
+   "german": "abschließen, zuschließen",
    "picture": {
-    "emoji": "🧠"
+    "emoji": "🔐"
+   },
+   "parts": [
+    {
+     "greek": "κλειδί",
+     "article": "το",
+     "german": "der Schlüssel"
+    }
+   ],
+   "sentences": [
+    {
+     "el": "**Κλειδώνω** την πόρτα.",
+     "de": "Ich **schließe** die Tür **ab**."
+    },
+    {
+     "el": "**Κλείδωσες** το αυτοκίνητο;",
+     "de": "Hast du das Auto **abgeschlossen**?"
+    },
+    {
+     "el": "Το βράδυ **κλειδώνουμε** πάντα.",
+     "de": "Abends **schließen** wir immer **ab**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "κλείνω",
+     "german": ""
+    },
+    {
+     "greek": "κλειδί",
+     "article": "το",
+     "german": "der Schlüssel"
+    },
+    {
+     "greek": "ξεκλειδώνω",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "κλειδων-",
+     "einmal": "κλειδωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: κλειδώνω → κλ**εί**δωσα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "κλειδώνω",
+       "κλειδώνεις",
+       "κλειδώνει",
+       "κλειδώνουμε",
+       "κλειδώνετε",
+       "κλειδώνουν"
+      ],
+      "ich": "ich schließe ab",
+      "el": "**Κλειδώνω** την πόρτα.",
+      "de": "Ich **schließe** die Tür **ab**."
+     },
+     "imperfekt": {
+      "forms": [
+       "κλείδωνα",
+       "κλείδωνες",
+       "κλείδωνε",
+       "κλειδώναμε",
+       "κλειδώνατε",
+       "κλείδωναν"
+      ],
+      "ich": "ich schloss ab (gerade / oft)",
+      "el": "Παλιά δεν **κλείδωνα** ποτέ.",
+      "de": "Früher **schloss** ich nie **ab**."
+     },
+     "aorist": {
+      "forms": [
+       "κλείδωσα",
+       "κλείδωσες",
+       "κλείδωσε",
+       "κλειδώσαμε",
+       "κλειδώσατε",
+       "κλείδωσαν"
+      ],
+      "ich": "ich schloss ab (einmal)",
+      "el": "**Κλείδωσα** και έφυγα.",
+      "de": "Ich **habe abgeschlossen** und bin gegangen."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα κλειδώνω",
+       "θα κλειδώνεις",
+       "θα κλειδώνει",
+       "θα κλειδώνουμε",
+       "θα κλειδώνετε",
+       "θα κλειδώνουν"
+      ],
+      "ich": "ich werde (oft) abschließen",
+      "el": "Από τώρα **θα κλειδώνω** πάντα.",
+      "de": "Ab jetzt **werde** ich immer **abschließen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα κλειδώσω",
+       "θα κλειδώσεις",
+       "θα κλειδώσει",
+       "θα κλειδώσουμε",
+       "θα κλειδώσετε",
+       "θα κλειδώσουν"
+      ],
+      "ich": "ich werde abschließen",
+      "el": "**Θα κλειδώσω** το παράθυρο.",
+      "de": "Ich **werde** das Fenster **zuschließen**."
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "μαλώνω",
+   "article": "",
+   "pos": "Verb",
+   "german": "streiten; schimpfen",
+   "picture": {
+    "emoji": "😤"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Δεν **ξέρω**.",
-     "de": "Ich **weiß** es nicht."
+     "el": "Δεν θέλω να **μαλώνουμε**.",
+     "de": "Ich will nicht, dass wir **streiten**."
     },
     {
-     "el": "**Ξέρεις** τη Μαρία;",
-     "de": "**Kennst** du Maria?"
+     "el": "Τα αδέλφια **μαλώνουν** συνέχεια.",
+     "de": "Die Geschwister **streiten** ständig."
     },
     {
-     "el": "**Ξέρεις** να κολυμπάς;",
-     "de": "**Kannst** du schwimmen?"
+     "el": "Η μαμά με **μάλωσε**.",
+     "de": "Mama hat mit mir **geschimpft**."
     }
    ],
    "synonyms": [
+    {
+     "greek": "καβγάς",
+     "article": "ο",
+     "german": ""
+    },
+    {
+     "greek": "φωνάζω",
+     "german": ""
+    },
+    {
+     "greek": "συμφωνώ",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "μαλων-",
+     "einmal": "μαλωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: μαλώνω → μ**ά**λωσα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "μαλώνω",
+       "μαλώνεις",
+       "μαλώνει",
+       "μαλώνουμε",
+       "μαλώνετε",
+       "μαλώνουν"
+      ],
+      "ich": "ich streite",
+      "el": "Δεν θέλω να **μαλώνουμε**.",
+      "de": "Ich will nicht, dass wir **streiten**."
+     },
+     "imperfekt": {
+      "forms": [
+       "μάλωνα",
+       "μάλωνες",
+       "μάλωνε",
+       "μαλώναμε",
+       "μαλώνατε",
+       "μάλωναν"
+      ],
+      "ich": "ich stritt (gerade / oft)",
+      "el": "Μικροί **μαλώναμε** για τα παιχνίδια.",
+      "de": "Als Kinder **stritten** wir um die Spielsachen."
+     },
+     "aorist": {
+      "forms": [
+       "μάλωσα",
+       "μάλωσες",
+       "μάλωσε",
+       "μαλώσαμε",
+       "μαλώσατε",
+       "μάλωσαν"
+      ],
+      "ich": "ich stritt (einmal)",
+      "el": "Χθες **μάλωσα** με τον φίλο μου.",
+      "de": "Gestern **habe** ich mich mit meinem Freund **gestritten**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα μαλώνω",
+       "θα μαλώνεις",
+       "θα μαλώνει",
+       "θα μαλώνουμε",
+       "θα μαλώνετε",
+       "θα μαλώνουν"
+      ],
+      "ich": "ich werde (oft) streiten",
+      "el": "Δεν **θα μαλώνω** πια μαζί σου.",
+      "de": "Ich **werde** nicht mehr mit dir **streiten**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα μαλώσω",
+       "θα μαλώσεις",
+       "θα μαλώσει",
+       "θα μαλώσουμε",
+       "θα μαλώσετε",
+       "θα μαλώσουν"
+      ],
+      "ich": "ich werde streiten",
+      "el": "**Θα μαλώσει** ο μπαμπάς!",
+      "de": "Papa **wird schimpfen**!"
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "νιώθω",
+   "article": "",
+   "pos": "Verb",
+   "german": "fühlen, sich fühlen",
+   "picture": {
+    "emoji": "💓"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Νιώθω** καλά σήμερα.",
+     "de": "Ich **fühle** mich heute gut."
+    },
+    {
+     "el": "Πώς **νιώθεις**;",
+     "de": "Wie **fühlst** du dich?"
+    },
+    {
+     "el": "**Νιώθω** κούραση.",
+     "de": "Ich **fühle** mich müde."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "αισθάνομαι",
+     "german": ""
+    },
+    {
+     "greek": "συναίσθημα",
+     "article": "το",
+     "german": ""
+    },
     {
      "greek": "καταλαβαίνω",
      "german": ""
-    },
-    {
-     "greek": "μαθαίνω",
-     "german": ""
-    },
-    {
-     "greek": "αγνοώ",
-     "german": "nicht wissen",
-     "note": "Gegenteil"
     }
    ],
    "verb": {
     "stems": {
-     "dauer": "ξερ-",
-     "einmal": "ξερ- (ήξερ-)"
+     "dauer": "νιωθ-",
+     "einmal": "νιωσ-"
     },
-    "tip": "Besonders: ξέρω hat nur **einen** Stamm (wie έχω). Vergangenheit immer **ήξερα**, Zukunft immer **θα ξέρω**.",
+    "tip": "**-θ-** wird **-σ-**: νιώθω → **έ**νιωσα. Bedeutet dasselbe wie αισθάνομαι, ist aber kürzer und lockerer.",
     "tenses": {
      "praesens": {
       "forms": [
-       "ξέρω",
-       "ξέρεις",
-       "ξέρει",
-       "ξέρουμε",
-       "ξέρετε",
-       "ξέρουν"
+       "νιώθω",
+       "νιώθεις",
+       "νιώθει",
+       "νιώθουμε",
+       "νιώθετε",
+       "νιώθουν"
       ],
-      "ich": "ich weiß",
-      "el": "Δεν **ξέρω**.",
-      "de": "Ich **weiß** es nicht."
+      "ich": "ich fühle",
+      "el": "**Νιώθω** καλά σήμερα.",
+      "de": "Ich **fühle** mich heute gut."
      },
      "imperfekt": {
       "forms": [
-       "ήξερα",
-       "ήξερες",
-       "ήξερε",
-       "ξέραμε",
-       "ξέρατε",
-       "ήξεραν"
+       "ένιωθα",
+       "ένιωθες",
+       "ένιωθε",
+       "νιώθαμε",
+       "νιώθατε",
+       "ένιωθαν"
       ],
-      "ich": "ich wusste (gerade / oft)",
-      "el": "Δεν **ήξερα** ότι είσαι εδώ.",
-      "de": "Ich **wusste** nicht, dass du hier bist."
+      "ich": "ich fühlte (gerade / oft)",
+      "el": "Εκεί **ένιωθα** σαν στο σπίτι μου.",
+      "de": "Dort **fühlte** ich mich wie zu Hause."
      },
      "aorist": {
       "forms": [
-       "ήξερα",
-       "ήξερες",
-       "ήξερε",
-       "ξέραμε",
-       "ξέρατε",
-       "ήξεραν"
+       "ένιωσα",
+       "ένιωσες",
+       "ένιωσε",
+       "νιώσαμε",
+       "νιώσατε",
+       "ένιωσαν"
       ],
-      "ich": "ich wusste (einmal)",
-      "el": "Τότε δεν το **ήξερα** ακόμα.",
-      "de": "Damals **wusste** ich es noch nicht."
+      "ich": "ich fühlte (einmal)",
+      "el": "**Ένιωσα** μεγάλη χαρά.",
+      "de": "Ich **habe** große Freude **gefühlt**."
      },
      "futur_dauer": {
       "forms": [
-       "θα ξέρω",
-       "θα ξέρεις",
-       "θα ξέρει",
-       "θα ξέρουμε",
-       "θα ξέρετε",
-       "θα ξέρουν"
+       "θα νιώθω",
+       "θα νιώθεις",
+       "θα νιώθει",
+       "θα νιώθουμε",
+       "θα νιώθετε",
+       "θα νιώθουν"
       ],
-      "ich": "ich werde (oft) wissen",
-      "el": "Αύριο **θα ξέρω** περισσότερα.",
-      "de": "Morgen **werde** ich mehr **wissen**."
+      "ich": "ich werde (oft) fühlen",
+      "el": "Με σένα **θα νιώθω** πάντα ασφαλής.",
+      "de": "Bei dir **werde** ich mich immer sicher **fühlen**."
      },
      "futur_einmal": {
       "forms": [
-       "θα ξέρω",
-       "θα ξέρεις",
-       "θα ξέρει",
-       "θα ξέρουμε",
-       "θα ξέρετε",
-       "θα ξέρουν"
+       "θα νιώσω",
+       "θα νιώσεις",
+       "θα νιώσει",
+       "θα νιώσουμε",
+       "θα νιώσετε",
+       "θα νιώσουν"
       ],
-      "ich": "ich werde wissen",
-      "el": "Σε μία ώρα **θα ξέρουμε**.",
-      "de": "In einer Stunde **werden** wir es **wissen**."
+      "ich": "ich werde fühlen",
+      "el": "Μετά το μπάνιο **θα νιώσεις** καλύτερα.",
+      "de": "Nach dem Baden **wirst** du dich besser **fühlen**."
      }
     }
    },
    "source": "verwandt"
   },
   {
-   "greek": "στέλνω",
+   "greek": "κατεβαίνω",
    "article": "",
    "pos": "Verb",
-   "german": "schicken, senden",
+   "german": "hinuntergehen, aussteigen",
    "picture": {
-    "emoji": "📤"
+    "emoji": "⬇️"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "**Στέλνω** ένα μήνυμα.",
-     "de": "Ich **schicke** eine Nachricht."
+     "el": "**Κατεβαίνω** τη σκάλα.",
+     "de": "Ich **gehe** die Treppe **hinunter**."
     },
     {
-     "el": "Μου **στέλνεις** τη διεύθυνση;",
-     "de": "**Schickst** du mir die Adresse?"
+     "el": "Πού **κατεβαίνετε**;",
+     "de": "Wo **steigen** Sie **aus**?"
     },
     {
-     "el": "Η μαμά **στέλνει** δέματα στη Γερμανία.",
-     "de": "Mama **schickt** Pakete nach Deutschland."
+     "el": "Οι τιμές **κατεβαίνουν**.",
+     "de": "Die Preise **sinken**."
     }
    ],
    "synonyms": [
     {
-     "greek": "δέμα",
-     "article": "το",
+     "greek": "πέφτω",
      "german": ""
     },
     {
-     "greek": "μήνυμα",
-     "article": "το",
-     "german": ""
+     "greek": "σκάλα",
+     "article": "η",
+     "german": "die Treppe; die Leiter"
     },
     {
-     "greek": "παίρνω",
+     "greek": "ανεβαίνω",
      "german": "",
      "note": "Gegenteil"
     }
    ],
    "verb": {
     "stems": {
-     "dauer": "στελν-",
-     "einmal": "στειλ-"
+     "dauer": "κατεβαιν-",
+     "einmal": "κατεβηκ- / κατεβ-"
     },
-    "tip": "Das **-ν-** fällt weg, dafür kommt ein **ι**: στέλνω → **έ**στειλα, θα στ**εί**λω.",
+    "tip": "Unregelmäßig (wie ανεβαίνω): κατεβαίνω → κατ**έ**βηκα, θα κατ**έ**βω.",
     "tenses": {
      "praesens": {
       "forms": [
-       "στέλνω",
-       "στέλνεις",
-       "στέλνει",
-       "στέλνουμε",
-       "στέλνετε",
-       "στέλνουν"
+       "κατεβαίνω",
+       "κατεβαίνεις",
+       "κατεβαίνει",
+       "κατεβαίνουμε",
+       "κατεβαίνετε",
+       "κατεβαίνουν"
       ],
-      "ich": "ich schicke",
-      "el": "**Στέλνω** ένα μήνυμα.",
-      "de": "Ich **schicke** eine Nachricht."
+      "ich": "ich gehe hinunter",
+      "el": "**Κατεβαίνω** τη σκάλα.",
+      "de": "Ich **gehe** die Treppe **hinunter**."
      },
      "imperfekt": {
       "forms": [
-       "έστελνα",
-       "έστελνες",
-       "έστελνε",
-       "στέλναμε",
-       "στέλνατε",
-       "έστελναν"
+       "κατέβαινα",
+       "κατέβαινες",
+       "κατέβαινε",
+       "κατεβαίναμε",
+       "κατεβαίνατε",
+       "κατέβαιναν"
       ],
-      "ich": "ich schickte (gerade / oft)",
-      "el": "Κάθε μέρα σου **έστελνα** γράμματα.",
-      "de": "Jeden Tag **schickte** ich dir Briefe."
+      "ich": "ich ging hinunter (gerade / oft)",
+      "el": "**Κατέβαινα** τη σκάλα όταν χτύπησε το τηλέφωνο.",
+      "de": "Ich **ging** gerade die Treppe **hinunter**, als das Telefon klingelte."
      },
      "aorist": {
       "forms": [
-       "έστειλα",
-       "έστειλες",
-       "έστειλε",
-       "στείλαμε",
-       "στείλατε",
-       "έστειλαν"
+       "κατέβηκα",
+       "κατέβηκες",
+       "κατέβηκε",
+       "κατεβήκαμε",
+       "κατεβήκατε",
+       "κατέβηκαν"
       ],
-      "ich": "ich schickte (einmal)",
-      "el": "Σου **έστειλα** μια φωτογραφία.",
-      "de": "Ich **habe** dir ein Foto **geschickt**."
+      "ich": "ich ging hinunter (einmal)",
+      "el": "**Κατέβηκα** στην επόμενη στάση.",
+      "de": "Ich **bin** an der nächsten Haltestelle **ausgestiegen**."
      },
      "futur_dauer": {
       "forms": [
-       "θα στέλνω",
-       "θα στέλνεις",
-       "θα στέλνει",
-       "θα στέλνουμε",
-       "θα στέλνετε",
-       "θα στέλνουν"
+       "θα κατεβαίνω",
+       "θα κατεβαίνεις",
+       "θα κατεβαίνει",
+       "θα κατεβαίνουμε",
+       "θα κατεβαίνετε",
+       "θα κατεβαίνουν"
       ],
-      "ich": "ich werde (oft) schicken",
-      "el": "**Θα** σου **στέλνω** μήνυμα κάθε βράδυ.",
-      "de": "Ich **werde** dir jeden Abend eine Nachricht **schicken**."
+      "ich": "ich werde (oft) hinuntergehen",
+      "el": "**Θα κατεβαίνω** στην παραλία κάθε πρωί.",
+      "de": "Ich **werde** jeden Morgen zum Strand **hinuntergehen**."
      },
      "futur_einmal": {
       "forms": [
-       "θα στείλω",
-       "θα στείλεις",
-       "θα στείλει",
-       "θα στείλουμε",
-       "θα στείλετε",
-       "θα στείλουν"
+       "θα κατέβω",
+       "θα κατέβεις",
+       "θα κατέβει",
+       "θα κατέβουμε",
+       "θα κατέβετε",
+       "θα κατέβουν"
       ],
-      "ich": "ich werde schicken",
-      "el": "**Θα** σου **στείλω** το βιβλίο.",
-      "de": "Ich **werde** dir das Buch **schicken**."
+      "ich": "ich werde hinuntergehen",
+      "el": "**Θα κατέβω** σε δύο λεπτά.",
+      "de": "Ich **komme** in zwei Minuten **runter**."
      }
     }
    },
    "source": "verwandt"
   },
   {
-   "greek": "φτιάχνω",
+   "greek": "σπάω",
    "article": "",
    "pos": "Verb",
-   "german": "machen, herstellen; reparieren",
+   "german": "zerbrechen, kaputt machen",
    "picture": {
-    "emoji": "🛠️"
+    "emoji": "💥"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "**Φτιάχνω** καφέ.",
-     "de": "Ich **mache** Kaffee."
+     "el": "**Σπάω** πάντα τα ποτήρια!",
+     "de": "Ich **zerbreche** immer die Gläser!"
     },
     {
-     "el": "Μπορείς να **φτιάξεις** το ποδήλατο;",
-     "de": "Kannst du das Fahrrad **reparieren**?"
+     "el": "**Έσπασε** το τζάμι.",
+     "de": "Die Scheibe ist **zerbrochen**."
     },
     {
-     "el": "Η γιαγιά **φτιάχνει** πίτα.",
-     "de": "Oma **macht** Pita."
+     "el": "Προσοχή, θα το **σπάσεις**!",
+     "de": "Vorsicht, du **machst** es **kaputt**!"
     }
    ],
    "synonyms": [
-    {
-     "greek": "κάνω",
-     "german": "machen, tun"
-    },
-    {
-     "greek": "ετοιμάζω",
-     "german": ""
-    },
     {
      "greek": "χαλάω",
-     "german": "",
-     "note": "Gegenteil"
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "φτιαχν-",
-     "einmal": "φτιαξ-"
-    },
-    "tip": "**-χν-** wird **-ξ-**: φτιάχνω → **έ**φτιαξα, θα φτι**ά**ξω.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "φτιάχνω",
-       "φτιάχνεις",
-       "φτιάχνει",
-       "φτιάχνουμε",
-       "φτιάχνετε",
-       "φτιάχνουν"
-      ],
-      "ich": "ich mache",
-      "el": "**Φτιάχνω** καφέ.",
-      "de": "Ich **mache** Kaffee."
-     },
-     "imperfekt": {
-      "forms": [
-       "έφτιαχνα",
-       "έφτιαχνες",
-       "έφτιαχνε",
-       "φτιάχναμε",
-       "φτιάχνατε",
-       "έφτιαχναν"
-      ],
-      "ich": "ich machte (gerade / oft)",
-      "el": "Μικρή **έφτιαχνα** κουλουράκια με τη μαμά.",
-      "de": "Als Kind **machte** ich mit Mama Plätzchen."
-     },
-     "aorist": {
-      "forms": [
-       "έφτιαξα",
-       "έφτιαξες",
-       "έφτιαξε",
-       "φτιάξαμε",
-       "φτιάξατε",
-       "έφτιαξαν"
-      ],
-      "ich": "ich machte (einmal)",
-      "el": "**Έφτιαξα** μια σαλάτα.",
-      "de": "Ich **habe** einen Salat **gemacht**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα φτιάχνω",
-       "θα φτιάχνεις",
-       "θα φτιάχνει",
-       "θα φτιάχνουμε",
-       "θα φτιάχνετε",
-       "θα φτιάχνουν"
-      ],
-      "ich": "ich werde (oft) machen",
-      "el": "**Θα φτιάχνω** πρωινό κάθε μέρα.",
-      "de": "Ich **werde** jeden Tag Frühstück **machen**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα φτιάξω",
-       "θα φτιάξεις",
-       "θα φτιάξει",
-       "θα φτιάξουμε",
-       "θα φτιάξετε",
-       "θα φτιάξουν"
-      ],
-      "ich": "ich werde machen",
-      "el": "**Θα φτιάξω** τη λάμπα.",
-      "de": "Ich **werde** die Lampe **reparieren**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "περιμένω",
-   "article": "",
-   "pos": "Verb",
-   "german": "warten, erwarten",
-   "picture": {
-    "emoji": "⏳"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Περιμένω** το λεωφορείο.",
-     "de": "Ich **warte** auf den Bus."
-    },
-    {
-     "el": "**Περίμενε** λίγο!",
-     "de": "**Warte** kurz!"
-    },
-    {
-     "el": "**Περιμένουμε** μωρό!",
-     "de": "Wir **erwarten** ein Baby!"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μένω",
      "german": ""
     },
     {
-     "greek": "αργώ",
-     "german": ""
-    },
-    {
-     "greek": "φεύγω",
-     "german": "",
-     "note": "Gegenteil"
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "περιμεν-",
-     "einmal": "περιμεν-"
-    },
-    "tip": "Besonders: Nur **ein** Stamm. Vergangenheit immer **περίμενα**, Zukunft immer **θα περιμένω**.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "περιμένω",
-       "περιμένεις",
-       "περιμένει",
-       "περιμένουμε",
-       "περιμένετε",
-       "περιμένουν"
-      ],
-      "ich": "ich warte",
-      "el": "**Περιμένω** το λεωφορείο.",
-      "de": "Ich **warte** auf den Bus."
-     },
-     "imperfekt": {
-      "forms": [
-       "περίμενα",
-       "περίμενες",
-       "περίμενε",
-       "περιμέναμε",
-       "περιμένατε",
-       "περίμεναν"
-      ],
-      "ich": "ich wartete (gerade / oft)",
-      "el": "Σε **περίμενα** όλη τη νύχτα.",
-      "de": "Ich **habe** die ganze Nacht auf dich **gewartet**."
-     },
-     "aorist": {
-      "forms": [
-       "περίμενα",
-       "περίμενες",
-       "περίμενε",
-       "περιμέναμε",
-       "περιμένατε",
-       "περίμεναν"
-      ],
-      "ich": "ich wartete (einmal)",
-      "el": "**Περίμενα** μία ώρα στη στάση.",
-      "de": "Ich **habe** eine Stunde an der Haltestelle **gewartet**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα περιμένω",
-       "θα περιμένεις",
-       "θα περιμένει",
-       "θα περιμένουμε",
-       "θα περιμένετε",
-       "θα περιμένουν"
-      ],
-      "ich": "ich werde (oft) warten",
-      "el": "**Θα** σε **περιμένω** κάθε μέρα στο καφέ.",
-      "de": "Ich **werde** jeden Tag im Café auf dich **warten**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα περιμένω",
-       "θα περιμένεις",
-       "θα περιμένει",
-       "θα περιμένουμε",
-       "θα περιμένετε",
-       "θα περιμένουν"
-      ],
-      "ich": "ich werde warten",
-      "el": "**Θα** σε **περιμένω** στην είσοδο.",
-      "de": "Ich **werde** am Eingang auf dich **warten**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "αγοράζω",
-   "article": "",
-   "pos": "Verb",
-   "german": "kaufen",
-   "picture": {
-    "emoji": "🛒",
-    "wiki": "Shopping"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Αγοράζω** ψωμί κάθε πρωί.",
-     "de": "Ich **kaufe** jeden Morgen Brot."
-    },
-    {
-     "el": "Τι **αγόρασες**;",
-     "de": "Was **hast** du **gekauft**?"
-    },
-    {
-     "el": "Θέλω να **αγοράσω** ένα δώρο.",
-     "de": "Ich möchte ein Geschenk **kaufen**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μαγαζί",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "πληρώνω",
-     "german": "bezahlen"
-    },
-    {
-     "greek": "πουλάω",
-     "german": "verkaufen",
-     "note": "Gegenteil"
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "Die **Agora** war der Marktplatz im alten Athen."
-   },
-   "verb": {
-    "stems": {
-     "dauer": "αγοραζ-",
-     "einmal": "αγορασ-"
-    },
-    "tip": "**-ζ-** wird **-σ-**: αγοράζω → αγ**ό**ρασα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "αγοράζω",
-       "αγοράζεις",
-       "αγοράζει",
-       "αγοράζουμε",
-       "αγοράζετε",
-       "αγοράζουν"
-      ],
-      "ich": "ich kaufe",
-      "el": "**Αγοράζω** ψωμί κάθε πρωί.",
-      "de": "Ich **kaufe** jeden Morgen Brot."
-     },
-     "imperfekt": {
-      "forms": [
-       "αγόραζα",
-       "αγόραζες",
-       "αγόραζε",
-       "αγοράζαμε",
-       "αγοράζατε",
-       "αγόραζαν"
-      ],
-      "ich": "ich kaufte (gerade / oft)",
-      "el": "Παλιά **αγόραζα** πολλά βιβλία.",
-      "de": "Früher **kaufte** ich viele Bücher."
-     },
-     "aorist": {
-      "forms": [
-       "αγόρασα",
-       "αγόρασες",
-       "αγόρασε",
-       "αγοράσαμε",
-       "αγοράσατε",
-       "αγόρασαν"
-      ],
-      "ich": "ich kaufte (einmal)",
-      "el": "**Αγόρασα** καινούργια παπούτσια.",
-      "de": "Ich **habe** neue Schuhe **gekauft**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα αγοράζω",
-       "θα αγοράζεις",
-       "θα αγοράζει",
-       "θα αγοράζουμε",
-       "θα αγοράζετε",
-       "θα αγοράζουν"
-      ],
-      "ich": "ich werde (oft) kaufen",
-      "el": "**Θα αγοράζω** φρούτα από τη λαϊκή.",
-      "de": "Ich **werde** Obst auf dem Markt **kaufen**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα αγοράσω",
-       "θα αγοράσεις",
-       "θα αγοράσει",
-       "θα αγοράσουμε",
-       "θα αγοράσετε",
-       "θα αγοράσουν"
-      ],
-      "ich": "ich werde kaufen",
-      "el": "**Θα αγοράσω** εισιτήρια.",
-      "de": "Ich **werde** Tickets **kaufen**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "αγαπάω",
-   "article": "",
-   "pos": "Verb",
-   "german": "lieben",
-   "picture": {
-    "emoji": "❤️"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Σ' **αγαπάω**.",
-     "de": "Ich **liebe** dich."
-    },
-    {
-     "el": "**Αγαπάω** τη θάλασσα.",
-     "de": "Ich **liebe** das Meer."
-    },
-    {
-     "el": "Τα παιδιά **αγαπάνε** τα ζώα.",
-     "de": "Kinder **lieben** Tiere."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "αγάπη",
-     "article": "η",
-     "german": "die Liebe"
-    },
-    {
-     "greek": "μου αρέσει",
-     "german": ""
-    },
-    {
-     "greek": "μισώ",
-     "german": "hassen",
-     "note": "Gegenteil"
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "αγαπα-",
-     "einmal": "αγαπησ-"
-    },
-    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): αγαπάω → αγ**ά**πησα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "αγαπάω",
-       "αγαπάς",
-       "αγαπάει",
-       "αγαπάμε",
-       "αγαπάτε",
-       "αγαπάνε"
-      ],
-      "ich": "ich liebe",
-      "el": "Σ' **αγαπάω**.",
-      "de": "Ich **liebe** dich."
-     },
-     "imperfekt": {
-      "forms": [
-       "αγαπούσα",
-       "αγαπούσες",
-       "αγαπούσε",
-       "αγαπούσαμε",
-       "αγαπούσατε",
-       "αγαπούσαν"
-      ],
-      "ich": "ich liebte (gerade / oft)",
-      "el": "Τον **αγαπούσα** πολύ.",
-      "de": "Ich **liebte** ihn sehr."
-     },
-     "aorist": {
-      "forms": [
-       "αγάπησα",
-       "αγάπησες",
-       "αγάπησε",
-       "αγαπήσαμε",
-       "αγαπήσατε",
-       "αγάπησαν"
-      ],
-      "ich": "ich liebte (einmal)",
-      "el": "**Αγάπησα** αυτή τη χώρα.",
-      "de": "Ich **habe** dieses Land **lieben gelernt**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα αγαπάω",
-       "θα αγαπάς",
-       "θα αγαπάει",
-       "θα αγαπάμε",
-       "θα αγαπάτε",
-       "θα αγαπάνε"
-      ],
-      "ich": "ich werde (oft) lieben",
-      "el": "Πάντα **θα** σ' **αγαπάω**.",
-      "de": "Ich **werde** dich immer **lieben**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα αγαπήσω",
-       "θα αγαπήσεις",
-       "θα αγαπήσει",
-       "θα αγαπήσουμε",
-       "θα αγαπήσετε",
-       "θα αγαπήσουν"
-      ],
-      "ich": "ich werde lieben",
-      "el": "**Θα αγαπήσεις** αυτό το νησί.",
-      "de": "Du **wirst** diese Insel **lieben**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "φοβάμαι",
-   "article": "",
-   "pos": "Verb",
-   "german": "Angst haben, sich fürchten",
-   "picture": {
-    "emoji": "😨"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Φοβάμαι** τα σκυλιά.",
-     "de": "Ich **habe Angst** vor Hunden."
-    },
-    {
-     "el": "Μη **φοβάσαι**!",
-     "de": "**Hab** keine **Angst**!"
-    },
-    {
-     "el": "**Φοβάται** το σκοτάδι.",
-     "de": "Er **hat Angst** vor der Dunkelheit."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "τρομάζω",
-     "german": ""
-    },
-    {
-     "greek": "φόβος",
-     "article": "ο",
-     "german": "die Angst"
-    },
-    {
-     "greek": "ήρεμος",
-     "german": "",
-     "note": "Gegenteil"
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "φόβος steckt in Arachno**phob**ie und allen **Phob**ien."
-   },
-   "verb": {
-    "stems": {
-     "dauer": "φοβ-",
-     "einmal": "φοβηθ-"
-    },
-    "tip": "Besondere Gruppe auf **-άμαι** (wie θυμάμαι). Aorist mit **-ηθηκα**: φοβ**ή**θηκα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "φοβάμαι",
-       "φοβάσαι",
-       "φοβάται",
-       "φοβόμαστε",
-       "φοβάστε",
-       "φοβούνται"
-      ],
-      "ich": "ich habe Angst",
-      "el": "**Φοβάμαι** τα σκυλιά.",
-      "de": "Ich **habe Angst** vor Hunden."
-     },
-     "imperfekt": {
-      "forms": [
-       "φοβόμουν",
-       "φοβόσουν",
-       "φοβόταν",
-       "φοβόμασταν",
-       "φοβόσασταν",
-       "φοβούνταν"
-      ],
-      "ich": "ich hatte Angst (gerade / oft)",
-      "el": "Μικρή **φοβόμουν** τη θάλασσα.",
-      "de": "Als Kind **hatte** ich **Angst** vor dem Meer."
-     },
-     "aorist": {
-      "forms": [
-       "φοβήθηκα",
-       "φοβήθηκες",
-       "φοβήθηκε",
-       "φοβηθήκαμε",
-       "φοβηθήκατε",
-       "φοβήθηκαν"
-      ],
-      "ich": "ich hatte Angst (einmal)",
-      "el": "**Φοβήθηκα** πολύ!",
-      "de": "Ich **hatte** große **Angst**!"
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα φοβάμαι",
-       "θα φοβάσαι",
-       "θα φοβάται",
-       "θα φοβόμαστε",
-       "θα φοβάστε",
-       "θα φοβούνται"
-      ],
-      "ich": "ich werde (oft) Angst haben",
-      "el": "Δεν **θα φοβάμαι** πια.",
-      "de": "Ich **werde** keine **Angst** mehr **haben**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα φοβηθώ",
-       "θα φοβηθείς",
-       "θα φοβηθεί",
-       "θα φοβηθούμε",
-       "θα φοβηθείτε",
-       "θα φοβηθούν"
-      ],
-      "ich": "ich werde Angst haben",
-      "el": "Μη **φοβηθείς**, είμαι εδώ.",
-      "de": "**Hab** keine **Angst**, ich bin da."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "νομίζω",
-   "article": "",
-   "pos": "Verb",
-   "german": "glauben, meinen, denken",
-   "picture": {
-    "emoji": "🤔"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Νομίζω** ότι βρέχει.",
-     "de": "Ich **glaube**, es regnet."
-    },
-    {
-     "el": "Τι **νομίζεις**;",
-     "de": "Was **meinst** du?"
-    },
-    {
-     "el": "**Νομίζω** πως ναι.",
-     "de": "Ich **denke** schon."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "πιστεύω",
-     "german": ""
-    },
-    {
-     "greek": "εννοώ",
-     "german": ""
-    },
-    {
-     "greek": "ξέρω",
-     "german": "wissen; kennen; können",
-     "article": ""
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "νομιζ-",
-     "einmal": "νομισ-"
-    },
-    "tip": "**-ζ-** wird **-σ-**: νομίζω → ν**ό**μισα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "νομίζω",
-       "νομίζεις",
-       "νομίζει",
-       "νομίζουμε",
-       "νομίζετε",
-       "νομίζουν"
-      ],
-      "ich": "ich glaube",
-      "el": "**Νομίζω** ότι βρέχει.",
-      "de": "Ich **glaube**, es regnet."
-     },
-     "imperfekt": {
-      "forms": [
-       "νόμιζα",
-       "νόμιζες",
-       "νόμιζε",
-       "νομίζαμε",
-       "νομίζατε",
-       "νόμιζαν"
-      ],
-      "ich": "ich glaubte (gerade / oft)",
-      "el": "**Νόμιζα** ότι ήσουν άρρωστη.",
-      "de": "Ich **dachte**, du wärst krank."
-     },
-     "aorist": {
-      "forms": [
-       "νόμισα",
-       "νόμισες",
-       "νόμισε",
-       "νομίσαμε",
-       "νομίσατε",
-       "νόμισαν"
-      ],
-      "ich": "ich glaubte (einmal)",
-      "el": "**Νόμισα** ότι ήταν ο Γιάννης.",
-      "de": "Ich **dachte**, es wäre Giannis."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα νομίζω",
-       "θα νομίζεις",
-       "θα νομίζει",
-       "θα νομίζουμε",
-       "θα νομίζετε",
-       "θα νομίζουν"
-      ],
-      "ich": "ich werde (oft) glauben",
-      "el": "**Θα νομίζουν** ότι είμαι Ελληνίδα!",
-      "de": "Sie **werden glauben**, dass ich Griechin bin!"
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα νομίσω",
-       "θα νομίσεις",
-       "θα νομίσει",
-       "θα νομίσουμε",
-       "θα νομίσετε",
-       "θα νομίσουν"
-      ],
-      "ich": "ich werde glauben",
-      "el": "Θα **νομίσει** ότι δεν θέλω.",
-      "de": "Er **wird denken**, dass ich nicht will."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "μαγειρεύω",
-   "article": "",
-   "pos": "Verb",
-   "german": "kochen",
-   "picture": {
-    "emoji": "👩‍🍳",
-    "wiki": "Cooking"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Μαγειρεύω** κάθε βράδυ.",
-     "de": "Ich **koche** jeden Abend."
-    },
-    {
-     "el": "Τι **μαγειρεύεις** σήμερα;",
-     "de": "Was **kochst** du heute?"
-    },
-    {
-     "el": "Ο παππούς **μαγειρεύει** πολύ καλά.",
-     "de": "Opa **kocht** sehr gut."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "φαγητό",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "ετοιμάζω",
+     "greek": "πέφτω",
      "german": ""
     },
     {
      "greek": "φτιάχνω",
-     "german": "machen, herstellen; reparieren",
-     "article": ""
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "μαγειρευ-",
-     "einmal": "μαγειρεψ-"
-    },
-    "tip": "**-ευ-** wird **-εψ-**: μαγειρεύω → μαγ**εί**ρεψα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "μαγειρεύω",
-       "μαγειρεύεις",
-       "μαγειρεύει",
-       "μαγειρεύουμε",
-       "μαγειρεύετε",
-       "μαγειρεύουν"
-      ],
-      "ich": "ich koche",
-      "el": "**Μαγειρεύω** κάθε βράδυ.",
-      "de": "Ich **koche** jeden Abend."
-     },
-     "imperfekt": {
-      "forms": [
-       "μαγείρευα",
-       "μαγείρευες",
-       "μαγείρευε",
-       "μαγειρεύαμε",
-       "μαγειρεύατε",
-       "μαγείρευαν"
-      ],
-      "ich": "ich kochte (gerade / oft)",
-      "el": "Παλιά **μαγείρευα** μόνο ζυμαρικά.",
-      "de": "Früher **kochte** ich nur Nudeln."
-     },
-     "aorist": {
-      "forms": [
-       "μαγείρεψα",
-       "μαγείρεψες",
-       "μαγείρεψε",
-       "μαγειρέψαμε",
-       "μαγειρέψατε",
-       "μαγείρεψαν"
-      ],
-      "ich": "ich kochte (einmal)",
-      "el": "Χθες **μαγείρεψα** φασολάδα.",
-      "de": "Gestern **habe** ich Bohnensuppe **gekocht**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα μαγειρεύω",
-       "θα μαγειρεύεις",
-       "θα μαγειρεύει",
-       "θα μαγειρεύουμε",
-       "θα μαγειρεύετε",
-       "θα μαγειρεύουν"
-      ],
-      "ich": "ich werde (oft) kochen",
-      "el": "**Θα μαγειρεύω** ελληνικά φαγητά.",
-      "de": "Ich **werde** griechische Gerichte **kochen**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα μαγειρέψω",
-       "θα μαγειρέψεις",
-       "θα μαγειρέψει",
-       "θα μαγειρέψουμε",
-       "θα μαγειρέψετε",
-       "θα μαγειρέψουν"
-      ],
-      "ich": "ich werde kochen",
-      "el": "Απόψε **θα μαγειρέψω** εγώ.",
-      "de": "Heute Abend **werde** ich **kochen**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "πλένω",
-   "article": "",
-   "pos": "Verb",
-   "german": "waschen, spülen",
-   "picture": {
-    "emoji": "🧼"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Πλένω** τα πιάτα.",
-     "de": "Ich **spüle** das Geschirr."
-    },
-    {
-     "el": "**Πλένεις** τα ρούχα σήμερα;",
-     "de": "**Wäschst** du heute die Wäsche?"
-    },
-    {
-     "el": "**Πλένει** τα χέρια του.",
-     "de": "Er **wäscht** sich die Hände."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "καθαρίζω",
-     "german": ""
-    },
-    {
-     "greek": "νερό",
-     "article": "το",
-     "german": "das Wasser"
-    },
-    {
-     "greek": "λερώνω",
-     "german": "schmutzig machen",
-     "note": "Gegenteil"
-    }
-   ],
-   "verb": {
-    "stems": {
-     "dauer": "πλεν-",
-     "einmal": "πλυν-"
-    },
-    "tip": "Unregelmäßig: **-ε-** wird **-υ-**: πλένω → **έ**πλυνα, θα πλ**ύ**νω.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "πλένω",
-       "πλένεις",
-       "πλένει",
-       "πλένουμε",
-       "πλένετε",
-       "πλένουν"
-      ],
-      "ich": "ich wasche",
-      "el": "**Πλένω** τα πιάτα.",
-      "de": "Ich **spüle** das Geschirr."
-     },
-     "imperfekt": {
-      "forms": [
-       "έπλενα",
-       "έπλενες",
-       "έπλενε",
-       "πλέναμε",
-       "πλένατε",
-       "έπλεναν"
-      ],
-      "ich": "ich wusch (gerade / oft)",
-      "el": "Κάθε βράδυ **έπλενα** τα πιάτα.",
-      "de": "Jeden Abend **spülte** ich das Geschirr."
-     },
-     "aorist": {
-      "forms": [
-       "έπλυνα",
-       "έπλυνες",
-       "έπλυνε",
-       "πλύναμε",
-       "πλύνατε",
-       "έπλυναν"
-      ],
-      "ich": "ich wusch (einmal)",
-      "el": "**Έπλυνα** το αυτοκίνητο.",
-      "de": "Ich **habe** das Auto **gewaschen**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα πλένω",
-       "θα πλένεις",
-       "θα πλένει",
-       "θα πλένουμε",
-       "θα πλένετε",
-       "θα πλένουν"
-      ],
-      "ich": "ich werde (oft) waschen",
-      "el": "**Θα πλένω** τα ρούχα το Σάββατο.",
-      "de": "Ich **werde** samstags die Wäsche **waschen**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα πλύνω",
-       "θα πλύνεις",
-       "θα πλύνει",
-       "θα πλύνουμε",
-       "θα πλύνετε",
-       "θα πλύνουν"
-      ],
-      "ich": "ich werde waschen",
-      "el": "**Θα πλύνω** τα ποτήρια.",
-      "de": "Ich **werde** die Gläser **spülen**."
-     }
-    }
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "χαίρομαι",
-   "article": "",
-   "pos": "Verb",
-   "german": "sich freuen",
-   "picture": {
-    "emoji": "😃"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Χαίρομαι** πολύ!",
-     "de": "Ich **freue** mich sehr!"
-    },
-    {
-     "el": "**Χαίρομαι** που σε βλέπω.",
-     "de": "Ich **freue** mich, dich zu sehen."
-    },
-    {
-     "el": "**Χάρηκα**!",
-     "de": "**Freut** mich! (beim Kennenlernen)"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "χαρούμενος",
-     "german": ""
-    },
-    {
-     "greek": "χαρά",
-     "article": "η",
-     "german": "die Freude"
-    },
-    {
-     "greek": "λυπάμαι",
      "german": "",
      "note": "Gegenteil"
     }
    ],
    "verb": {
     "stems": {
-     "dauer": "χαιρ-",
-     "einmal": "χαρ-"
+     "dauer": "σπα-",
+     "einmal": "σπασ-"
     },
-    "tip": "Unregelmäßig: χαίρομαι → **χάρηκα**, θα **χαρώ**. „Χάρηκα!“ sagt man, wenn man jemanden kennenlernt.",
+    "tip": "Das **-α-** bleibt: **-ασ-** (wie γελάω): σπάω → **έ**σπασα. Imperfekt mit **-γ-**: έσπαγα.",
     "tenses": {
      "praesens": {
       "forms": [
-       "χαίρομαι",
-       "χαίρεσαι",
-       "χαίρεται",
-       "χαιρόμαστε",
-       "χαίρεστε",
-       "χαίρονται"
+       "σπάω",
+       "σπάς",
+       "σπάει",
+       "σπάμε",
+       "σπάτε",
+       "σπάνε"
       ],
-      "ich": "ich freue mich",
-      "el": "**Χαίρομαι** πολύ!",
-      "de": "Ich **freue** mich sehr!"
+      "ich": "ich zerbreche",
+      "el": "**Σπάω** πάντα τα ποτήρια!",
+      "de": "Ich **zerbreche** immer die Gläser!"
      },
      "imperfekt": {
       "forms": [
-       "χαιρόμουν",
-       "χαιρόσουν",
-       "χαιρόταν",
-       "χαιρόμασταν",
-       "χαιρόσασταν",
-       "χαίρονταν"
+       "έσπαγα",
+       "έσπαγες",
+       "έσπαγε",
+       "σπάγαμε",
+       "σπάγατε",
+       "έσπαγαν"
       ],
-      "ich": "ich freute mich (gerade / oft)",
-      "el": "Πάντα **χαιρόμουν** όταν ερχόσουν.",
-      "de": "Ich **freute** mich immer, wenn du kamst."
+      "ich": "ich zerbrach (gerade / oft)",
+      "el": "Μικρή **έσπαγα** πολλά πράγματα.",
+      "de": "Als Kind **zerbrach** ich viele Sachen."
      },
      "aorist": {
       "forms": [
-       "χάρηκα",
-       "χάρηκες",
-       "χάρηκε",
-       "χαρήκαμε",
-       "χαρήκατε",
-       "χάρηκαν"
+       "έσπασα",
+       "έσπασες",
+       "έσπασε",
+       "σπάσαμε",
+       "σπάσατε",
+       "έσπασαν"
       ],
-      "ich": "ich freute mich (einmal)",
-      "el": "**Χάρηκα** πολύ για σένα.",
-      "de": "Ich **habe** mich sehr für dich **gefreut**."
+      "ich": "ich zerbrach (einmal)",
+      "el": "**Έσπασα** το πόδι μου.",
+      "de": "Ich **habe** mir das Bein **gebrochen**."
      },
      "futur_dauer": {
       "forms": [
-       "θα χαίρομαι",
-       "θα χαίρεσαι",
-       "θα χαίρεται",
-       "θα χαιρόμαστε",
-       "θα χαίρεστε",
-       "θα χαίρονται"
+       "θα σπάω",
+       "θα σπάς",
+       "θα σπάει",
+       "θα σπάμε",
+       "θα σπάτε",
+       "θα σπάνε"
       ],
-      "ich": "ich werde mich (oft) freuen",
-      "el": "**Θα χαίρομαι** κάθε φορά που θα σε βλέπω.",
-      "de": "Ich **werde** mich jedes Mal **freuen**, wenn ich dich sehe."
+      "ich": "ich werde (oft) zerbrechen",
+      "el": "Αν πέφτει, **θα σπάει**.",
+      "de": "Wenn es fällt, **wird** es jedes Mal **zerbrechen**."
      },
      "futur_einmal": {
       "forms": [
-       "θα χαρώ",
-       "θα χαρείς",
-       "θα χαρεί",
-       "θα χαρούμε",
-       "θα χαρείτε",
-       "θα χαρούν"
+       "θα σπάσω",
+       "θα σπάσεις",
+       "θα σπάσει",
+       "θα σπάσουμε",
+       "θα σπάσετε",
+       "θα σπάσουν"
       ],
-      "ich": "ich werde mich freuen",
-      "el": "**Θα χαρώ** πολύ αν έρθεις.",
-      "de": "Ich **werde** mich sehr **freuen**, wenn du kommst."
+      "ich": "ich werde zerbrechen",
+      "el": "**Θα σπάσω** τα αυγά για την ομελέτα.",
+      "de": "Ich **werde** die Eier für das Omelett **aufschlagen**."
      }
     }
    },
    "source": "verwandt"
   },
   {
-   "greek": "ευχαριστώ",
+   "greek": "αποφασίζω",
    "article": "",
    "pos": "Verb",
-   "german": "danken; ευχαριστώ = danke",
+   "german": "entscheiden, beschließen",
    "picture": {
-    "emoji": "🙏"
+    "emoji": "⚖️"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "**Ευχαριστώ** πολύ!",
-     "de": "**Danke** schön!"
+     "el": "**Αποφασίζω** αύριο.",
+     "de": "Ich **entscheide** morgen."
     },
     {
-     "el": "Σας **ευχαριστώ** για όλα.",
-     "de": "Ich **danke** Ihnen für alles."
+     "el": "Τι **αποφάσισες**;",
+     "de": "Wie **hast** du dich **entschieden**?"
     },
     {
-     "el": "— **Ευχαριστώ**! — Παρακαλώ!",
-     "de": "„**Danke**!“ „Bitte!“"
+     "el": "Εσύ **αποφασίζεις**!",
+     "de": "Du **entscheidest**!"
     }
    ],
    "synonyms": [
     {
-     "greek": "παρακαλώ",
-     "german": "bitte"
-    },
-    {
-     "greek": "ευχαριστημένος",
+     "greek": "διαλέγω",
      "german": ""
     },
     {
-     "greek": "συγγνώμη",
-     "german": "Entschuldigung, Verzeihung",
-     "article": ""
+     "greek": "απόφαση",
+     "article": "η",
+     "german": "die Entscheidung"
+    },
+    {
+     "greek": "διστάζω",
+     "german": "zögern",
+     "note": "Gegenteil"
     }
    ],
-   "memory_tip": {
-    "kind": "Eselsbrücke",
-    "text": "**Eucharistie** heißt eigentlich „Danksagung“."
-   },
    "verb": {
     "stems": {
-     "dauer": "ευχαριστ-",
-     "einmal": "ευχαριστησ-"
+     "dauer": "αποφασιζ-",
+     "einmal": "αποφασισ-"
     },
-    "tip": "**-ώ** wird **-ησ-**: ευχαριστώ → ευχαρ**ί**στησα.",
+    "tip": "**-ζ-** wird **-σ-**: αποφασίζω → αποφ**ά**σισα.",
     "tenses": {
      "praesens": {
       "forms": [
-       "ευχαριστώ",
-       "ευχαριστείς",
-       "ευχαριστεί",
-       "ευχαριστούμε",
-       "ευχαριστείτε",
-       "ευχαριστούν"
+       "αποφασίζω",
+       "αποφασίζεις",
+       "αποφασίζει",
+       "αποφασίζουμε",
+       "αποφασίζετε",
+       "αποφασίζουν"
       ],
-      "ich": "ich danke",
-      "el": "**Ευχαριστώ** πολύ!",
-      "de": "**Danke** schön!"
+      "ich": "ich entscheide",
+      "el": "**Αποφασίζω** αύριο.",
+      "de": "Ich **entscheide** morgen."
      },
      "imperfekt": {
       "forms": [
-       "ευχαριστούσα",
-       "ευχαριστούσες",
-       "ευχαριστούσε",
-       "ευχαριστούσαμε",
-       "ευχαριστούσατε",
-       "ευχαριστούσαν"
+       "αποφάσιζα",
+       "αποφάσιζες",
+       "αποφάσιζε",
+       "αποφασίζαμε",
+       "αποφασίζατε",
+       "αποφάσιζαν"
       ],
-      "ich": "ich dankte (gerade / oft)",
-      "el": "Κάθε φορά τον **ευχαριστούσα**.",
-      "de": "Jedes Mal **dankte** ich ihm."
+      "ich": "ich entschied (gerade / oft)",
+      "el": "Πάντα **αποφάσιζα** γρήγορα.",
+      "de": "Ich **entschied** immer schnell."
      },
      "aorist": {
       "forms": [
-       "ευχαρίστησα",
-       "ευχαρίστησες",
-       "ευχαρίστησε",
-       "ευχαριστήσαμε",
-       "ευχαριστήσατε",
-       "ευχαρίστησαν"
+       "αποφάσισα",
+       "αποφάσισες",
+       "αποφάσισε",
+       "αποφασίσαμε",
+       "αποφασίσατε",
+       "αποφάσισαν"
       ],
-      "ich": "ich dankte (einmal)",
-      "el": "Την **ευχαρίστησα** για το δώρο.",
-      "de": "Ich **habe** ihr für das Geschenk **gedankt**."
+      "ich": "ich entschied (einmal)",
+      "el": "**Αποφάσισα** να μείνω στην Ελλάδα.",
+      "de": "Ich **habe beschlossen**, in Griechenland zu bleiben."
      },
      "futur_dauer": {
       "forms": [
-       "θα ευχαριστώ",
-       "θα ευχαριστείς",
-       "θα ευχαριστεί",
-       "θα ευχαριστούμε",
-       "θα ευχαριστείτε",
-       "θα ευχαριστούν"
+       "θα αποφασίζω",
+       "θα αποφασίζεις",
+       "θα αποφασίζει",
+       "θα αποφασίζουμε",
+       "θα αποφασίζετε",
+       "θα αποφασίζουν"
       ],
-      "ich": "ich werde (oft) danken",
-      "el": "**Θα** σε **ευχαριστώ** πάντα.",
-      "de": "Ich **werde** dir immer **dankbar sein**."
+      "ich": "ich werde (oft) entscheiden",
+      "el": "Από τώρα **θα αποφασίζω** μόνη μου.",
+      "de": "Ab jetzt **werde** ich selbst **entscheiden**."
      },
      "futur_einmal": {
       "forms": [
-       "θα ευχαριστήσω",
-       "θα ευχαριστήσεις",
-       "θα ευχαριστήσει",
-       "θα ευχαριστήσουμε",
-       "θα ευχαριστήσετε",
-       "θα ευχαριστήσουν"
+       "θα αποφασίσω",
+       "θα αποφασίσεις",
+       "θα αποφασίσει",
+       "θα αποφασίσουμε",
+       "θα αποφασίσετε",
+       "θα αποφασίσουν"
       ],
-      "ich": "ich werde danken",
-      "el": "**Θα** τον **ευχαριστήσω** αύριο.",
-      "de": "Ich **werde** ihm morgen **danken**."
+      "ich": "ich werde entscheiden",
+      "el": "**Θα αποφασίσω** μετά.",
+      "de": "Ich **werde** später **entscheiden**."
      }
     }
    },
    "source": "verwandt"
   },
   {
-   "greek": "σπίτι",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "das Haus, die Wohnung; das Zuhause",
+   "greek": "βαριέμαι",
+   "article": "",
+   "pos": "Verb",
+   "german": "sich langweilen; keine Lust haben",
    "picture": {
-    "emoji": "🏡",
-    "wiki": "House"
+    "emoji": "🥱"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Το **σπίτι** μου είναι κοντά στη θάλασσα.",
-     "de": "Mein **Haus** ist nahe am Meer."
+     "el": "**Βαριέμαι**!",
+     "de": "Mir ist **langweilig**!"
     },
     {
-     "el": "Πάω **σπίτι**.",
-     "de": "Ich gehe nach **Hause**."
+     "el": "**Βαριέμαι** να μαγειρέψω σήμερα.",
+     "de": "Ich **habe** heute keine **Lust** zu kochen."
     },
     {
-     "el": "Είμαι στο **σπίτι**.",
-     "de": "Ich bin zu **Hause**."
+     "el": "Τα παιδιά **βαριούνται** στο αυτοκίνητο.",
+     "de": "Die Kinder **langweilen** sich im Auto."
     }
    ],
    "synonyms": [
     {
-     "greek": "δωμάτιο",
-     "article": "το",
+     "greek": "βαρετός",
      "german": ""
     },
     {
-     "greek": "διαμέρισμα",
-     "article": "το",
-     "german": "die Wohnung"
-    },
-    {
-     "greek": "μένω",
-     "german": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "δουλειά",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "die Arbeit",
-   "picture": {
-    "emoji": "💼"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Πάω στη **δουλειά**.",
-     "de": "Ich gehe zur **Arbeit**."
-    },
-    {
-     "el": "Έχω πολλή **δουλειά** σήμερα.",
-     "de": "Ich habe heute viel **Arbeit**."
-    },
-    {
-     "el": "Βρήκα καινούργια **δουλειά**!",
-     "de": "Ich habe eine neue **Arbeit** gefunden!"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "εταιρεία",
-     "article": "η",
+     "greek": "κουρασμένος",
      "german": ""
     },
     {
-     "greek": "γραφείο",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "διακοπές",
-     "article": "οι",
-     "german": "der Urlaub",
+     "greek": "διασκεδάζω",
+     "german": "",
      "note": "Gegenteil"
     }
    ],
+   "verb": {
+    "stems": {
+     "dauer": "βαρ-",
+     "einmal": "βαρεθ-"
+    },
+    "tip": "Wie γεννιέμαι auf **-ιέμαι**. Aorist: βαρ**έ**θηκα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "βαριέμαι",
+       "βαριέσαι",
+       "βαριέται",
+       "βαριόμαστε",
+       "βαριέστε",
+       "βαριούνται"
+      ],
+      "ich": "ich langweile mich",
+      "el": "**Βαριέμαι**!",
+      "de": "Mir ist **langweilig**!"
+     },
+     "imperfekt": {
+      "forms": [
+       "βαριόμουν",
+       "βαριόσουν",
+       "βαριόταν",
+       "βαριόμασταν",
+       "βαριόσασταν",
+       "βαριούνταν"
+      ],
+      "ich": "ich langweilte mich (gerade / oft)",
+      "el": "Στο μάθημα **βαριόμουν** πολύ.",
+      "de": "Im Unterricht **langweilte** ich mich sehr."
+     },
+     "aorist": {
+      "forms": [
+       "βαρέθηκα",
+       "βαρέθηκες",
+       "βαρέθηκε",
+       "βαρεθήκαμε",
+       "βαρεθήκατε",
+       "βαρέθηκαν"
+      ],
+      "ich": "ich langweilte mich (einmal)",
+      "el": "**Βαρέθηκα** να περιμένω.",
+      "de": "Ich **habe** keine **Lust** mehr zu warten."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα βαριέμαι",
+       "θα βαριέσαι",
+       "θα βαριέται",
+       "θα βαριόμαστε",
+       "θα βαριέστε",
+       "θα βαριούνται"
+      ],
+      "ich": "ich werde mich (oft) langweilen",
+      "el": "Μαζί σου δεν **θα βαριέμαι** ποτέ.",
+      "de": "Mit dir **werde** ich mich nie **langweilen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα βαρεθώ",
+       "θα βαρεθείς",
+       "θα βαρεθεί",
+       "θα βαρεθούμε",
+       "θα βαρεθείτε",
+       "θα βαρεθούν"
+      ],
+      "ich": "ich werde mich langweilen",
+      "el": "**Θα βαρεθείς** εκεί.",
+      "de": "Dort **wirst** du dich **langweilen**."
+     }
+    }
+   },
    "source": "verwandt"
   },
   {
-   "greek": "ερώτηση",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "die Frage",
+   "greek": "βάζω",
+   "article": "",
+   "pos": "Verb",
+   "german": "stellen, legen, setzen; anziehen",
    "picture": {
-    "emoji": "❓"
+    "emoji": "📥"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Βάζω** το γάλα στο ψυγείο.",
+     "de": "Ich **stelle** die Milch in den Kühlschrank."
+    },
+    {
+     "el": "Πού **βάζεις** τα κλειδιά;",
+     "de": "Wo **legst** du die Schlüssel hin?"
+    },
+    {
+     "el": "**Βάλε** το μπουφάν σου!",
+     "de": "**Zieh** deine Jacke **an**!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "αφήνω",
+     "german": ""
+    },
+    {
+     "greek": "γεμίζω",
+     "german": ""
+    },
+    {
+     "greek": "βγάζω",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "βαζ-",
+     "einmal": "βαλ-"
+    },
+    "tip": "**-ζ-** wird **-λ-**: βάζω → **έ**βαλα, θα β**ά**λω (wie βγάζω).",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "βάζω",
+       "βάζεις",
+       "βάζει",
+       "βάζουμε",
+       "βάζετε",
+       "βάζουν"
+      ],
+      "ich": "ich lege",
+      "el": "**Βάζω** το γάλα στο ψυγείο.",
+      "de": "Ich **stelle** die Milch in den Kühlschrank."
+     },
+     "imperfekt": {
+      "forms": [
+       "έβαζα",
+       "έβαζες",
+       "έβαζε",
+       "βάζαμε",
+       "βάζατε",
+       "έβαζαν"
+      ],
+      "ich": "ich legte (gerade / oft)",
+      "el": "Πάντα **έβαζα** ζάχαρη στον καφέ.",
+      "de": "Ich **tat** immer Zucker in den Kaffee."
+     },
+     "aorist": {
+      "forms": [
+       "έβαλα",
+       "έβαλες",
+       "έβαλε",
+       "βάλαμε",
+       "βάλατε",
+       "έβαλαν"
+      ],
+      "ich": "ich legte (einmal)",
+      "el": "**Έβαλα** το βιβλίο στην τσάντα.",
+      "de": "Ich **habe** das Buch in die Tasche **gesteckt**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα βάζω",
+       "θα βάζεις",
+       "θα βάζει",
+       "θα βάζουμε",
+       "θα βάζετε",
+       "θα βάζουν"
+      ],
+      "ich": "ich werde (oft) legen",
+      "el": "**Θα βάζω** τα παπούτσια εδώ.",
+      "de": "Ich **werde** die Schuhe immer hier **hinstellen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα βάλω",
+       "θα βάλεις",
+       "θα βάλει",
+       "θα βάλουμε",
+       "θα βάλετε",
+       "θα βάλουν"
+      ],
+      "ich": "ich werde legen",
+      "el": "**Θα βάλω** μουσική.",
+      "de": "Ich **werde** Musik **anmachen**."
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ακολουθώ",
+   "article": "",
+   "pos": "Verb",
+   "german": "folgen",
+   "picture": {
+    "emoji": "👣"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Ακολουθώ** τον χάρτη.",
+     "de": "Ich **folge** der Karte."
+    },
+    {
+     "el": "**Ακολουθήστε** με, παρακαλώ.",
+     "de": "**Folgen** Sie mir bitte."
+    },
+    {
+     "el": "Ο σκύλος με **ακολουθεί** παντού.",
+     "de": "Der Hund **folgt** mir überall hin."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "παρακολουθώ",
+     "german": ""
+    },
+    {
+     "greek": "πηγαίνω",
+     "german": ""
+    },
+    {
+     "greek": "προχωράω",
+     "german": ""
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "ακολουθ-",
+     "einmal": "ακολουθησ-"
+    },
+    "tip": "**-ώ** wird **-ησ-**: ακολουθώ → ακολ**ού**θησα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "ακολουθώ",
+       "ακολουθείς",
+       "ακολουθεί",
+       "ακολουθούμε",
+       "ακολουθείτε",
+       "ακολουθούν"
+      ],
+      "ich": "ich folge",
+      "el": "**Ακολουθώ** τον χάρτη.",
+      "de": "Ich **folge** der Karte."
+     },
+     "imperfekt": {
+      "forms": [
+       "ακολουθούσα",
+       "ακολουθούσες",
+       "ακολουθούσε",
+       "ακολουθούσαμε",
+       "ακολουθούσατε",
+       "ακολουθούσαν"
+      ],
+      "ich": "ich folgte (gerade / oft)",
+      "el": "Παλιά **ακολουθούσα** πάντα τη μαμά.",
+      "de": "Früher **folgte** ich immer Mama."
+     },
+     "aorist": {
+      "forms": [
+       "ακολούθησα",
+       "ακολούθησες",
+       "ακολούθησε",
+       "ακολουθήσαμε",
+       "ακολουθήσατε",
+       "ακολούθησαν"
+      ],
+      "ich": "ich folgte (einmal)",
+      "el": "**Ακολούθησα** τη συμβουλή σου.",
+      "de": "Ich **habe** deinen Rat **befolgt**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα ακολουθώ",
+       "θα ακολουθείς",
+       "θα ακολουθεί",
+       "θα ακολουθούμε",
+       "θα ακολουθείτε",
+       "θα ακολουθούν"
+      ],
+      "ich": "ich werde (oft) folgen",
+      "el": "**Θα** σε **ακολουθώ** παντού.",
+      "de": "Ich **werde** dir überall hin **folgen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα ακολουθήσω",
+       "θα ακολουθήσεις",
+       "θα ακολουθήσει",
+       "θα ακολουθήσουμε",
+       "θα ακολουθήσετε",
+       "θα ακολουθήσουν"
+      ],
+      "ich": "ich werde folgen",
+      "el": "**Θα ακολουθήσω** το λεωφορείο.",
+      "de": "Ich **werde** dem Bus **folgen**."
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ρίχνω",
+   "article": "",
+   "pos": "Verb",
+   "german": "werfen; (Regen) gießen",
+   "picture": {
+    "emoji": "🤾"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Ρίχνω** την μπάλα.",
+     "de": "Ich **werfe** den Ball."
+    },
+    {
+     "el": "Μη **ρίχνεις** σκουπίδια στον δρόμο!",
+     "de": "**Wirf** keinen Müll auf die Straße!"
+    },
+    {
+     "el": "Έξω **ρίχνει** καρεκλοπόδαρα!",
+     "de": "Draußen **gießt** es in Strömen!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "πέφτω",
+     "german": ""
+    },
+    {
+     "greek": "βάζω",
+     "german": "stellen, legen, setzen; anziehen",
+     "article": ""
+    },
+    {
+     "greek": "πιάνω",
+     "german": "fangen",
+     "note": "Gegenteil"
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "ριχν-",
+     "einmal": "ριξ-"
+    },
+    "tip": "**-χν-** wird **-ξ-**: ρίχνω → **έ**ριξα, θα ρ**ί**ξω.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "ρίχνω",
+       "ρίχνεις",
+       "ρίχνει",
+       "ρίχνουμε",
+       "ρίχνετε",
+       "ρίχνουν"
+      ],
+      "ich": "ich werfe",
+      "el": "**Ρίχνω** την μπάλα.",
+      "de": "Ich **werfe** den Ball."
+     },
+     "imperfekt": {
+      "forms": [
+       "έριχνα",
+       "έριχνες",
+       "έριχνε",
+       "ρίχναμε",
+       "ρίχνατε",
+       "έριχναν"
+      ],
+      "ich": "ich warf (gerade / oft)",
+      "el": "Μικρή **έριχνα** πέτρες στη θάλασσα.",
+      "de": "Als Kind **warf** ich Steine ins Meer."
+     },
+     "aorist": {
+      "forms": [
+       "έριξα",
+       "έριξες",
+       "έριξε",
+       "ρίξαμε",
+       "ρίξατε",
+       "έριξαν"
+      ],
+      "ich": "ich warf (einmal)",
+      "el": "**Έριξα** το κινητό στο νερό!",
+      "de": "Ich **habe** das Handy ins Wasser **fallen lassen**!"
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα ρίχνω",
+       "θα ρίχνεις",
+       "θα ρίχνει",
+       "θα ρίχνουμε",
+       "θα ρίχνετε",
+       "θα ρίχνουν"
+      ],
+      "ich": "ich werde (oft) werfen",
+      "el": "**Θα ρίχνω** ψίχουλα στα πουλιά.",
+      "de": "Ich **werde** den Vögeln Krümel **hinwerfen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα ρίξω",
+       "θα ρίξεις",
+       "θα ρίξει",
+       "θα ρίξουμε",
+       "θα ρίξετε",
+       "θα ρίξουν"
+      ],
+      "ich": "ich werde werfen",
+      "el": "**Θα** σου **ρίξω** τα κλειδιά από το μπαλκόνι.",
+      "de": "Ich **werfe** dir die Schlüssel vom Balkon **zu**."
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "τραγουδάω",
+   "article": "",
+   "pos": "Verb",
+   "german": "singen",
+   "picture": {
+    "emoji": "🎤"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Τραγουδάω** στο μπάνιο.",
+     "de": "Ich **singe** im Bad."
+    },
+    {
+     "el": "**Τραγουδάς** πολύ ωραία!",
+     "de": "Du **singst** sehr schön!"
+    },
+    {
+     "el": "Όλοι **τραγουδάνε** μαζί.",
+     "de": "Alle **singen** zusammen."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "τραγούδι",
+     "article": "το",
+     "german": ""
+    },
+    {
+     "greek": "τραγουδιστής",
+     "article": "ο",
+     "german": ""
+    },
+    {
+     "greek": "φωνή",
+     "article": "η",
+     "german": "die Stimme"
+    }
+   ],
+   "verb": {
+    "stems": {
+     "dauer": "τραγουδα-",
+     "einmal": "τραγουδησ-"
+    },
+    "tip": "**-ά-** wird **-ησ-** (wie μιλάω): τραγουδάω → τραγ**ού**δησα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "τραγουδάω",
+       "τραγουδάς",
+       "τραγουδάει",
+       "τραγουδάμε",
+       "τραγουδάτε",
+       "τραγουδάνε"
+      ],
+      "ich": "ich singe",
+      "el": "**Τραγουδάω** στο μπάνιο.",
+      "de": "Ich **singe** im Bad."
+     },
+     "imperfekt": {
+      "forms": [
+       "τραγουδούσα",
+       "τραγουδούσες",
+       "τραγουδούσε",
+       "τραγουδούσαμε",
+       "τραγουδούσατε",
+       "τραγουδούσαν"
+      ],
+      "ich": "ich sang (gerade / oft)",
+      "el": "Μικρή **τραγουδούσα** στη χορωδία.",
+      "de": "Als Kind **sang** ich im Chor."
+     },
+     "aorist": {
+      "forms": [
+       "τραγούδησα",
+       "τραγούδησες",
+       "τραγούδησε",
+       "τραγουδήσαμε",
+       "τραγουδήσατε",
+       "τραγούδησαν"
+      ],
+      "ich": "ich sang (einmal)",
+      "el": "Χθες **τραγούδησα** στο πάρτι.",
+      "de": "Gestern **habe** ich auf der Party **gesungen**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα τραγουδάω",
+       "θα τραγουδάς",
+       "θα τραγουδάει",
+       "θα τραγουδάμε",
+       "θα τραγουδάτε",
+       "θα τραγουδάνε"
+      ],
+      "ich": "ich werde (oft) singen",
+      "el": "**Θα τραγουδάω** κάθε Παρασκευή στο μπαρ.",
+      "de": "Ich **werde** jeden Freitag in der Bar **singen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα τραγουδήσω",
+       "θα τραγουδήσεις",
+       "θα τραγουδήσει",
+       "θα τραγουδήσουμε",
+       "θα τραγουδήσετε",
+       "θα τραγουδήσουν"
+      ],
+      "ich": "ich werde singen",
+      "el": "**Θα** σου **τραγουδήσω** ένα τραγούδι.",
+      "de": "Ich **werde** dir ein Lied **singen**."
+     }
+    }
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ξεκουράζομαι",
+   "article": "",
+   "pos": "Verb",
+   "german": "sich ausruhen",
+   "picture": {
+    "emoji": "🛋️"
    },
    "parts": [
     {
-     "greek": "ρωτάω",
+     "greek": "κουράζω",
      "german": ""
     }
    ],
    "sentences": [
     {
-     "el": "Έχω μια **ερώτηση**.",
-     "de": "Ich habe eine **Frage**."
+     "el": "Σήμερα **ξεκουράζομαι**.",
+     "de": "Heute **ruhe** ich mich **aus**."
     },
     {
-     "el": "Καλή **ερώτηση**!",
-     "de": "Gute **Frage**!"
+     "el": "**Ξεκουράσου** λίγο!",
+     "de": "**Ruh** dich ein bisschen **aus**!"
     },
     {
-     "el": "Απάντησε στην **ερώτηση**.",
-     "de": "Beantworte die **Frage**."
+     "el": "Το Σαββατοκύριακο **ξεκουραζόμαστε**.",
+     "de": "Am Wochenende **ruhen** wir uns **aus**."
     }
    ],
    "synonyms": [
     {
-     "greek": "ρωτάω",
+     "greek": "κοιμάμαι",
      "german": ""
     },
     {
-     "greek": "απάντηση",
-     "article": "η",
-     "german": "die Antwort",
+     "greek": "ξαπλώνω",
+     "german": ""
+    },
+    {
+     "greek": "κουράζω",
+     "german": "",
      "note": "Gegenteil"
-    },
-    {
-     "greek": "πρόβλημα",
-     "article": "το",
-     "german": ""
     }
    ],
+   "verb": {
+    "stems": {
+     "dauer": "ξεκουραζ-",
+     "einmal": "ξεκουραστ-"
+    },
+    "tip": "ξε- macht das Gegenteil: κουράζω (müde machen) → **ξε**κουράζομαι (sich ausruhen). Aorist mit **-στηκα**.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "ξεκουράζομαι",
+       "ξεκουράζεσαι",
+       "ξεκουράζεται",
+       "ξεκουραζόμαστε",
+       "ξεκουράζεστε",
+       "ξεκουράζονται"
+      ],
+      "ich": "ich ruhe mich aus",
+      "el": "Σήμερα **ξεκουράζομαι**.",
+      "de": "Heute **ruhe** ich mich **aus**."
+     },
+     "imperfekt": {
+      "forms": [
+       "ξεκουραζόμουν",
+       "ξεκουραζόσουν",
+       "ξεκουραζόταν",
+       "ξεκουραζόμασταν",
+       "ξεκουραζόσασταν",
+       "ξεκουράζονταν"
+      ],
+      "ich": "ich ruhte mich aus (gerade / oft)",
+      "el": "Κάθε μεσημέρι **ξεκουραζόμουν** μία ώρα.",
+      "de": "Jeden Mittag **ruhte** ich mich eine Stunde **aus**."
+     },
+     "aorist": {
+      "forms": [
+       "ξεκουράστηκα",
+       "ξεκουράστηκες",
+       "ξεκουράστηκε",
+       "ξεκουραστήκαμε",
+       "ξεκουραστήκατε",
+       "ξεκουράστηκαν"
+      ],
+      "ich": "ich ruhte mich aus (einmal)",
+      "el": "Στις διακοπές **ξεκουράστηκα** πολύ.",
+      "de": "Im Urlaub **habe** ich mich gut **erholt**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα ξεκουράζομαι",
+       "θα ξεκουράζεσαι",
+       "θα ξεκουράζεται",
+       "θα ξεκουραζόμαστε",
+       "θα ξεκουράζεστε",
+       "θα ξεκουράζονται"
+      ],
+      "ich": "ich werde mich (oft) ausruhen",
+      "el": "Τον Αύγουστο **θα ξεκουράζομαι** στο νησί.",
+      "de": "Im August **werde** ich mich auf der Insel **ausruhen**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα ξεκουραστώ",
+       "θα ξεκουραστείς",
+       "θα ξεκουραστεί",
+       "θα ξεκουραστούμε",
+       "θα ξεκουραστείτε",
+       "θα ξεκουραστούν"
+      ],
+      "ich": "ich werde mich ausruhen",
+      "el": "Πρώτα **θα ξεκουραστώ** λίγο.",
+      "de": "Zuerst **werde** ich mich ein bisschen **ausruhen**."
+     }
+    }
+   },
    "source": "verwandt"
   },
   {
-   "greek": "απάντηση",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "die Antwort",
+   "greek": "υπογράφω",
+   "article": "",
+   "pos": "Verb",
+   "german": "unterschreiben",
    "picture": {
-    "emoji": "💬"
+    "emoji": "🖊️"
    },
    "parts": [
     {
-     "greek": "απαντάω",
+     "greek": "γράφω",
      "german": ""
     }
    ],
    "sentences": [
     {
-     "el": "Περιμένω την **απάντησή** σου.",
-     "de": "Ich warte auf deine **Antwort**."
+     "el": "**Υπογράφω** εδώ;",
+     "de": "**Unterschreibe** ich hier?"
     },
     {
-     "el": "Η **απάντηση** είναι «ναι».",
-     "de": "Die **Antwort** ist „ja“."
+     "el": "**Υπογράψτε** εδώ, παρακαλώ.",
+     "de": "**Unterschreiben** Sie bitte hier."
     },
     {
-     "el": "Δεν ξέρω την **απάντηση**.",
-     "de": "Ich kenne die **Antwort** nicht."
+     "el": "Ο τραγουδιστής **υπογράφει** αυτόγραφα.",
+     "de": "Der Sänger **gibt** Autogramme."
     }
    ],
    "synonyms": [
-    {
-     "greek": "απαντάω",
-     "german": ""
-    },
-    {
-     "greek": "ερώτηση",
-     "article": "η",
-     "german": "die Frage",
-     "note": "Gegenteil"
-    },
-    {
-     "greek": "λύση",
-     "article": "η",
-     "german": "die Lösung"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "όνομα",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "der Name",
-   "gender_note": "Achtung: im Deutschen „der Name“.",
-   "picture": {
-    "emoji": "📛"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Πώς είναι το **όνομά** σου;",
-     "de": "Wie ist dein **Name**?"
-    },
-    {
-     "el": "Γράψτε το **όνομά** σας εδώ.",
-     "de": "Schreiben Sie Ihren **Namen** hier hin."
-    },
-    {
-     "el": "Ξέχασα το **όνομά** του.",
-     "de": "Ich habe seinen **Namen** vergessen."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "επώνυμο",
-     "article": "το",
-     "german": "der Nachname"
-    },
-    {
-     "greek": "λέγομαι",
-     "german": "heißen"
-    },
     {
      "greek": "υπογραφή",
      "article": "η",
      "german": ""
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "όνομα steckt in Syn**onym** und an**onym** (ohne Namen)."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "αριθμός",
-   "article": "ο",
-   "pos": "Nomen",
-   "german": "die Nummer, die Zahl",
-   "gender_note": "Achtung: im Deutschen „die Nummer“.",
-   "picture": {
-    "emoji": "🔢"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Ποιος είναι ο **αριθμός** σου;",
-     "de": "Was ist deine **Nummer**?"
     },
     {
-     "el": "Μένω στον **αριθμό** δέκα.",
-     "de": "Ich wohne in der **Nummer** zehn."
-    },
-    {
-     "el": "Το επτά είναι ο τυχερός μου **αριθμός**.",
-     "de": "Die Sieben ist meine Glücks**zahl**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "νούμερο",
-     "article": "το",
-     "german": "die Nummer, die Größe"
-    },
-    {
-     "greek": "τηλέφωνο",
+     "greek": "συμβόλαιο",
      "article": "το",
      "german": ""
     },
     {
-     "greek": "διεύθυνση",
-     "article": "η",
+     "greek": "γράφω",
      "german": ""
     }
    ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "Wie in **Arithm**etik, dem Rechnen mit Zahlen."
+   "verb": {
+    "stems": {
+     "dauer": "υπογραφ-",
+     "einmal": "υπογραψ-"
+    },
+    "tip": "Wie γράφω: **-φ-** wird **-ψ-**. Die Vergangenheit bekommt ein **ε** in der Mitte: υπ**έ**γραψα.",
+    "tenses": {
+     "praesens": {
+      "forms": [
+       "υπογράφω",
+       "υπογράφεις",
+       "υπογράφει",
+       "υπογράφουμε",
+       "υπογράφετε",
+       "υπογράφουν"
+      ],
+      "ich": "ich unterschreibe",
+      "el": "**Υπογράφω** εδώ;",
+      "de": "**Unterschreibe** ich hier?"
+     },
+     "imperfekt": {
+      "forms": [
+       "υπέγραφα",
+       "υπέγραφες",
+       "υπέγραφε",
+       "υπογράφαμε",
+       "υπογράφατε",
+       "υπέγραφαν"
+      ],
+      "ich": "ich unterschrieb (gerade / oft)",
+      "el": "Κάθε μέρα **υπέγραφα** πολλά χαρτιά.",
+      "de": "Jeden Tag **unterschrieb** ich viele Papiere."
+     },
+     "aorist": {
+      "forms": [
+       "υπέγραψα",
+       "υπέγραψες",
+       "υπέγραψε",
+       "υπογράψαμε",
+       "υπογράψατε",
+       "υπέγραψαν"
+      ],
+      "ich": "ich unterschrieb (einmal)",
+      "el": "**Υπέγραψα** το συμβόλαιο.",
+      "de": "Ich **habe** den Vertrag **unterschrieben**."
+     },
+     "futur_dauer": {
+      "forms": [
+       "θα υπογράφω",
+       "θα υπογράφεις",
+       "θα υπογράφει",
+       "θα υπογράφουμε",
+       "θα υπογράφετε",
+       "θα υπογράφουν"
+      ],
+      "ich": "ich werde (oft) unterschreiben",
+      "el": "**Θα υπογράφω** εγώ για την εταιρεία.",
+      "de": "Ich **werde** für die Firma **unterschreiben**."
+     },
+     "futur_einmal": {
+      "forms": [
+       "θα υπογράψω",
+       "θα υπογράψεις",
+       "θα υπογράψει",
+       "θα υπογράψουμε",
+       "θα υπογράψετε",
+       "θα υπογράψουν"
+      ],
+      "ich": "ich werde unterschreiben",
+      "el": "**Θα υπογράψω** αύριο.",
+      "de": "Ich **werde** morgen **unterschreiben**."
+     }
+    }
    },
    "source": "verwandt"
   },
   {
-   "greek": "ζωή",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "das Leben",
-   "gender_note": "Achtung: im Deutschen „das Leben“.",
-   "picture": {
-    "emoji": "🌻"
-   },
-   "parts": [
-    {
-     "greek": "ζω",
-     "german": ""
-    }
-   ],
-   "sentences": [
-    {
-     "el": "Η **ζωή** είναι ωραία!",
-     "de": "Das **Leben** ist schön!"
-    },
-    {
-     "el": "Αυτή είναι η **ζωή** μου.",
-     "de": "Das ist mein **Leben**."
-    },
-    {
-     "el": "Πώς είναι η **ζωή** στο νησί;",
-     "de": "Wie ist das **Leben** auf der Insel?"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "ζω",
-     "german": ""
-    },
-    {
-     "greek": "χρόνος",
-     "article": "ο",
-     "german": ""
-    },
-    {
-     "greek": "θάνατος",
-     "article": "ο",
-     "german": "der Tod",
-     "note": "Gegenteil"
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "ζωή steckt in **Zoo** und **Zoo**logie: alles, was lebt."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "αγάπη",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "die Liebe",
-   "picture": {
-    "emoji": "💕"
-   },
-   "parts": [
-    {
-     "greek": "αγαπάω",
-     "german": "lieben",
-     "article": ""
-    }
-   ],
-   "sentences": [
-    {
-     "el": "Η **αγάπη** είναι το πιο σημαντικό.",
-     "de": "Die **Liebe** ist das Wichtigste."
-    },
-    {
-     "el": "**Αγάπη** μου!",
-     "de": "Mein **Schatz**!"
-    },
-    {
-     "el": "Ένα τραγούδι για την **αγάπη**.",
-     "de": "Ein Lied über die **Liebe**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "αγαπάω",
-     "german": "lieben",
-     "article": ""
-    },
-    {
-     "greek": "φιλία",
-     "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "μίσος",
-     "article": "το",
-     "german": "der Hass",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "εστιατόριο",
+   "greek": "ραδιόφωνο",
    "article": "το",
    "pos": "Nomen",
-   "german": "das Restaurant",
+   "german": "das Radio",
    "picture": {
-    "emoji": "🍽️",
-    "wiki": "Restaurant"
+    "emoji": "📻",
+    "wiki": "Radio receiver"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Πάμε σε ένα **εστιατόριο** απόψε;",
-     "de": "Gehen wir heute Abend in ein **Restaurant**?"
+     "el": "Ακούω **ραδιόφωνο** στο αυτοκίνητο.",
+     "de": "Ich höre **Radio** im Auto."
     },
     {
-     "el": "Το **εστιατόριο** είναι κλειστό τη Δευτέρα.",
-     "de": "Das **Restaurant** ist montags geschlossen."
+     "el": "Άνοιξε το **ραδιόφωνο**!",
+     "de": "Mach das **Radio** an!"
     },
     {
-     "el": "Ξέρεις ένα καλό **εστιατόριο**;",
-     "de": "Kennst du ein gutes **Restaurant**?"
+     "el": "Το άκουσα στο **ραδιόφωνο**.",
+     "de": "Ich habe es im **Radio** gehört."
     }
    ],
    "synonyms": [
     {
-     "greek": "ταβέρνα",
-     "article": "η",
-     "german": "die Taverne"
-    },
-    {
-     "greek": "σερβιτόρος",
+     "greek": "ακροατής",
      "article": "ο",
      "german": ""
     },
     {
-     "greek": "φαγητό",
-     "article": "το",
+     "greek": "τηλεόραση",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "μεταδίδω",
+     "german": ""
+    }
+   ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "-φωνο kommt von φωνή (Stimme), wie in Tele**fon**."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "βοήθεια",
+   "article": "η",
+   "pos": "Nomen",
+   "german": "die Hilfe",
+   "picture": {
+    "emoji": "🛟"
+   },
+   "parts": [
+    {
+     "greek": "βοηθάω",
+     "german": ""
+    }
+   ],
+   "sentences": [
+    {
+     "el": "**Βοήθεια**!",
+     "de": "**Hilfe**!"
+    },
+    {
+     "el": "Χρειάζομαι τη **βοήθειά** σου.",
+     "de": "Ich brauche deine **Hilfe**."
+    },
+    {
+     "el": "Ευχαριστώ για τη **βοήθεια**!",
+     "de": "Danke für die **Hilfe**!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "βοηθάω",
+     "german": ""
+    },
+    {
+     "greek": "φροντίδα",
+     "article": "η",
+     "german": "die Fürsorge, die Pflege"
+    },
+    {
+     "greek": "ανάγκη",
+     "article": "η",
      "german": ""
     }
    ],
    "source": "verwandt"
   },
   {
-   "greek": "τράπεζα",
+   "greek": "σκάλα",
    "article": "η",
    "pos": "Nomen",
-   "german": "die Bank",
+   "german": "die Treppe; die Leiter",
    "picture": {
-    "emoji": "🏦",
-    "wiki": "Bank"
+    "emoji": "🪜",
+    "wiki": "Stairs"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Πάω στην **τράπεζα**.",
-     "de": "Ich gehe zur **Bank**."
+     "el": "Ανεβαίνω τη **σκάλα** με τα πόδια.",
+     "de": "Ich gehe die **Treppe** zu Fuß hoch."
     },
     {
-     "el": "Η **τράπεζα** ανοίγει στις οκτώ.",
-     "de": "Die **Bank** öffnet um acht."
+     "el": "Η **σκάλα** είναι πολύ ψηλή.",
+     "de": "Die **Leiter** ist sehr hoch."
     },
     {
-     "el": "Δουλεύει σε **τράπεζα**.",
-     "de": "Sie arbeitet bei einer **Bank**."
+     "el": "Περιμένω στη **σκάλα**.",
+     "de": "Ich warte an der **Treppe**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "ανεβαίνω",
+     "german": ""
+    },
+    {
+     "greek": "κατεβαίνω",
+     "german": "hinuntergehen, aussteigen",
+     "article": ""
+    },
+    {
+     "greek": "ασανσέρ",
+     "article": "το",
+     "german": "der Aufzug"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "λεφτά",
+   "article": "τα",
+   "pos": "Nomen",
+   "german": "das Geld (locker, nur Mehrzahl)",
+   "picture": {
+    "emoji": "💸"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Δεν έχω **λεφτά**.",
+     "de": "Ich habe kein **Geld**."
+    },
+    {
+     "el": "Πόσα **λεφτά** κάνει;",
+     "de": "Wie viel **Geld** kostet das?"
+    },
+    {
+     "el": "Ξόδεψα όλα τα **λεφτά** μου.",
+     "de": "Ich habe mein ganzes **Geld** ausgegeben."
     }
    ],
    "synonyms": [
@@ -1837,628 +1669,354 @@
      "german": ""
     },
     {
-     "greek": "συνάλλαγμα",
-     "article": "το",
+     "greek": "πλούσιος",
      "german": ""
     },
     {
-     "greek": "υπάλληλος",
+     "greek": "λογαριασμός",
+     "article": "ο",
+     "german": "die Rechnung"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "μήνας",
+   "article": "ο",
+   "pos": "Nomen",
+   "german": "der Monat",
+   "picture": {
+    "emoji": "📆"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Τον άλλο **μήνα** πάω στην Ελλάδα.",
+     "de": "Nächsten **Monat** fahre ich nach Griechenland."
+    },
+    {
+     "el": "Ο Μάιος είναι ο πιο ωραίος **μήνας**.",
+     "de": "Der Mai ist der schönste **Monat**."
+    },
+    {
+     "el": "Μένω εδώ έξι **μήνες**.",
+     "de": "Ich wohne seit sechs **Monaten** hier."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "εβδομάδα",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "χρόνος",
      "article": "ο",
      "german": ""
+    },
+    {
+     "greek": "μέρα",
+     "article": "η",
+     "german": ""
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "Σαββατοκύριακο",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "das Wochenende",
+   "picture": {
+    "emoji": "🏖️"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Καλό **Σαββατοκύριακο**!",
+     "de": "Schönes **Wochenende**!"
+    },
+    {
+     "el": "Τι κάνεις το **Σαββατοκύριακο**;",
+     "de": "Was machst du am **Wochenende**?"
+    },
+    {
+     "el": "Το **Σαββατοκύριακο** πάμε στο χωριό.",
+     "de": "Am **Wochenende** fahren wir ins Dorf."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "εβδομάδα",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "διακοπές",
+     "article": "οι",
+     "german": "der Urlaub"
+    },
+    {
+     "greek": "Δευτέρα",
+     "article": "η",
+     "german": "der Montag",
+     "note": "Gegenteil"
     }
    ],
    "memory_tip": {
     "kind": "Eselsbrücke",
-    "text": "τράπεζα war früher der Tisch des Geldwechslers: Daher auch **τραπέζι** (der Tisch)."
+    "text": "Σάββατο (Samstag) + Κυριακή (Sonntag) zusammengeklebt = **Wochenende**."
    },
    "source": "verwandt"
   },
   {
-   "greek": "βαλίτσα",
+   "greek": "φωνή",
    "article": "η",
    "pos": "Nomen",
-   "german": "der Koffer",
-   "gender_note": "Achtung: im Deutschen „der Koffer“.",
+   "german": "die Stimme",
    "picture": {
-    "emoji": "🧳",
-    "wiki": "Baggage"
+    "emoji": "🗣️"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Η **βαλίτσα** μου είναι πολύ βαριά.",
-     "de": "Mein **Koffer** ist sehr schwer."
+     "el": "Έχεις ωραία **φωνή**.",
+     "de": "Du hast eine schöne **Stimme**."
     },
     {
-     "el": "Ετοιμάζω τη **βαλίτσα**.",
-     "de": "Ich packe den **Koffer**."
+     "el": "Μίλα με χαμηλή **φωνή**.",
+     "de": "Sprich mit leiser **Stimme**."
     },
     {
-     "el": "Χάθηκε η **βαλίτσα** μου!",
-     "de": "Mein **Koffer** ist verloren gegangen!"
+     "el": "Άκουσα τη **φωνή** της στο τηλέφωνο.",
+     "de": "Ich habe ihre **Stimme** am Telefon gehört."
     }
    ],
    "synonyms": [
     {
-     "greek": "τσάντα",
+     "greek": "φωνάζω",
+     "german": ""
+    },
+    {
+     "greek": "τραγουδάω",
+     "german": "singen",
+     "article": ""
+    },
+    {
+     "greek": "σιωπή",
      "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "ταξίδι",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "ετοιμάζω",
-     "german": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "κρεβάτι",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "das Bett",
-   "picture": {
-    "emoji": "🛏️",
-    "wiki": "Bed"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Πάω στο **κρεβάτι**.",
-     "de": "Ich gehe ins **Bett**."
-    },
-    {
-     "el": "Το **κρεβάτι** είναι πολύ άνετο.",
-     "de": "Das **Bett** ist sehr bequem."
-    },
-    {
-     "el": "Η γάτα κοιμάται στο **κρεβάτι** μου.",
-     "de": "Die Katze schläft in meinem **Bett**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "υπνοδωμάτιο",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "κοιμάμαι",
-     "german": ""
-    },
-    {
-     "greek": "καναπές",
-     "article": "ο",
-     "german": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "τηλεόραση",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "der Fernseher, das Fernsehen",
-   "gender_note": "Achtung: im Deutschen „der Fernseher“.",
-   "picture": {
-    "emoji": "📺",
-    "wiki": "Television"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Βλέπω **τηλεόραση** το βράδυ.",
-     "de": "Abends sehe ich **fern**."
-    },
-    {
-     "el": "Άνοιξε την **τηλεόραση**!",
-     "de": "Mach den **Fernseher** an!"
-    },
-    {
-     "el": "Τι έχει η **τηλεόραση** απόψε;",
-     "de": "Was kommt heute Abend im **Fernsehen**?"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μεταδίδω",
-     "german": ""
-    },
-    {
-     "greek": "ραδιόφωνο",
-     "article": "το",
-     "german": "das Radio"
-    },
-    {
-     "greek": "ειδήσεις",
-     "article": "οι",
-     "german": "die Nachrichten"
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "τηλε (fern) + όραση (das Sehen) = **Fern-sehen**, genau wie im Deutschen."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "χειμώνας",
-   "article": "ο",
-   "pos": "Nomen",
-   "german": "der Winter",
-   "picture": {
-    "emoji": "❄️",
-    "wiki": "Winter"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Ο **χειμώνας** στην Ελλάδα είναι ήπιος.",
-     "de": "Der **Winter** in Griechenland ist mild."
-    },
-    {
-     "el": "Τον **χειμώνα** πάμε για σκι.",
-     "de": "Im **Winter** fahren wir Ski."
-    },
-    {
-     "el": "Μου αρέσει ο **χειμώνας**.",
-     "de": "Ich mag den **Winter**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "κρύος",
-     "german": ""
-    },
-    {
-     "greek": "χιόνι",
-     "article": "το",
-     "german": "der Schnee"
-    },
-    {
-     "greek": "καλοκαίρι",
-     "article": "το",
-     "german": "der Sommer",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "φως",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "das Licht",
-   "picture": {
-    "emoji": "🔦",
-    "wiki": "Light"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Άναψε το **φως**, παρακαλώ.",
-     "de": "Mach bitte das **Licht** an."
-    },
-    {
-     "el": "Το δωμάτιο έχει πολύ **φως**.",
-     "de": "Das Zimmer hat viel **Licht**."
-    },
-    {
-     "el": "Έσβησε το **φως**.",
-     "de": "Er hat das **Licht** ausgemacht."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "λάμπα",
-     "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "λάμπω",
-     "german": ""
-    },
-    {
-     "greek": "σκοτάδι",
-     "article": "το",
-     "german": "die Dunkelheit",
-     "note": "Gegenteil"
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "Wie in **Foto**: mit Licht gemalt (φως + γράφω)."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "μαθητής",
-   "article": "ο",
-   "pos": "Nomen",
-   "german": "der Schüler",
-   "picture": {
-    "emoji": "🎒"
-   },
-   "parts": [
-    {
-     "greek": "μαθαίνω",
-     "german": ""
-    }
-   ],
-   "sentences": [
-    {
-     "el": "Ο **μαθητής** διαβάζει.",
-     "de": "Der **Schüler** lernt."
-    },
-    {
-     "el": "Η τάξη έχει είκοσι **μαθητές**.",
-     "de": "Die Klasse hat zwanzig **Schüler**."
-    },
-    {
-     "el": "Είναι καλός **μαθητής**.",
-     "de": "Er ist ein guter **Schüler**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "φοιτητής",
-     "article": "ο",
-     "german": ""
-    },
-    {
-     "greek": "σχολείο",
-     "article": "το",
-     "german": ""
-    },
-    {
-     "greek": "δάσκαλος",
-     "article": "ο",
      "german": "",
      "note": "Gegenteil"
     }
    ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "πανεπιστήμιο",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "die Universität",
-   "gender_note": "Achtung: im Deutschen „die Universität“.",
-   "picture": {
-    "emoji": "🏛️",
-    "wiki": "University"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Σπουδάζω στο **πανεπιστήμιο**.",
-     "de": "Ich studiere an der **Universität**."
-    },
-    {
-     "el": "Το **πανεπιστήμιο** είναι μακριά.",
-     "de": "Die **Universität** ist weit weg."
-    },
-    {
-     "el": "Τελείωσα το **πανεπιστήμιο** πέρσι.",
-     "de": "Ich habe letztes Jahr die **Universität** abgeschlossen."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "σχολή",
-     "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "φοιτητής",
-     "article": "ο",
-     "german": ""
-    },
-    {
-     "greek": "σπουδάζω",
-     "german": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "ραντεβού",
-   "article": "το",
-   "pos": "Nomen",
-   "german": "die Verabredung, der Termin; das Date",
-   "gender_note": "Achtung: im Deutschen „die Verabredung“.",
-   "picture": {
-    "emoji": "📅"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Έχω **ραντεβού** με τον γιατρό.",
-     "de": "Ich habe einen **Termin** beim Arzt."
-    },
-    {
-     "el": "Πού είναι το **ραντεβού** μας;",
-     "de": "Wo ist unser **Treffpunkt**?"
-    },
-    {
-     "el": "Πάει σε **ραντεβού** απόψε.",
-     "de": "Sie hat heute Abend ein **Date**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "συναντάω",
-     "german": ""
-    },
-    {
-     "greek": "ώρα",
-     "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "γιατρός",
-     "article": "ο",
-     "german": ""
-    }
-   ],
-   "memory_tip": {
-    "kind": "klingt wie",
-    "text": "Aus dem Französischen **rendez-vous**, ganz wie im Deutschen."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "ιστορία",
-   "article": "η",
-   "pos": "Nomen",
-   "german": "die Geschichte",
-   "picture": {
-    "emoji": "📖"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Πες μου μια **ιστορία**!",
-     "de": "Erzähl mir eine **Geschichte**!"
-    },
-    {
-     "el": "Μου αρέσει η ελληνική **ιστορία**.",
-     "de": "Ich mag die griechische **Geschichte**."
-    },
-    {
-     "el": "Είναι μεγάλη **ιστορία**.",
-     "de": "Das ist eine lange **Geschichte**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "περιπέτεια",
-     "article": "η",
-     "german": ""
-    },
-    {
-     "greek": "παραμύθι",
-     "article": "το",
-     "german": "das Märchen"
-    },
-    {
-     "greek": "μύθος",
-     "article": "ο",
-     "german": "die Sage, der Mythos"
-    }
-   ],
    "memory_tip": {
     "kind": "gleiche Wurzel",
-    "text": "Dasselbe Wort wie **Histor**iker und **histor**isch."
+    "text": "Wie in Tele**fon**, Mikro**fon** und Sym**phon**ie."
    },
    "source": "verwandt"
   },
   {
-   "greek": "κόσμος",
+   "greek": "παππούς",
    "article": "ο",
    "pos": "Nomen",
-   "german": "die Welt; die Leute",
-   "gender_note": "Achtung: im Deutschen „die Welt“.",
+   "german": "der Opa, der Großvater",
    "picture": {
-    "emoji": "🌍",
-    "wiki": "Earth"
+    "emoji": "👴"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Έχει πολύ **κόσμο** στην παραλία.",
-     "de": "Am Strand sind viele **Leute**."
+     "el": "Ο **παππούς** μου είναι ογδόντα χρονών.",
+     "de": "Mein **Opa** ist achtzig Jahre alt."
     },
     {
-     "el": "Θέλω να γυρίσω όλο τον **κόσμο**.",
-     "de": "Ich möchte die ganze **Welt** bereisen."
+     "el": "Ο **παππούς** λέει ωραίες ιστορίες.",
+     "de": "**Opa** erzählt schöne Geschichten."
     },
     {
-     "el": "Τι θα πει ο **κόσμος**;",
-     "de": "Was werden die **Leute** sagen?"
+     "el": "Πάμε στον **παππού** την Κυριακή.",
+     "de": "Am Sonntag gehen wir zu **Opa**."
     }
    ],
    "synonyms": [
     {
-     "greek": "άνθρωπος",
+     "greek": "γιαγιά",
+     "article": "η",
+     "german": "die Oma"
+    },
+    {
+     "greek": "γέρος",
      "article": "ο",
      "german": ""
     },
     {
-     "greek": "χώρα",
+     "greek": "εγγονός",
+     "article": "ο",
+     "german": "der Enkel"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "πάρτι",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "die Party",
+   "gender_note": "Achtung: im Deutschen „die Party“.",
+   "picture": {
+    "emoji": "🎈",
+    "wiki": "Party"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Κάνω **πάρτι** το Σάββατο.",
+     "de": "Ich mache am Samstag eine **Party**."
+    },
+    {
+     "el": "Θα έρθεις στο **πάρτι**;",
+     "de": "Kommst du zur **Party**?"
+    },
+    {
+     "el": "Το **πάρτι** ήταν τέλειο!",
+     "de": "Die **Party** war super!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "γιορτή",
      "article": "η",
      "german": ""
     },
     {
-     "greek": "κοινό",
+     "greek": "διασκεδάζω",
+     "german": ""
+    },
+    {
+     "greek": "γενέθλια",
+     "article": "τα",
+     "german": ""
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "κρέας",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "das Fleisch",
+   "picture": {
+    "emoji": "🥩",
+    "wiki": "Meat"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Δεν τρώω **κρέας**.",
+     "de": "Ich esse kein **Fleisch**."
+    },
+    {
+     "el": "Το **κρέας** είναι πολύ νόστιμο.",
+     "de": "Das **Fleisch** ist sehr lecker."
+    },
+    {
+     "el": "Θέλω ένα κιλό **κρέας**.",
+     "de": "Ich möchte ein Kilo **Fleisch**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "κοκκινιστό",
      "article": "το",
      "german": ""
-    }
-   ],
-   "memory_tip": {
-    "kind": "gleiche Wurzel",
-    "text": "Wie **Kosmos**. Und **Kosmet**ik: die Ordnung, der Schmuck."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "καινούργιος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "neu (καινούργιος, καινούργια, καινούργιο)",
-   "picture": {
-    "emoji": "🆕"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Έχω **καινούργιο** κινητό.",
-     "de": "Ich habe ein **neues** Handy."
     },
     {
-     "el": "Αυτό το φόρεμα είναι **καινούργιο**;",
-     "de": "Ist das Kleid **neu**?"
+     "greek": "ψάρι",
+     "article": "το",
+     "german": "der Fisch"
     },
     {
-     "el": "Μένουμε σε **καινούργιο** σπίτι.",
-     "de": "Wir wohnen in einem **neuen** Haus."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "νέος",
-     "german": ""
-    },
-    {
-     "greek": "φρέσκος",
-     "german": "frisch"
-    },
-    {
-     "greek": "παλιός",
-     "german": "",
+     "greek": "χορτοφάγος",
+     "article": "ο",
+     "german": "der Vegetarier",
      "note": "Gegenteil"
     }
    ],
    "source": "verwandt"
   },
   {
-   "greek": "ωραίος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "schön, toll (ωραίος, ωραία, ωραίο)",
+   "greek": "αέρας",
+   "article": "ο",
+   "pos": "Nomen",
+   "german": "der Wind; die Luft",
    "picture": {
-    "emoji": "😍"
+    "emoji": "🌬️"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Τι **ωραία** μέρα!",
-     "de": "Was für ein **schöner** Tag!"
+     "el": "Σήμερα έχει πολύ **αέρα**.",
+     "de": "Heute ist es sehr **windig**."
     },
     {
-     "el": "Η ταινία ήταν πολύ **ωραία**.",
-     "de": "Der Film war sehr **schön**."
+     "el": "Χρειάζομαι καθαρό **αέρα**.",
+     "de": "Ich brauche frische **Luft**."
     },
     {
-     "el": "**Ωραία**, πάμε!",
-     "de": "**Gut**, gehen wir!"
+     "el": "Ο **αέρας** είναι κρύος.",
+     "de": "Der **Wind** ist kalt."
     }
    ],
    "synonyms": [
     {
-     "greek": "όμορφος",
+     "greek": "καιρός",
+     "article": "ο",
      "german": ""
     },
     {
-     "greek": "καλός",
+     "greek": "κύμα",
+     "article": "το",
      "german": ""
     },
-    {
-     "greek": "άσχημος",
-     "german": "",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "κουρασμένος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "müde (κουρασμένος, κουρασμένη, κουρασμένο)",
-   "picture": {
-    "emoji": "😴"
-   },
-   "parts": [
-    {
-     "greek": "κουράζω",
-     "german": ""
-    }
-   ],
-   "sentences": [
-    {
-     "el": "Είμαι πολύ **κουρασμένη**.",
-     "de": "Ich bin sehr **müde**."
-    },
-    {
-     "el": "Φαίνεσαι **κουρασμένος**.",
-     "de": "Du siehst **müde** aus."
-    },
-    {
-     "el": "Μετά τη δουλειά είμαστε όλοι **κουρασμένοι**.",
-     "de": "Nach der Arbeit sind wir alle **müde**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "κουράζω",
-     "german": ""
-    },
-    {
-     "greek": "νυστάζω",
-     "german": "schläfrig sein"
-    },
-    {
-     "greek": "ξεκούραστος",
-     "german": "ausgeruht",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "ζεστός",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "warm, heiß (ζεστός, ζεστή, ζεστό)",
-   "picture": {
-    "emoji": "🔥"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Θέλω ένα **ζεστό** τσάι.",
-     "de": "Ich möchte einen **heißen** Tee."
-    },
-    {
-     "el": "Το νερό είναι **ζεστό**.",
-     "de": "Das Wasser ist **warm**."
-    },
-    {
-     "el": "Φοράω **ζεστά** ρούχα.",
-     "de": "Ich trage **warme** Kleidung."
-    }
-   ],
-   "synonyms": [
     {
      "greek": "ζέστη",
      "article": "η",
      "german": "die Hitze, die Wärme"
+    }
+   ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Aero**bic und **Aero**dynamik."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ζέστη",
+   "article": "η",
+   "pos": "Nomen",
+   "german": "die Hitze, die Wärme",
+   "picture": {
+    "emoji": "🥵"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Κάνει πολλή **ζέστη** σήμερα.",
+     "de": "Heute ist es sehr **heiß**."
+    },
+    {
+     "el": "Δεν αντέχω τη **ζέστη**.",
+     "de": "Ich halte die **Hitze** nicht aus."
+    },
+    {
+     "el": "Τον Αύγουστο έχει μεγάλη **ζέστη**.",
+     "de": "Im August ist große **Hitze**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "ζεστός",
+     "german": ""
     },
     {
      "greek": "ήλιος",
@@ -2466,212 +2024,870 @@
      "german": ""
     },
     {
-     "greek": "κρύος",
-     "german": "",
+     "greek": "κρύο",
+     "article": "το",
+     "german": "die Kälte",
      "note": "Gegenteil"
     }
    ],
    "source": "verwandt"
   },
   {
-   "greek": "απλός",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "einfach (απλός, απλή, απλό)",
+   "greek": "γυαλιά",
+   "article": "τα",
+   "pos": "Nomen",
+   "german": "die Brille (nur Mehrzahl)",
    "picture": {
-    "emoji": "🟢"
+    "emoji": "👓",
+    "wiki": "Glasses"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Είναι πολύ **απλό**.",
-     "de": "Das ist ganz **einfach**."
+     "el": "Φοράω **γυαλιά**.",
+     "de": "Ich trage eine **Brille**."
     },
     {
-     "el": "Μου αρέσει η **απλή** ζωή.",
-     "de": "Ich mag das **einfache** Leben."
+     "el": "Πού είναι τα **γυαλιά** μου;",
+     "de": "Wo ist meine **Brille**?"
     },
     {
-     "el": "Ένα **απλό** εισιτήριο, παρακαλώ.",
-     "de": "Eine **einfache** Fahrkarte, bitte."
+     "el": "Πάρε τα **γυαλιά** ηλίου!",
+     "de": "Nimm die Sonnen**brille** mit!"
     }
    ],
    "synonyms": [
     {
-     "greek": "εύκολος",
-     "german": "leicht, einfach"
-    },
-    {
-     "greek": "ξεκάθαρος",
+     "greek": "μάτι",
+     "article": "το",
      "german": ""
     },
     {
-     "greek": "δύσκολος",
-     "german": "",
-     "note": "Gegenteil"
+     "greek": "γυαλιά ηλίου",
+     "article": "τα",
+     "german": "die Sonnenbrille"
+    },
+    {
+     "greek": "φοράω",
+     "german": ""
     }
    ],
    "source": "verwandt"
   },
   {
-   "greek": "χρήσιμος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "nützlich (χρήσιμος, χρήσιμη, χρήσιμο)",
+   "greek": "χρώμα",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "die Farbe",
+   "gender_note": "Achtung: im Deutschen „die Farbe“.",
    "picture": {
-    "emoji": "🧰"
+    "emoji": "🌈"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Αυτή η λέξη είναι πολύ **χρήσιμη**.",
-     "de": "Dieses Wort ist sehr **nützlich**."
+     "el": "Ποιο είναι το αγαπημένο σου **χρώμα**;",
+     "de": "Was ist deine Lieblings**farbe**?"
     },
     {
-     "el": "Ένα **χρήσιμο** βιβλίο.",
-     "de": "Ein **nützliches** Buch."
+     "el": "Μου αρέσει αυτό το **χρώμα**.",
+     "de": "Mir gefällt diese **Farbe**."
     },
     {
-     "el": "Ήταν πολύ **χρήσιμο**, ευχαριστώ!",
-     "de": "Das war sehr **nützlich**, danke!"
+     "el": "Το σπίτι έχει ωραία **χρώματα**.",
+     "de": "Das Haus hat schöne **Farben**."
     }
    ],
    "synonyms": [
     {
-     "greek": "σημαντικός",
+     "greek": "μπογιά",
+     "article": "η",
      "german": ""
     },
     {
-     "greek": "χρησιμοποιώ",
+     "greek": "κόκκινος",
      "german": ""
     },
     {
-     "greek": "άχρηστος",
-     "german": "nutzlos",
-     "note": "Gegenteil"
+     "greek": "βάφω",
+     "german": "streichen, färben"
     }
    ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Chrom** und **chromat**isch."
+   },
    "source": "verwandt"
   },
   {
-   "greek": "ευγενικός",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "höflich, freundlich (ευγενικός, ευγενική, ευγενικό)",
+   "greek": "σύννεφο",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "die Wolke",
+   "gender_note": "Achtung: im Deutschen „die Wolke“.",
    "picture": {
-    "emoji": "🎩"
+    "emoji": "☁️",
+    "wiki": "Cloud"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Ο υπάλληλος ήταν πολύ **ευγενικός**.",
-     "de": "Der Angestellte war sehr **höflich**."
+     "el": "Δεν έχει ούτε ένα **σύννεφο**.",
+     "de": "Es gibt keine einzige **Wolke**."
     },
     {
-     "el": "Είσαι πολύ **ευγενική**.",
-     "de": "Du bist sehr **freundlich**."
+     "el": "Έρχονται μαύρα **σύννεφα**.",
+     "de": "Es kommen schwarze **Wolken**."
     },
     {
-     "el": "Ένας **ευγενικός** κύριος με βοήθησε.",
-     "de": "Ein **höflicher** Herr hat mir geholfen."
+     "el": "Ο ουρανός είναι γεμάτος **σύννεφα**.",
+     "de": "Der Himmel ist voller **Wolken**."
     }
    ],
    "synonyms": [
     {
-     "greek": "συμπαθητικός",
+     "greek": "νέφος",
+     "article": "το",
      "german": ""
     },
     {
-     "greek": "φιλικός",
+     "greek": "βροχή",
+     "article": "η",
      "german": ""
     },
     {
-     "greek": "αγενής",
-     "german": "unhöflich",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "έξυπνος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "klug, schlau (έξυπνος, έξυπνη, έξυπνο)",
-   "picture": {
-    "emoji": "🦉"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Είναι πολύ **έξυπνο** παιδί.",
-     "de": "Er ist ein sehr **kluges** Kind."
-    },
-    {
-     "el": "Τι **έξυπνη** ιδέα!",
-     "de": "Was für eine **schlaue** Idee!"
-    },
-    {
-     "el": "Η γάτα μου είναι **έξυπνη**.",
-     "de": "Meine Katze ist **schlau**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μαθητής",
+     "greek": "ήλιος",
      "article": "ο",
-     "german": "der Schüler"
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "εκδρομή",
+   "article": "η",
+   "pos": "Nomen",
+   "german": "der Ausflug",
+   "gender_note": "Achtung: im Deutschen „der Ausflug“.",
+   "picture": {
+    "emoji": "🥾"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Την Κυριακή πάμε **εκδρομή**.",
+     "de": "Am Sonntag machen wir einen **Ausflug**."
     },
     {
-     "greek": "τρελός",
+     "el": "Η **εκδρομή** στο βουνό ήταν υπέροχη.",
+     "de": "Der **Ausflug** in die Berge war wunderbar."
+    },
+    {
+     "el": "Το σχολείο οργανώνει μια **εκδρομή**.",
+     "de": "Die Schule organisiert einen **Ausflug**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "ταξίδι",
+     "article": "το",
      "german": ""
     },
     {
-     "greek": "χαζός",
+     "greek": "βόλτα",
+     "article": "η",
+     "german": "der Spaziergang"
+    },
+    {
+     "greek": "περιπέτεια",
+     "article": "η",
+     "german": ""
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "πόδι",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "der Fuß, das Bein",
+   "gender_note": "Achtung: im Deutschen „der Fuß“.",
+   "picture": {
+    "emoji": "🦶"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Με πονάει το **πόδι** μου.",
+     "de": "Mir tut der **Fuß** weh."
+    },
+    {
+     "el": "Πάμε με τα **πόδια**.",
+     "de": "Wir gehen zu **Fuß**."
+    },
+    {
+     "el": "Έσπασε το **πόδι** του.",
+     "de": "Er hat sich das **Bein** gebrochen."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "χέρι",
+     "article": "το",
+     "german": "die Hand, der Arm"
+    },
+    {
+     "greek": "περπατάω",
+     "german": ""
+    },
+    {
+     "greek": "ποδήλατο",
+     "article": "το",
+     "german": ""
+    }
+   ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Pod**est und **Pod**ologe (Fußpfleger)."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "θέατρο",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "das Theater",
+   "picture": {
+    "emoji": "🎭",
+    "wiki": "Theatre of Epidaurus"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Πάμε στο **θέατρο** απόψε.",
+     "de": "Wir gehen heute Abend ins **Theater**."
+    },
+    {
+     "el": "Το αρχαίο **θέατρο** είναι πολύ μεγάλο.",
+     "de": "Das antike **Theater** ist sehr groß."
+    },
+    {
+     "el": "Μου αρέσει το **θέατρο**.",
+     "de": "Ich mag **Theater**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "παράσταση",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "σκηνή",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "σινεμά",
+     "article": "το",
+     "german": "das Kino"
+    }
+   ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "θέατρο kommt von θεάομαι (anschauen): ein Ort zum Zuschauen."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ντομάτα",
+   "article": "η",
+   "pos": "Nomen",
+   "german": "die Tomate",
+   "picture": {
+    "emoji": "🍅",
+    "wiki": "Tomato"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Θέλω ένα κιλό **ντομάτες**.",
+     "de": "Ich möchte ein Kilo **Tomaten**."
+    },
+    {
+     "el": "Η ελληνική **ντομάτα** είναι πολύ νόστιμη.",
+     "de": "Die griechische **Tomate** ist sehr lecker."
+    },
+    {
+     "el": "Βάζω **ντομάτα** στη σαλάτα.",
+     "de": "Ich tue **Tomate** in den Salat."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "σάλτσα",
+     "article": "η",
+     "german": ""
+    },
+    {
+     "greek": "σαλάτα",
+     "article": "η",
+     "german": "der Salat"
+    },
+    {
+     "greek": "αγγούρι",
+     "article": "το",
+     "german": "die Gurke"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "ταχυδρομείο",
+   "article": "το",
+   "pos": "Nomen",
+   "german": "die Post (Amt)",
+   "gender_note": "Achtung: im Deutschen „die Post“.",
+   "picture": {
+    "emoji": "📮",
+    "wiki": "Post office"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Πάω στο **ταχυδρομείο**.",
+     "de": "Ich gehe zur **Post**."
+    },
+    {
+     "el": "Το **ταχυδρομείο** κλείνει στις δύο.",
+     "de": "Die **Post** schließt um zwei."
+    },
+    {
+     "el": "Το έστειλα με το **ταχυδρομείο**.",
+     "de": "Ich habe es mit der **Post** geschickt."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "δέμα",
+     "article": "το",
+     "german": ""
+    },
+    {
+     "greek": "γράμμα",
+     "article": "το",
+     "german": ""
+    },
+    {
+     "greek": "φάκελος",
+     "article": "ο",
+     "german": ""
+    }
+   ],
+   "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "ταχύς (schnell) + δρόμος (Weg) = der „schnelle Weg“. ταχύς kennst du aus **Tacho**."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "ίδιος",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "gleich, derselbe (ίδιος, ίδια, ίδιο)",
+   "picture": {
+    "emoji": "👯"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Έχουμε το **ίδιο** φόρεμα!",
+     "de": "Wir haben **dasselbe** Kleid!"
+    },
+    {
+     "el": "Είναι πάντα η **ίδια** ιστορία.",
+     "de": "Es ist immer **dieselbe** Geschichte."
+    },
+    {
+     "el": "Εγώ ο **ίδιος** το είδα.",
+     "de": "Ich habe es **selbst** gesehen."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "ακριβώς",
+     "german": ""
+    },
+    {
+     "greek": "μαζί",
+     "german": ""
+    },
+    {
+     "greek": "διαφορετικός",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "γνωστός",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "bekannt (γνωστός, γνωστή, γνωστό)",
+   "picture": {
+    "emoji": "🔔"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Είναι πολύ **γνωστός** τραγουδιστής.",
+     "de": "Er ist ein sehr **bekannter** Sänger."
+    },
+    {
+     "el": "Αυτό το μαγαζί είναι **γνωστό**.",
+     "de": "Dieser Laden ist **bekannt**."
+    },
+    {
+     "el": "Είναι μια **γνωστή** μου.",
+     "de": "Sie ist eine **Bekannte** von mir."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "διάσημος",
+     "german": ""
+    },
+    {
+     "greek": "ξέρω",
+     "german": ""
+    },
+    {
+     "greek": "άγνωστος",
+     "german": "unbekannt, fremd (άγνωστος, άγνωστη, άγνωστο)",
+     "note": "Gegenteil",
+     "article": ""
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "άγνωστος",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "unbekannt, fremd (άγνωστος, άγνωστη, άγνωστο)",
+   "picture": {
+    "emoji": "👤"
+   },
+   "parts": [
+    {
+     "greek": "γνωστός",
+     "german": "bekannt (γνωστός, γνωστή, γνωστό)",
+     "article": ""
+    }
+   ],
+   "sentences": [
+    {
+     "el": "Μου τηλεφώνησε ένας **άγνωστος**.",
+     "de": "Ein **Unbekannter** hat mich angerufen."
+    },
+    {
+     "el": "Είναι μια **άγνωστη** λέξη για μένα.",
+     "de": "Das ist ein **unbekanntes** Wort für mich."
+    },
+    {
+     "el": "Δεν μιλάω με **αγνώστους**.",
+     "de": "Ich spreche nicht mit **Fremden**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "περίεργος",
+     "german": ""
+    },
+    {
+     "greek": "μυστηριώδης",
+     "german": ""
+    },
+    {
+     "greek": "γνωστός",
+     "german": "bekannt (γνωστός, γνωστή, γνωστό)",
+     "note": "Gegenteil",
+     "article": ""
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "υπέροχος",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "wunderbar, herrlich (υπέροχος, υπέροχη, υπέροχο)",
+   "picture": {
+    "emoji": "🌅"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Τι **υπέροχη** μέρα!",
+     "de": "Was für ein **herrlicher** Tag!"
+    },
+    {
+     "el": "Ήταν ένα **υπέροχο** ταξίδι.",
+     "de": "Es war eine **wunderbare** Reise."
+    },
+    {
+     "el": "Είσαι **υπέροχος**!",
+     "de": "Du bist **wunderbar**!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "καταπληκτικός",
+     "german": ""
+    },
+    {
+     "greek": "ωραίος",
+     "german": ""
+    },
+    {
+     "greek": "απαίσιος",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "βρόμικος",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "schmutzig (βρόμικος, βρόμικη, βρόμικο)",
+   "picture": {
+    "emoji": "🧦"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Τα ρούχα είναι **βρόμικα**.",
+     "de": "Die Kleider sind **schmutzig**."
+    },
+    {
+     "el": "Το ποτήρι είναι **βρόμικο**.",
+     "de": "Das Glas ist **schmutzig**."
+    },
+    {
+     "el": "Μην πατάς με **βρόμικα** παπούτσια!",
+     "de": "Tritt nicht mit **schmutzigen** Schuhen auf!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "άσχημος",
+     "german": ""
+    },
+    {
+     "greek": "σκουπίδια",
+     "article": "τα",
+     "german": "der Müll"
+    },
+    {
+     "greek": "καθαρός",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "συνηθισμένος",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "gewöhnlich, üblich; gewöhnt (συνηθισμένος, συνηθισμένη, συνηθισμένο)",
+   "picture": {
+    "emoji": "🔄"
+   },
+   "parts": [
+    {
+     "greek": "συνήθως",
+     "german": ""
+    }
+   ],
+   "sentences": [
+    {
+     "el": "Ήταν μια **συνηθισμένη** μέρα.",
+     "de": "Es war ein **gewöhnlicher** Tag."
+    },
+    {
+     "el": "Δεν είναι κάτι **συνηθισμένο**.",
+     "de": "Das ist nichts **Gewöhnliches**."
+    },
+    {
+     "el": "Είμαι **συνηθισμένη** στη ζέστη.",
+     "de": "Ich bin an die Hitze **gewöhnt**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "συνήθως",
+     "german": ""
+    },
+    {
+     "greek": "απλός",
+     "german": ""
+    },
+    {
+     "greek": "ιδιαίτερος",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "κοντός",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "kurz; klein (Menschen) (κοντός, κοντή, κοντό)",
+   "picture": {
+    "emoji": "📐"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Είμαι λίγο **κοντή**.",
+     "de": "Ich bin ein bisschen **klein**."
+    },
+    {
+     "el": "Φοράει μια **κοντή** φούστα.",
+     "de": "Sie trägt einen **kurzen** Rock."
+    },
+    {
+     "el": "Ο δρόμος είναι **κοντός**.",
+     "de": "Der Weg ist **kurz**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "μικρός",
+     "german": ""
+    },
+    {
+     "greek": "κοντά μαλλιά",
+     "german": ""
+    },
+    {
+     "greek": "ψηλός",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "νευρικός",
+   "article": "",
+   "pos": "Adjektiv",
+   "german": "nervös; gereizt (νευρικός, νευρική, νευρικό)",
+   "picture": {
+    "emoji": "😠"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Είμαι **νευρική** πριν από την εξέταση.",
+     "de": "Ich bin vor der Prüfung **nervös**."
+    },
+    {
+     "el": "Γιατί είσαι τόσο **νευρικός** σήμερα;",
+     "de": "Warum bist du heute so **gereizt**?"
+    },
+    {
+     "el": "Ο σκύλος είναι **νευρικός** με τους ξένους.",
+     "de": "Der Hund ist bei Fremden **nervös**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "νευρικά",
+     "german": ""
+    },
+    {
+     "greek": "άγχος",
+     "article": "το",
+     "german": "der Stress"
+    },
+    {
+     "greek": "ήρεμος",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "νεύρο = **Nerv**, wie in **Neuro**logie."
+   },
+   "source": "verwandt"
+  },
+  {
+   "greek": "λίγο",
+   "article": "",
+   "pos": "Adverb",
+   "german": "ein bisschen, etwas",
+   "picture": {
+    "emoji": "🤏"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Μιλάω **λίγο** ελληνικά.",
+     "de": "Ich spreche **ein bisschen** Griechisch."
+    },
+    {
+     "el": "Περίμενε **λίγο**!",
+     "de": "Warte **kurz**!"
+    },
+    {
+     "el": "Θέλω **λίγο** νερό.",
+     "de": "Ich möchte **etwas** Wasser."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "σχεδόν",
+     "german": ""
+    },
+    {
+     "greek": "κάπως",
+     "german": ""
+    },
+    {
+     "greek": "πολύ",
+     "german": "sehr, viel",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "περίπου",
+   "article": "",
+   "pos": "Adverb",
+   "german": "ungefähr, etwa",
+   "picture": {
+    "emoji": "〰️"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Είναι **περίπου** δέκα χιλιόμετρα.",
+     "de": "Es sind **ungefähr** zehn Kilometer."
+    },
+    {
+     "el": "Θα έρθω **περίπου** στις οκτώ.",
+     "de": "Ich komme **etwa** um acht."
+    },
+    {
+     "el": "Κοστίζει **περίπου** είκοσι ευρώ.",
+     "de": "Es kostet **ungefähr** zwanzig Euro."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "σχεδόν",
+     "german": ""
+    },
+    {
+     "greek": "κάπως",
+     "german": ""
+    },
+    {
+     "greek": "ακριβώς",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "σιγά",
+   "article": "",
+   "pos": "Adverb",
+   "german": "langsam; leise",
+   "picture": {
+    "emoji": "🐢"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Σιγά**, το μωρό κοιμάται!",
+     "de": "**Leise**, das Baby schläft!"
+    },
+    {
+     "el": "**Σιγά σιγά** μαθαίνω.",
+     "de": "**Nach und nach** lerne ich."
+    },
+    {
+     "el": "Οδήγα **σιγά**!",
+     "de": "Fahr **langsam**!"
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "αργά",
+     "german": ""
+    },
+    {
+     "greek": "ήσυχος",
+     "german": ""
+    },
+    {
+     "greek": "γρήγορα",
      "german": "",
      "note": "Gegenteil"
     }
    ],
    "memory_tip": {
     "kind": "Eselsbrücke",
-    "text": "έξ-υπνος heißt eigentlich „aus dem Schlaf“ (ύπνος): Wer **hellwach** ist, ist klug."
+    "text": "**Σιγά σιγά** hörst du in Griechenland ständig: „immer mit der Ruhe“."
    },
    "source": "verwandt"
   },
   {
-   "greek": "φτωχός",
+   "greek": "μέσα",
    "article": "",
-   "pos": "Adjektiv",
-   "german": "arm (φτωχός, φτωχή, φτωχό)",
+   "pos": "Adverb",
+   "german": "drinnen, hinein; in",
    "picture": {
-    "emoji": "🪙"
+    "emoji": "📦"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "Ήταν μια **φτωχή** οικογένεια.",
-     "de": "Es war eine **arme** Familie."
+     "el": "Έλα **μέσα**!",
+     "de": "Komm **herein**!"
     },
     {
-     "el": "Ο **φτωχός** μου!",
-     "de": "Du **Armer**!"
+     "el": "Τα παιδιά παίζουν **μέσα**.",
+     "de": "Die Kinder spielen **drinnen**."
     },
     {
-     "el": "Δεν είναι **φτωχή** χώρα.",
-     "de": "Es ist kein **armes** Land."
+     "el": "Τα κλειδιά είναι **μέσα** στην τσάντα.",
+     "de": "Die Schlüssel sind **in** der Tasche."
     }
    ],
    "synonyms": [
     {
-     "greek": "δυστυχισμένος",
+     "greek": "εδώ",
      "german": ""
     },
     {
-     "greek": "λίγος",
+     "greek": "ανάμεσα",
      "german": ""
     },
     {
-     "greek": "πλούσιος",
+     "greek": "έξω",
      "german": "",
      "note": "Gegenteil"
     }
@@ -2679,448 +2895,202 @@
    "source": "verwandt"
   },
   {
-   "greek": "γεμάτος",
-   "article": "",
-   "pos": "Adjektiv",
-   "german": "voll (γεμάτος, γεμάτη, γεμάτο)",
-   "picture": {
-    "emoji": "🍷"
-   },
-   "parts": [
-    {
-     "greek": "γεμίζω",
-     "german": ""
-    }
-   ],
-   "sentences": [
-    {
-     "el": "Το ποτήρι είναι **γεμάτο**.",
-     "de": "Das Glas ist **voll**."
-    },
-    {
-     "el": "Το λεωφορείο είναι **γεμάτο** κόσμο.",
-     "de": "Der Bus ist **voller** Leute."
-    },
-    {
-     "el": "Είμαι **γεμάτη**, δεν τρώω άλλο.",
-     "de": "Ich bin **satt**, ich esse nichts mehr."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "γεμίζω",
-     "german": ""
-    },
-    {
-     "greek": "πολύς",
-     "german": ""
-    },
-    {
-     "greek": "άδειος",
-     "german": "leer",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "ναι",
-   "article": "",
-   "pos": "Ausdruck",
-   "german": "ja",
-   "picture": {
-    "emoji": "👍"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Ναι**, θέλω!",
-     "de": "**Ja**, ich will!"
-    },
-    {
-     "el": "— Είσαι καλά; — **Ναι**.",
-     "de": "„Geht es dir gut?“ „**Ja**.“"
-    },
-    {
-     "el": "**Ναι**, βέβαια!",
-     "de": "**Ja**, natürlich!"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μάλιστα",
-     "german": ""
-    },
-    {
-     "greek": "βέβαια",
-     "german": "natürlich"
-    },
-    {
-     "greek": "όχι",
-     "german": "nein; nicht",
-     "note": "Gegenteil",
-     "article": ""
-    }
-   ],
-   "memory_tip": {
-    "kind": "falscher Freund",
-    "text": "**Ναι** klingt wie „nee“, heißt aber **ja**! Nein heißt όχι."
-   },
-   "source": "verwandt"
-  },
-  {
-   "greek": "όχι",
-   "article": "",
-   "pos": "Ausdruck",
-   "german": "nein; nicht",
-   "picture": {
-    "emoji": "👎"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Όχι**, ευχαριστώ.",
-     "de": "**Nein**, danke."
-    },
-    {
-     "el": "**Όχι** σήμερα.",
-     "de": "**Nicht** heute."
-    },
-    {
-     "el": "— Πεινάς; — **Όχι**.",
-     "de": "„Hast du Hunger?“ „**Nein**.“"
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "ποτέ",
-     "german": ""
-    },
-    {
-     "greek": "καθόλου",
-     "german": "überhaupt nicht"
-    },
-    {
-     "greek": "ναι",
-     "german": "ja",
-     "note": "Gegenteil",
-     "article": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "συγγνώμη",
-   "article": "",
-   "pos": "Ausdruck",
-   "german": "Entschuldigung, Verzeihung",
-   "picture": {
-    "emoji": "🙇"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Συγγνώμη**, πού είναι η στάση;",
-     "de": "**Entschuldigung**, wo ist die Haltestelle?"
-    },
-    {
-     "el": "**Συγγνώμη** που άργησα.",
-     "de": "**Entschuldige**, dass ich zu spät bin."
-    },
-    {
-     "el": "Ζητάω **συγγνώμη**.",
-     "de": "Ich bitte um **Verzeihung**."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "λυπάμαι",
-     "german": ""
-    },
-    {
-     "greek": "ευχαριστώ",
-     "german": "danken; ευχαριστώ = danke",
-     "article": ""
-    },
-    {
-     "greek": "παρακαλώ",
-     "german": "bitte"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "επειδή",
-   "article": "",
-   "pos": "Konjunktion",
-   "german": "weil",
-   "picture": {
-    "emoji": "🔗"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Μένω σπίτι **επειδή** βρέχει.",
-     "de": "Ich bleibe zu Hause, **weil** es regnet."
-    },
-    {
-     "el": "**Επειδή** είμαι κουρασμένη, πάω για ύπνο.",
-     "de": "**Weil** ich müde bin, gehe ich schlafen."
-    },
-    {
-     "el": "Ήρθα **επειδή** σε θέλω.",
-     "de": "Ich bin gekommen, **weil** ich dich will."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "αφού",
-     "german": ""
-    },
-    {
-     "greek": "γιατί",
-     "german": "warum, weil"
-    },
-    {
-     "greek": "όταν",
-     "german": "wenn, als",
-     "article": ""
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "όταν",
-   "article": "",
-   "pos": "Konjunktion",
-   "german": "wenn, als",
-   "picture": {
-    "emoji": "🕰️"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "**Όταν** βρέχει, μένω σπίτι.",
-     "de": "**Wenn** es regnet, bleibe ich zu Hause."
-    },
-    {
-     "el": "**Όταν** ήμουν μικρή, έμενα στην Κρήτη.",
-     "de": "**Als** ich klein war, wohnte ich auf Kreta."
-    },
-    {
-     "el": "Πάρε με τηλέφωνο **όταν** φτάσεις.",
-     "de": "Ruf mich an, **wenn** du ankommst."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "αφού",
-     "german": ""
-    },
-    {
-     "greek": "μόλις",
-     "german": "sobald"
-    },
-    {
-     "greek": "τότε",
-     "german": "damals, dann"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "χωρίς",
-   "article": "",
-   "pos": "Präposition",
-   "german": "ohne",
-   "picture": {
-    "emoji": "🚫"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Καφέ **χωρίς** ζάχαρη, παρακαλώ.",
-     "de": "Kaffee **ohne** Zucker, bitte."
-    },
-    {
-     "el": "Δεν μπορώ **χωρίς** εσένα.",
-     "de": "Ich kann nicht **ohne** dich."
-    },
-    {
-     "el": "Έφυγε **χωρίς** να πει τίποτα.",
-     "de": "Er ist gegangen, **ohne** etwas zu sagen."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "εκτός",
-     "german": ""
-    },
-    {
-     "greek": "μόνο",
-     "german": "nur",
-     "article": ""
-    },
-    {
-     "greek": "με",
-     "german": "mit",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "μόνο",
+   "greek": "μακριά",
    "article": "",
    "pos": "Adverb",
-   "german": "nur",
-   "picture": {
-    "emoji": "☝️"
-   },
-   "parts": [],
-   "sentences": [
-    {
-     "el": "Έχω **μόνο** δέκα ευρώ.",
-     "de": "Ich habe **nur** zehn Euro."
-    },
-    {
-     "el": "**Μόνο** ένα λεπτό!",
-     "de": "**Nur** eine Minute!"
-    },
-    {
-     "el": "Μιλάω **μόνο** λίγα ελληνικά.",
-     "de": "Ich spreche **nur** ein bisschen Griechisch."
-    }
-   ],
-   "synonyms": [
-    {
-     "greek": "μονάχα",
-     "german": ""
-    },
-    {
-     "greek": "εκτός",
-     "german": ""
-    },
-    {
-     "greek": "επίσης",
-     "german": "auch",
-     "note": "Gegenteil"
-    }
-   ],
-   "source": "verwandt"
-  },
-  {
-   "greek": "κοιτάζω",
-   "article": "",
-   "pos": "Verb",
-   "german": "anschauen, ansehen; schauen",
+   "german": "weit (weg), fern",
    "picture": {
     "emoji": "🔭"
    },
    "parts": [],
    "sentences": [
     {
-     "el": "**Κοιτάζω** τη θάλασσα.",
-     "de": "Ich **schaue** aufs Meer."
+     "el": "Το σπίτι μου είναι **μακριά**.",
+     "de": "Mein Haus ist **weit weg**."
     },
     {
-     "el": "**Κοίτα**!",
-     "de": "**Schau** mal!"
+     "el": "Μένεις **μακριά** από εδώ;",
+     "de": "Wohnst du **weit** von hier?"
     },
     {
-     "el": "Γιατί με **κοιτάζεις** έτσι;",
-     "de": "Warum **schaust** du mich so an?"
+     "el": "Φύγε **μακριά**!",
+     "de": "Geh **weg**!"
     }
    ],
    "synonyms": [
     {
-     "greek": "βλέπω",
+     "greek": "έξω",
      "german": ""
     },
     {
-     "greek": "παρακολουθώ",
+     "greek": "στο εξωτερικό",
      "german": ""
     },
     {
-     "greek": "μάτι",
-     "article": "το",
-     "german": ""
+     "greek": "κοντά",
+     "german": "",
+     "note": "Gegenteil"
     }
    ],
-   "verb": {
-    "stems": {
-     "dauer": "κοιταζ-",
-     "einmal": "κοιταξ-"
-    },
-    "tip": "Achtung: **-ζ-** wird hier **-ξ-**: κοιτάζω → κ**οί**ταξα.",
-    "tenses": {
-     "praesens": {
-      "forms": [
-       "κοιτάζω",
-       "κοιτάζεις",
-       "κοιτάζει",
-       "κοιτάζουμε",
-       "κοιτάζετε",
-       "κοιτάζουν"
-      ],
-      "ich": "ich schaue an",
-      "el": "**Κοιτάζω** τη θάλασσα.",
-      "de": "Ich **schaue** aufs Meer."
-     },
-     "imperfekt": {
-      "forms": [
-       "κοίταζα",
-       "κοίταζες",
-       "κοίταζε",
-       "κοιτάζαμε",
-       "κοιτάζατε",
-       "κοίταζαν"
-      ],
-      "ich": "ich schaute an (gerade / oft)",
-      "el": "**Κοίταζα** από το παράθυρο.",
-      "de": "Ich **schaute** aus dem Fenster."
-     },
-     "aorist": {
-      "forms": [
-       "κοίταξα",
-       "κοίταξες",
-       "κοίταξε",
-       "κοιτάξαμε",
-       "κοιτάξατε",
-       "κοίταξαν"
-      ],
-      "ich": "ich schaute an (einmal)",
-      "el": "**Κοίταξα** το ρολόι.",
-      "de": "Ich **habe** auf die Uhr **geschaut**."
-     },
-     "futur_dauer": {
-      "forms": [
-       "θα κοιτάζω",
-       "θα κοιτάζεις",
-       "θα κοιτάζει",
-       "θα κοιτάζουμε",
-       "θα κοιτάζετε",
-       "θα κοιτάζουν"
-      ],
-      "ich": "ich werde (oft) anschauen",
-      "el": "**Θα κοιτάζω** τα αστέρια κάθε βράδυ.",
-      "de": "Ich **werde** jeden Abend die Sterne **anschauen**."
-     },
-     "futur_einmal": {
-      "forms": [
-       "θα κοιτάξω",
-       "θα κοιτάξεις",
-       "θα κοιτάξει",
-       "θα κοιτάξουμε",
-       "θα κοιτάξετε",
-       "θα κοιτάξουν"
-      ],
-      "ich": "ich werde anschauen",
-      "el": "**Θα κοιτάξω** στο ίντερνετ.",
-      "de": "Ich **werde** im Internet **nachschauen**."
-     }
-    }
+   "source": "verwandt"
+  },
+  {
+   "greek": "όλοι",
+   "article": "",
+   "pos": "Pronomen",
+   "german": "alle; ganz (όλοι, όλες, όλα; ο όλος = ganz)",
+   "picture": {
+    "emoji": "👪"
    },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "**Όλοι** οι φίλοι μου είναι εδώ.",
+     "de": "**Alle** meine Freunde sind hier."
+    },
+    {
+     "el": "Γεια σας **όλους**!",
+     "de": "Hallo an **alle**!"
+    },
+    {
+     "el": "Έφαγα **όλο** το ψωμί.",
+     "de": "Ich habe das **ganze** Brot gegessen."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "κάθε",
+     "german": ""
+    },
+    {
+     "greek": "μαζί",
+     "german": ""
+    },
+    {
+     "greek": "κανείς",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "επίσης",
+   "article": "",
+   "pos": "Adverb",
+   "german": "auch, ebenfalls",
+   "picture": {
+    "emoji": "➕"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Θέλω **επίσης** ένα νερό.",
+     "de": "Ich möchte **auch** ein Wasser."
+    },
+    {
+     "el": "— Καλή όρεξη! — **Επίσης**!",
+     "de": "„Guten Appetit!“ „**Gleichfalls**!“"
+    },
+    {
+     "el": "Μιλάει **επίσης** γαλλικά.",
+     "de": "Sie spricht **auch** Französisch."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "και",
+     "german": "und, auch"
+    },
+    {
+     "greek": "μάλιστα",
+     "german": ""
+    },
+    {
+     "greek": "μόνο",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "όμως",
+   "article": "",
+   "pos": "Konjunktion",
+   "german": "aber, jedoch",
+   "picture": {
+    "emoji": "⚖️"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Θέλω να έρθω, **όμως** δεν μπορώ.",
+     "de": "Ich will kommen, **aber** ich kann nicht."
+    },
+    {
+     "el": "Είναι ακριβό, **όμως** ωραίο.",
+     "de": "Es ist teuer, **aber** schön."
+    },
+    {
+     "el": "Βρέχει. Θα πάμε **όμως**.",
+     "de": "Es regnet. Wir gehen **trotzdem**."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "αλλά",
+     "german": "aber"
+    },
+    {
+     "greek": "πάντως",
+     "german": ""
+    },
+    {
+     "greek": "γιατί",
+     "german": "warum, weil"
+    }
+   ],
+   "source": "verwandt"
+  },
+  {
+   "greek": "αμέσως",
+   "article": "",
+   "pos": "Adverb",
+   "german": "sofort, gleich",
+   "picture": {
+    "emoji": "⚡"
+   },
+   "parts": [],
+   "sentences": [
+    {
+     "el": "Έλα **αμέσως**!",
+     "de": "Komm **sofort**!"
+    },
+    {
+     "el": "**Αμέσως**, κύριε!",
+     "de": "**Sofort**, mein Herr!"
+    },
+    {
+     "el": "Κατάλαβα **αμέσως**.",
+     "de": "Ich habe es **sofort** verstanden."
+    }
+   ],
+   "synonyms": [
+    {
+     "greek": "γρήγορα",
+     "german": ""
+    },
+    {
+     "greek": "ξαφνικά",
+     "german": ""
+    },
+    {
+     "greek": "αργότερα",
+     "german": "",
+     "note": "Gegenteil"
+    }
+   ],
    "source": "verwandt"
   }
  ],

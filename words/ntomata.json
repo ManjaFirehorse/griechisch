@@ -2,6 +2,36 @@
   "id": "ntomata",
   "greek": "ντομάτα",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Tomate",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "saltsa"
+    },
+    {
+      "id": "salata"
+    },
+    {
+      "id": "angouri"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Θέλω ένα κιλό **ντομάτες**.",
+      "de": "Ich möchte ein Kilo **Tomaten**."
+    },
+    {
+      "el": "Η ελληνική **ντομάτα** είναι πολύ νόστιμη.",
+      "de": "Die griechische **Tomate** ist sehr lecker."
+    },
+    {
+      "el": "Βάζω **ντομάτα** στη σαλάτα.",
+      "de": "Ich tue **Tomate** in den Salat."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🍅"
 }

@@ -2,6 +2,110 @@
   "id": "niotho",
   "greek": "νιώθω",
   "article": "",
-  "german": "fühlen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "fühlen, sich fühlen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "aisthanomai"
+    },
+    {
+      "id": "synaisthima"
+    },
+    {
+      "id": "katalavaino"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Νιώθω** καλά σήμερα.",
+      "de": "Ich **fühle** mich heute gut."
+    },
+    {
+      "el": "Πώς **νιώθεις**;",
+      "de": "Wie **fühlst** du dich?"
+    },
+    {
+      "el": "**Νιώθω** κούραση.",
+      "de": "Ich **fühle** mich müde."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "νιωθ-",
+      "einmal": "νιωσ-"
+    },
+    "tip": "**-θ-** wird **-σ-**: νιώθω → **έ**νιωσα. Bedeutet dasselbe wie αισθάνομαι, ist aber kürzer und lockerer.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "νιώθω",
+          "νιώθεις",
+          "νιώθει",
+          "νιώθουμε",
+          "νιώθετε",
+          "νιώθουν"
+        ],
+        "ich": "ich fühle",
+        "el": "**Νιώθω** καλά σήμερα.",
+        "de": "Ich **fühle** mich heute gut."
+      },
+      "imperfekt": {
+        "forms": [
+          "ένιωθα",
+          "ένιωθες",
+          "ένιωθε",
+          "νιώθαμε",
+          "νιώθατε",
+          "ένιωθαν"
+        ],
+        "ich": "ich fühlte (gerade / oft)",
+        "el": "Εκεί **ένιωθα** σαν στο σπίτι μου.",
+        "de": "Dort **fühlte** ich mich wie zu Hause."
+      },
+      "aorist": {
+        "forms": [
+          "ένιωσα",
+          "ένιωσες",
+          "ένιωσε",
+          "νιώσαμε",
+          "νιώσατε",
+          "ένιωσαν"
+        ],
+        "ich": "ich fühlte (einmal)",
+        "el": "**Ένιωσα** μεγάλη χαρά.",
+        "de": "Ich **habe** große Freude **gefühlt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα νιώθω",
+          "θα νιώθεις",
+          "θα νιώθει",
+          "θα νιώθουμε",
+          "θα νιώθετε",
+          "θα νιώθουν"
+        ],
+        "ich": "ich werde (oft) fühlen",
+        "el": "Με σένα **θα νιώθω** πάντα ασφαλής.",
+        "de": "Bei dir **werde** ich mich immer sicher **fühlen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα νιώσω",
+          "θα νιώσεις",
+          "θα νιώσει",
+          "θα νιώσουμε",
+          "θα νιώσετε",
+          "θα νιώσουν"
+        ],
+        "ich": "ich werde fühlen",
+        "el": "Μετά το μπάνιο **θα νιώσεις** καλύτερα.",
+        "de": "Nach dem Baden **wirst** du dich besser **fühlen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "💓"
 }

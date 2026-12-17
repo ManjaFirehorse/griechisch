@@ -2,6 +2,111 @@
   "id": "apofasizo",
   "greek": "αποφασίζω",
   "article": "",
-  "german": "entscheiden",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "entscheiden, beschließen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dialego"
+    },
+    {
+      "id": "apofasi"
+    },
+    {
+      "id": "distazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Αποφασίζω** αύριο.",
+      "de": "Ich **entscheide** morgen."
+    },
+    {
+      "el": "Τι **αποφάσισες**;",
+      "de": "Wie **hast** du dich **entschieden**?"
+    },
+    {
+      "el": "Εσύ **αποφασίζεις**!",
+      "de": "Du **entscheidest**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "αποφασιζ-",
+      "einmal": "αποφασισ-"
+    },
+    "tip": "**-ζ-** wird **-σ-**: αποφασίζω → αποφ**ά**σισα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "αποφασίζω",
+          "αποφασίζεις",
+          "αποφασίζει",
+          "αποφασίζουμε",
+          "αποφασίζετε",
+          "αποφασίζουν"
+        ],
+        "ich": "ich entscheide",
+        "el": "**Αποφασίζω** αύριο.",
+        "de": "Ich **entscheide** morgen."
+      },
+      "imperfekt": {
+        "forms": [
+          "αποφάσιζα",
+          "αποφάσιζες",
+          "αποφάσιζε",
+          "αποφασίζαμε",
+          "αποφασίζατε",
+          "αποφάσιζαν"
+        ],
+        "ich": "ich entschied (gerade / oft)",
+        "el": "Πάντα **αποφάσιζα** γρήγορα.",
+        "de": "Ich **entschied** immer schnell."
+      },
+      "aorist": {
+        "forms": [
+          "αποφάσισα",
+          "αποφάσισες",
+          "αποφάσισε",
+          "αποφασίσαμε",
+          "αποφασίσατε",
+          "αποφάσισαν"
+        ],
+        "ich": "ich entschied (einmal)",
+        "el": "**Αποφάσισα** να μείνω στην Ελλάδα.",
+        "de": "Ich **habe beschlossen**, in Griechenland zu bleiben."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα αποφασίζω",
+          "θα αποφασίζεις",
+          "θα αποφασίζει",
+          "θα αποφασίζουμε",
+          "θα αποφασίζετε",
+          "θα αποφασίζουν"
+        ],
+        "ich": "ich werde (oft) entscheiden",
+        "el": "Από τώρα **θα αποφασίζω** μόνη μου.",
+        "de": "Ab jetzt **werde** ich selbst **entscheiden**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα αποφασίσω",
+          "θα αποφασίσεις",
+          "θα αποφασίσει",
+          "θα αποφασίσουμε",
+          "θα αποφασίσετε",
+          "θα αποφασίσουν"
+        ],
+        "ich": "ich werde entscheiden",
+        "el": "**Θα αποφασίσω** μετά.",
+        "de": "Ich **werde** später **entscheiden**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "⚖️"
 }

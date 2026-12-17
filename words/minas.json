@@ -2,6 +2,36 @@
   "id": "minas",
   "greek": "μήνας",
   "article": "ο",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Monat",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "evdomada"
+    },
+    {
+      "id": "chronos"
+    },
+    {
+      "id": "mera"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τον άλλο **μήνα** πάω στην Ελλάδα.",
+      "de": "Nächsten **Monat** fahre ich nach Griechenland."
+    },
+    {
+      "el": "Ο Μάιος είναι ο πιο ωραίος **μήνας**.",
+      "de": "Der Mai ist der schönste **Monat**."
+    },
+    {
+      "el": "Μένω εδώ έξι **μήνες**.",
+      "de": "Ich wohne seit sechs **Monaten** hier."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📆"
 }

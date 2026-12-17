@@ -2,6 +2,111 @@
   "id": "richno",
   "greek": "ρίχνω",
   "article": "",
-  "german": "werfen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "werfen; (Regen) gießen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pefto"
+    },
+    {
+      "id": "vazo"
+    },
+    {
+      "id": "piano",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Ρίχνω** την μπάλα.",
+      "de": "Ich **werfe** den Ball."
+    },
+    {
+      "el": "Μη **ρίχνεις** σκουπίδια στον δρόμο!",
+      "de": "**Wirf** keinen Müll auf die Straße!"
+    },
+    {
+      "el": "Έξω **ρίχνει** καρεκλοπόδαρα!",
+      "de": "Draußen **gießt** es in Strömen!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ριχν-",
+      "einmal": "ριξ-"
+    },
+    "tip": "**-χν-** wird **-ξ-**: ρίχνω → **έ**ριξα, θα ρ**ί**ξω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ρίχνω",
+          "ρίχνεις",
+          "ρίχνει",
+          "ρίχνουμε",
+          "ρίχνετε",
+          "ρίχνουν"
+        ],
+        "ich": "ich werfe",
+        "el": "**Ρίχνω** την μπάλα.",
+        "de": "Ich **werfe** den Ball."
+      },
+      "imperfekt": {
+        "forms": [
+          "έριχνα",
+          "έριχνες",
+          "έριχνε",
+          "ρίχναμε",
+          "ρίχνατε",
+          "έριχναν"
+        ],
+        "ich": "ich warf (gerade / oft)",
+        "el": "Μικρή **έριχνα** πέτρες στη θάλασσα.",
+        "de": "Als Kind **warf** ich Steine ins Meer."
+      },
+      "aorist": {
+        "forms": [
+          "έριξα",
+          "έριξες",
+          "έριξε",
+          "ρίξαμε",
+          "ρίξατε",
+          "έριξαν"
+        ],
+        "ich": "ich warf (einmal)",
+        "el": "**Έριξα** το κινητό στο νερό!",
+        "de": "Ich **habe** das Handy ins Wasser **fallen lassen**!"
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ρίχνω",
+          "θα ρίχνεις",
+          "θα ρίχνει",
+          "θα ρίχνουμε",
+          "θα ρίχνετε",
+          "θα ρίχνουν"
+        ],
+        "ich": "ich werde (oft) werfen",
+        "el": "**Θα ρίχνω** ψίχουλα στα πουλιά.",
+        "de": "Ich **werde** den Vögeln Krümel **hinwerfen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ρίξω",
+          "θα ρίξεις",
+          "θα ρίξει",
+          "θα ρίξουμε",
+          "θα ρίξετε",
+          "θα ρίξουν"
+        ],
+        "ich": "ich werde werfen",
+        "el": "**Θα** σου **ρίξω** τα κλειδιά από το μπαλκόνι.",
+        "de": "Ich **werfe** dir die Schlüssel vom Balkon **zu**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🤾"
 }

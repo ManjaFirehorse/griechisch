@@ -2,6 +2,37 @@
   "id": "parti",
   "greek": "πάρτι",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Party",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Party“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "giorti"
+    },
+    {
+      "id": "diaskedazo"
+    },
+    {
+      "id": "genethlia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Κάνω **πάρτι** το Σάββατο.",
+      "de": "Ich mache am Samstag eine **Party**."
+    },
+    {
+      "el": "Θα έρθεις στο **πάρτι**;",
+      "de": "Kommst du zur **Party**?"
+    },
+    {
+      "el": "Το **πάρτι** ήταν τέλειο!",
+      "de": "Die **Party** war super!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🎈"
 }

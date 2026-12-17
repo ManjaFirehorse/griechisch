@@ -2,6 +2,40 @@
   "id": "theatro",
   "greek": "θέατρο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Theater",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "parastasi"
+    },
+    {
+      "id": "skini"
+    },
+    {
+      "id": "sinema"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάμε στο **θέατρο** απόψε.",
+      "de": "Wir gehen heute Abend ins **Theater**."
+    },
+    {
+      "el": "Το αρχαίο **θέατρο** είναι πολύ μεγάλο.",
+      "de": "Das antike **Theater** ist sehr groß."
+    },
+    {
+      "el": "Μου αρέσει το **θέατρο**.",
+      "de": "Ich mag **Theater**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "θέατρο kommt von θεάομαι (anschauen): ein Ort zum Zuschauen."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🎭"
 }

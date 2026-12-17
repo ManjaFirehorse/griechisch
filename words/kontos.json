@@ -2,6 +2,37 @@
   "id": "kontos",
   "greek": "κοντός",
   "article": "",
-  "german": "kurz, klein",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "kurz; klein (Menschen) (κοντός, κοντή, κοντό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mikros"
+    },
+    {
+      "id": "konta-mallia"
+    },
+    {
+      "id": "psilos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είμαι λίγο **κοντή**.",
+      "de": "Ich bin ein bisschen **klein**."
+    },
+    {
+      "el": "Φοράει μια **κοντή** φούστα.",
+      "de": "Sie trägt einen **kurzen** Rock."
+    },
+    {
+      "el": "Ο δρόμος είναι **κοντός**.",
+      "de": "Der Weg ist **kurz**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📐"
 }

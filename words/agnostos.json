@@ -2,6 +2,41 @@
   "id": "agnostos",
   "greek": "άγνωστος",
   "article": "",
-  "german": "unbekannt",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "unbekannt, fremd (άγνωστος, άγνωστη, άγνωστο)",
+  "parts": [
+    {
+      "id": "gnostos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "periergos"
+    },
+    {
+      "id": "mystiriodis"
+    },
+    {
+      "id": "gnostos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μου τηλεφώνησε ένας **άγνωστος**.",
+      "de": "Ein **Unbekannter** hat mich angerufen."
+    },
+    {
+      "el": "Είναι μια **άγνωστη** λέξη για μένα.",
+      "de": "Das ist ein **unbekanntes** Wort für mich."
+    },
+    {
+      "el": "Δεν μιλάω με **αγνώστους**.",
+      "de": "Ich spreche nicht mit **Fremden**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👤"
 }

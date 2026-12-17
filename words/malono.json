@@ -2,6 +2,111 @@
   "id": "malono",
   "greek": "μαλώνω",
   "article": "",
-  "german": "streiten",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "streiten; schimpfen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kavgas"
+    },
+    {
+      "id": "fonazo"
+    },
+    {
+      "id": "symfono",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν θέλω να **μαλώνουμε**.",
+      "de": "Ich will nicht, dass wir **streiten**."
+    },
+    {
+      "el": "Τα αδέλφια **μαλώνουν** συνέχεια.",
+      "de": "Die Geschwister **streiten** ständig."
+    },
+    {
+      "el": "Η μαμά με **μάλωσε**.",
+      "de": "Mama hat mit mir **geschimpft**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "μαλων-",
+      "einmal": "μαλωσ-"
+    },
+    "tip": "**-ν-** wird **-σ-**: μαλώνω → μ**ά**λωσα.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "μαλώνω",
+          "μαλώνεις",
+          "μαλώνει",
+          "μαλώνουμε",
+          "μαλώνετε",
+          "μαλώνουν"
+        ],
+        "ich": "ich streite",
+        "el": "Δεν θέλω να **μαλώνουμε**.",
+        "de": "Ich will nicht, dass wir **streiten**."
+      },
+      "imperfekt": {
+        "forms": [
+          "μάλωνα",
+          "μάλωνες",
+          "μάλωνε",
+          "μαλώναμε",
+          "μαλώνατε",
+          "μάλωναν"
+        ],
+        "ich": "ich stritt (gerade / oft)",
+        "el": "Μικροί **μαλώναμε** για τα παιχνίδια.",
+        "de": "Als Kinder **stritten** wir um die Spielsachen."
+      },
+      "aorist": {
+        "forms": [
+          "μάλωσα",
+          "μάλωσες",
+          "μάλωσε",
+          "μαλώσαμε",
+          "μαλώσατε",
+          "μάλωσαν"
+        ],
+        "ich": "ich stritt (einmal)",
+        "el": "Χθες **μάλωσα** με τον φίλο μου.",
+        "de": "Gestern **habe** ich mich mit meinem Freund **gestritten**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα μαλώνω",
+          "θα μαλώνεις",
+          "θα μαλώνει",
+          "θα μαλώνουμε",
+          "θα μαλώνετε",
+          "θα μαλώνουν"
+        ],
+        "ich": "ich werde (oft) streiten",
+        "el": "Δεν **θα μαλώνω** πια μαζί σου.",
+        "de": "Ich **werde** nicht mehr mit dir **streiten**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα μαλώσω",
+          "θα μαλώσεις",
+          "θα μαλώσει",
+          "θα μαλώσουμε",
+          "θα μαλώσετε",
+          "θα μαλώσουν"
+        ],
+        "ich": "ich werde streiten",
+        "el": "**Θα μαλώσει** ο μπαμπάς!",
+        "de": "Papa **wird schimpfen**!"
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "😤"
 }

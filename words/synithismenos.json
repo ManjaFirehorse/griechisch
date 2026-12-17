@@ -2,6 +2,41 @@
   "id": "synithismenos",
   "greek": "συνηθισμένος",
   "article": "",
-  "german": "gewöhnlich",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "gewöhnlich, üblich; gewöhnt (συνηθισμένος, συνηθισμένη, συνηθισμένο)",
+  "parts": [
+    {
+      "id": "synithos"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "synithos"
+    },
+    {
+      "id": "aplos"
+    },
+    {
+      "id": "idiaiteros",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ήταν μια **συνηθισμένη** μέρα.",
+      "de": "Es war ein **gewöhnlicher** Tag."
+    },
+    {
+      "el": "Δεν είναι κάτι **συνηθισμένο**.",
+      "de": "Das ist nichts **Gewöhnliches**."
+    },
+    {
+      "el": "Είμαι **συνηθισμένη** στη ζέστη.",
+      "de": "Ich bin an die Hitze **gewöhnt**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔄"
 }

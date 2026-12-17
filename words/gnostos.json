@@ -2,6 +2,37 @@
   "id": "gnostos",
   "greek": "γνωστός",
   "article": "",
-  "german": "bekannt",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "bekannt (γνωστός, γνωστή, γνωστό)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "diasimos"
+    },
+    {
+      "id": "xero"
+    },
+    {
+      "id": "agnostos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Είναι πολύ **γνωστός** τραγουδιστής.",
+      "de": "Er ist ein sehr **bekannter** Sänger."
+    },
+    {
+      "el": "Αυτό το μαγαζί είναι **γνωστό**.",
+      "de": "Dieser Laden ist **bekannt**."
+    },
+    {
+      "el": "Είναι μια **γνωστή** μου.",
+      "de": "Sie ist eine **Bekannte** von mir."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🔔"
 }

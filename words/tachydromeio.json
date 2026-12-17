@@ -2,6 +2,41 @@
   "id": "tachydromeio",
   "greek": "ταχυδρομείο",
   "article": "το",
-  "german": "die Post",
-  "full": false
+  "full": true,
+  "pos": "Nomen",
+  "german": "die Post (Amt)",
+  "gender_note": "Achtung: im Deutschen „die Post“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "dema"
+    },
+    {
+      "id": "gramma"
+    },
+    {
+      "id": "fakelos"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Πάω στο **ταχυδρομείο**.",
+      "de": "Ich gehe zur **Post**."
+    },
+    {
+      "el": "Το **ταχυδρομείο** κλείνει στις δύο.",
+      "de": "Die **Post** schließt um zwei."
+    },
+    {
+      "el": "Το έστειλα με το **ταχυδρομείο**.",
+      "de": "Ich habe es mit der **Post** geschickt."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "ταχύς (schnell) + δρόμος (Weg) = der „schnelle Weg“. ταχύς kennst du aus **Tacho**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📮"
 }

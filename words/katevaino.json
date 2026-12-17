@@ -2,6 +2,111 @@
   "id": "katevaino",
   "greek": "κατεβαίνω",
   "article": "",
-  "german": "hinuntergehen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "hinuntergehen, aussteigen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "pefto"
+    },
+    {
+      "id": "skala"
+    },
+    {
+      "id": "anevaino",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Κατεβαίνω** τη σκάλα.",
+      "de": "Ich **gehe** die Treppe **hinunter**."
+    },
+    {
+      "el": "Πού **κατεβαίνετε**;",
+      "de": "Wo **steigen** Sie **aus**?"
+    },
+    {
+      "el": "Οι τιμές **κατεβαίνουν**.",
+      "de": "Die Preise **sinken**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "κατεβαιν-",
+      "einmal": "κατεβηκ- / κατεβ-"
+    },
+    "tip": "Unregelmäßig (wie ανεβαίνω): κατεβαίνω → κατ**έ**βηκα, θα κατ**έ**βω.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "κατεβαίνω",
+          "κατεβαίνεις",
+          "κατεβαίνει",
+          "κατεβαίνουμε",
+          "κατεβαίνετε",
+          "κατεβαίνουν"
+        ],
+        "ich": "ich gehe hinunter",
+        "el": "**Κατεβαίνω** τη σκάλα.",
+        "de": "Ich **gehe** die Treppe **hinunter**."
+      },
+      "imperfekt": {
+        "forms": [
+          "κατέβαινα",
+          "κατέβαινες",
+          "κατέβαινε",
+          "κατεβαίναμε",
+          "κατεβαίνατε",
+          "κατέβαιναν"
+        ],
+        "ich": "ich ging hinunter (gerade / oft)",
+        "el": "**Κατέβαινα** τη σκάλα όταν χτύπησε το τηλέφωνο.",
+        "de": "Ich **ging** gerade die Treppe **hinunter**, als das Telefon klingelte."
+      },
+      "aorist": {
+        "forms": [
+          "κατέβηκα",
+          "κατέβηκες",
+          "κατέβηκε",
+          "κατεβήκαμε",
+          "κατεβήκατε",
+          "κατέβηκαν"
+        ],
+        "ich": "ich ging hinunter (einmal)",
+        "el": "**Κατέβηκα** στην επόμενη στάση.",
+        "de": "Ich **bin** an der nächsten Haltestelle **ausgestiegen**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα κατεβαίνω",
+          "θα κατεβαίνεις",
+          "θα κατεβαίνει",
+          "θα κατεβαίνουμε",
+          "θα κατεβαίνετε",
+          "θα κατεβαίνουν"
+        ],
+        "ich": "ich werde (oft) hinuntergehen",
+        "el": "**Θα κατεβαίνω** στην παραλία κάθε πρωί.",
+        "de": "Ich **werde** jeden Morgen zum Strand **hinuntergehen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα κατέβω",
+          "θα κατέβεις",
+          "θα κατέβει",
+          "θα κατέβουμε",
+          "θα κατέβετε",
+          "θα κατέβουν"
+        ],
+        "ich": "ich werde hinuntergehen",
+        "el": "**Θα κατέβω** σε δύο λεπτά.",
+        "de": "Ich **komme** in zwei Minuten **runter**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "⬇️"
 }

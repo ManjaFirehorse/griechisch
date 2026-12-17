@@ -2,6 +2,115 @@
   "id": "xekourazomai",
   "greek": "ξεκουράζομαι",
   "article": "",
+  "full": true,
+  "pos": "Verb",
   "german": "sich ausruhen",
-  "full": false
+  "parts": [
+    {
+      "id": "kourazo"
+    }
+  ],
+  "synonyms": [
+    {
+      "id": "koimamai"
+    },
+    {
+      "id": "xaplono"
+    },
+    {
+      "id": "kourazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Σήμερα **ξεκουράζομαι**.",
+      "de": "Heute **ruhe** ich mich **aus**."
+    },
+    {
+      "el": "**Ξεκουράσου** λίγο!",
+      "de": "**Ruh** dich ein bisschen **aus**!"
+    },
+    {
+      "el": "Το Σαββατοκύριακο **ξεκουραζόμαστε**.",
+      "de": "Am Wochenende **ruhen** wir uns **aus**."
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "ξεκουραζ-",
+      "einmal": "ξεκουραστ-"
+    },
+    "tip": "ξε- macht das Gegenteil: κουράζω (müde machen) → **ξε**κουράζομαι (sich ausruhen). Aorist mit **-στηκα**.",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "ξεκουράζομαι",
+          "ξεκουράζεσαι",
+          "ξεκουράζεται",
+          "ξεκουραζόμαστε",
+          "ξεκουράζεστε",
+          "ξεκουράζονται"
+        ],
+        "ich": "ich ruhe mich aus",
+        "el": "Σήμερα **ξεκουράζομαι**.",
+        "de": "Heute **ruhe** ich mich **aus**."
+      },
+      "imperfekt": {
+        "forms": [
+          "ξεκουραζόμουν",
+          "ξεκουραζόσουν",
+          "ξεκουραζόταν",
+          "ξεκουραζόμασταν",
+          "ξεκουραζόσασταν",
+          "ξεκουράζονταν"
+        ],
+        "ich": "ich ruhte mich aus (gerade / oft)",
+        "el": "Κάθε μεσημέρι **ξεκουραζόμουν** μία ώρα.",
+        "de": "Jeden Mittag **ruhte** ich mich eine Stunde **aus**."
+      },
+      "aorist": {
+        "forms": [
+          "ξεκουράστηκα",
+          "ξεκουράστηκες",
+          "ξεκουράστηκε",
+          "ξεκουραστήκαμε",
+          "ξεκουραστήκατε",
+          "ξεκουράστηκαν"
+        ],
+        "ich": "ich ruhte mich aus (einmal)",
+        "el": "Στις διακοπές **ξεκουράστηκα** πολύ.",
+        "de": "Im Urlaub **habe** ich mich gut **erholt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα ξεκουράζομαι",
+          "θα ξεκουράζεσαι",
+          "θα ξεκουράζεται",
+          "θα ξεκουραζόμαστε",
+          "θα ξεκουράζεστε",
+          "θα ξεκουράζονται"
+        ],
+        "ich": "ich werde mich (oft) ausruhen",
+        "el": "Τον Αύγουστο **θα ξεκουράζομαι** στο νησί.",
+        "de": "Im August **werde** ich mich auf der Insel **ausruhen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα ξεκουραστώ",
+          "θα ξεκουραστείς",
+          "θα ξεκουραστεί",
+          "θα ξεκουραστούμε",
+          "θα ξεκουραστείτε",
+          "θα ξεκουραστούν"
+        ],
+        "ich": "ich werde mich ausruhen",
+        "el": "Πρώτα **θα ξεκουραστώ** λίγο.",
+        "de": "Zuerst **werde** ich mich ein bisschen **ausruhen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🛋️"
 }

@@ -2,6 +2,111 @@
   "id": "vazo",
   "greek": "βάζω",
   "article": "",
-  "german": "stellen, legen, setzen",
-  "full": false
+  "full": true,
+  "pos": "Verb",
+  "german": "stellen, legen, setzen; anziehen",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "afino"
+    },
+    {
+      "id": "gemizo"
+    },
+    {
+      "id": "vgazo",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Βάζω** το γάλα στο ψυγείο.",
+      "de": "Ich **stelle** die Milch in den Kühlschrank."
+    },
+    {
+      "el": "Πού **βάζεις** τα κλειδιά;",
+      "de": "Wo **legst** du die Schlüssel hin?"
+    },
+    {
+      "el": "**Βάλε** το μπουφάν σου!",
+      "de": "**Zieh** deine Jacke **an**!"
+    }
+  ],
+  "verb": {
+    "stems": {
+      "dauer": "βαζ-",
+      "einmal": "βαλ-"
+    },
+    "tip": "**-ζ-** wird **-λ-**: βάζω → **έ**βαλα, θα β**ά**λω (wie βγάζω).",
+    "tenses": {
+      "praesens": {
+        "forms": [
+          "βάζω",
+          "βάζεις",
+          "βάζει",
+          "βάζουμε",
+          "βάζετε",
+          "βάζουν"
+        ],
+        "ich": "ich lege",
+        "el": "**Βάζω** το γάλα στο ψυγείο.",
+        "de": "Ich **stelle** die Milch in den Kühlschrank."
+      },
+      "imperfekt": {
+        "forms": [
+          "έβαζα",
+          "έβαζες",
+          "έβαζε",
+          "βάζαμε",
+          "βάζατε",
+          "έβαζαν"
+        ],
+        "ich": "ich legte (gerade / oft)",
+        "el": "Πάντα **έβαζα** ζάχαρη στον καφέ.",
+        "de": "Ich **tat** immer Zucker in den Kaffee."
+      },
+      "aorist": {
+        "forms": [
+          "έβαλα",
+          "έβαλες",
+          "έβαλε",
+          "βάλαμε",
+          "βάλατε",
+          "έβαλαν"
+        ],
+        "ich": "ich legte (einmal)",
+        "el": "**Έβαλα** το βιβλίο στην τσάντα.",
+        "de": "Ich **habe** das Buch in die Tasche **gesteckt**."
+      },
+      "futur_dauer": {
+        "forms": [
+          "θα βάζω",
+          "θα βάζεις",
+          "θα βάζει",
+          "θα βάζουμε",
+          "θα βάζετε",
+          "θα βάζουν"
+        ],
+        "ich": "ich werde (oft) legen",
+        "el": "**Θα βάζω** τα παπούτσια εδώ.",
+        "de": "Ich **werde** die Schuhe immer hier **hinstellen**."
+      },
+      "futur_einmal": {
+        "forms": [
+          "θα βάλω",
+          "θα βάλεις",
+          "θα βάλει",
+          "θα βάλουμε",
+          "θα βάλετε",
+          "θα βάλουν"
+        ],
+        "ich": "ich werde legen",
+        "el": "**Θα βάλω** μουσική.",
+        "de": "Ich **werde** Musik **anmachen**."
+      }
+    }
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "📥"
 }

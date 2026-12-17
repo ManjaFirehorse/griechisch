@@ -2,6 +2,37 @@
   "id": "ekdromi",
   "greek": "εκδρομή",
   "article": "η",
+  "full": true,
+  "pos": "Nomen",
   "german": "der Ausflug",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „der Ausflug“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "taxidi"
+    },
+    {
+      "id": "volta"
+    },
+    {
+      "id": "peripeteia"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Την Κυριακή πάμε **εκδρομή**.",
+      "de": "Am Sonntag machen wir einen **Ausflug**."
+    },
+    {
+      "el": "Η **εκδρομή** στο βουνό ήταν υπέροχη.",
+      "de": "Der **Ausflug** in die Berge war wunderbar."
+    },
+    {
+      "el": "Το σχολείο οργανώνει μια **εκδρομή**.",
+      "de": "Die Schule organisiert einen **Ausflug**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🥾"
 }

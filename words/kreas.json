@@ -2,6 +2,37 @@
   "id": "kreas",
   "greek": "κρέας",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Fleisch",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kokkinisto"
+    },
+    {
+      "id": "psari"
+    },
+    {
+      "id": "chortofagos",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Δεν τρώω **κρέας**.",
+      "de": "Ich esse kein **Fleisch**."
+    },
+    {
+      "el": "Το **κρέας** είναι πολύ νόστιμο.",
+      "de": "Das **Fleisch** ist sehr lecker."
+    },
+    {
+      "el": "Θέλω ένα κιλό **κρέας**.",
+      "de": "Ich möchte ein Kilo **Fleisch**."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🥩"
 }

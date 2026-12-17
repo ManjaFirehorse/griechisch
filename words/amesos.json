@@ -2,6 +2,37 @@
   "id": "amesos",
   "greek": "αμέσως",
   "article": "",
-  "german": "sofort",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "sofort, gleich",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "grigora"
+    },
+    {
+      "id": "xafnika"
+    },
+    {
+      "id": "argotera",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Έλα **αμέσως**!",
+      "de": "Komm **sofort**!"
+    },
+    {
+      "el": "**Αμέσως**, κύριε!",
+      "de": "**Sofort**, mein Herr!"
+    },
+    {
+      "el": "Κατάλαβα **αμέσως**.",
+      "de": "Ich habe es **sofort** verstanden."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "⚡"
 }

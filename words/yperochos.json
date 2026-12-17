@@ -2,6 +2,37 @@
   "id": "yperochos",
   "greek": "υπέροχος",
   "article": "",
-  "german": "wunderbar",
-  "full": false
+  "full": true,
+  "pos": "Adjektiv",
+  "german": "wunderbar, herrlich (υπέροχος, υπέροχη, υπέροχο)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "katapliktikos"
+    },
+    {
+      "id": "oraios"
+    },
+    {
+      "id": "apaisios",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Τι **υπέροχη** μέρα!",
+      "de": "Was für ein **herrlicher** Tag!"
+    },
+    {
+      "el": "Ήταν ένα **υπέροχο** ταξίδι.",
+      "de": "Es war eine **wunderbare** Reise."
+    },
+    {
+      "el": "Είσαι **υπέροχος**!",
+      "de": "Du bist **wunderbar**!"
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🌅"
 }

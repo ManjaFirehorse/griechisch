@@ -2,6 +2,37 @@
   "id": "ligo",
   "greek": "λίγο",
   "article": "",
-  "german": "ein bisschen",
-  "full": false
+  "full": true,
+  "pos": "Adverb",
+  "german": "ein bisschen, etwas",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "schedon"
+    },
+    {
+      "id": "kapos"
+    },
+    {
+      "id": "poly",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Μιλάω **λίγο** ελληνικά.",
+      "de": "Ich spreche **ein bisschen** Griechisch."
+    },
+    {
+      "el": "Περίμενε **λίγο**!",
+      "de": "Warte **kurz**!"
+    },
+    {
+      "el": "Θέλω **λίγο** νερό.",
+      "de": "Ich möchte **etwas** Wasser."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🤏"
 }

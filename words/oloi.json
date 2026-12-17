@@ -2,6 +2,37 @@
   "id": "oloi",
   "greek": "όλοι",
   "article": "",
-  "german": "alle",
-  "full": false
+  "full": true,
+  "pos": "Pronomen",
+  "german": "alle; ganz (όλοι, όλες, όλα; ο όλος = ganz)",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "kathe"
+    },
+    {
+      "id": "mazi"
+    },
+    {
+      "id": "kaneis",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "**Όλοι** οι φίλοι μου είναι εδώ.",
+      "de": "**Alle** meine Freunde sind hier."
+    },
+    {
+      "el": "Γεια σας **όλους**!",
+      "de": "Hallo an **alle**!"
+    },
+    {
+      "el": "Έφαγα **όλο** το ψωμί.",
+      "de": "Ich habe das **ganze** Brot gegessen."
+    }
+  ],
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "👪"
 }

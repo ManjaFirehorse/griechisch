@@ -2,6 +2,41 @@
   "id": "chroma",
   "greek": "χρώμα",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "die Farbe",
-  "full": false
+  "gender_note": "Achtung: im Deutschen „die Farbe“.",
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "mpogia"
+    },
+    {
+      "id": "kokkinos"
+    },
+    {
+      "id": "vafo"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Ποιο είναι το αγαπημένο σου **χρώμα**;",
+      "de": "Was ist deine Lieblings**farbe**?"
+    },
+    {
+      "el": "Μου αρέσει αυτό το **χρώμα**.",
+      "de": "Mir gefällt diese **Farbe**."
+    },
+    {
+      "el": "Το σπίτι έχει ωραία **χρώματα**.",
+      "de": "Das Haus hat schöne **Farben**."
+    }
+  ],
+  "memory_tip": {
+    "kind": "gleiche Wurzel",
+    "text": "Wie in **Chrom** und **chromat**isch."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🌈"
 }

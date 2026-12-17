@@ -2,6 +2,41 @@
   "id": "savvatokyriako",
   "greek": "Σαββατοκύριακο",
   "article": "το",
+  "full": true,
+  "pos": "Nomen",
   "german": "das Wochenende",
-  "full": false
+  "parts": [],
+  "synonyms": [
+    {
+      "id": "evdomada"
+    },
+    {
+      "id": "diakopes"
+    },
+    {
+      "id": "devtera",
+      "note": "Gegenteil"
+    }
+  ],
+  "sentences": [
+    {
+      "el": "Καλό **Σαββατοκύριακο**!",
+      "de": "Schönes **Wochenende**!"
+    },
+    {
+      "el": "Τι κάνεις το **Σαββατοκύριακο**;",
+      "de": "Was machst du am **Wochenende**?"
+    },
+    {
+      "el": "Το **Σαββατοκύριακο** πάμε στο χωριό.",
+      "de": "Am **Wochenende** fahren wir ins Dorf."
+    }
+  ],
+  "memory_tip": {
+    "kind": "Eselsbrücke",
+    "text": "Σάββατο (Samstag) + Κυριακή (Sonntag) zusammengeklebt = **Wochenende**."
+  },
+  "source": "verwandt",
+  "added": "2026-12-17",
+  "emoji": "🏖️"
 }
